@@ -1,0 +1,26 @@
+name: prices
+# Public prices only (VT, USD/JPY). No keys, no personal data.
+on:
+  schedule:
+    # US market hours (13:30-21:15 UTC covers both EDT and EST), every 15 min, Mon-Fri
+    - cron: "7,22,37,52 13-21 * * 1-5"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: prices
+  cancel-in-progress: false
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/fetch_prices.py
+      - name: commit only when changed
+        run: |
+          git add data
+          if git diff --cached --quiet; then echo "no change"; exit 0; fi
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -m "prices: $(date -u +%FT%RZ)"
+          git push
