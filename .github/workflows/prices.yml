@@ -5,6 +5,9 @@ on:
     # US market hours (13:30-21:15 UTC covers both EDT and EST), every 15 min, Mon-Fri
     - cron: "7,22,37,52 13-21 * * 1-5"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/**", ".github/workflows/prices.yml"]
 permissions:
   contents: write
 concurrency:
