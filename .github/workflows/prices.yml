@@ -1,5 +1,5 @@
 name: prices
-# Public prices only (VT, USD/JPY). No keys, no personal data.
+# Public prices and headlines only (data/latest.json + csv history). No keys, no personal data.
 on:
   schedule:
     # US market hours (13:30-21:15 UTC covers both EDT and EST), every 15 min, Mon-Fri

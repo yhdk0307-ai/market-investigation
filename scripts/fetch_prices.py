@@ -1,14 +1,24 @@
-"""Fetch public market prices (no API key) and write them only when they change.
+"""Fetch public market prices and headlines (no API key) and write them only when they change.
 
-Outputs (public prices only, no personal data):
-  data/<name>.csv          date,close   finished trading days
-  data/<name>_latest.json  {"price":..,"time":..,"source":..}  latest quote (15-min delayed)
+Outputs (public data only, no personal data):
+  data/<name>.csv   date,close   finished trading days (history, for symbols with csv=True)
+  data/latest.json  one file for readers:
+    {"prices":[{"name","value","time","source"}], "news":[{"title","time","source","symbols"}]}
+To add a value or a news topic, add an entry to SYMBOLS. Do not add files.
 """
-import csv, json, os, sys, time, urllib.request
+import csv, json, os, sys, urllib.parse, urllib.request
+import xml.etree.ElementTree as ET_XML
 from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
 from zoneinfo import ZoneInfo
 
-SYMBOLS = {"vt": ("VT", "vt.us"), "usdjpy": ("JPY=X", "usdjpy")}
+# key: (display name, yahoo symbol, stooq symbol, keep csv history, google news query)
+SYMBOLS = {
+    "vt": ("VT", "VT", "vt.us", True, "Vanguard Total World Stock ETF VT"),
+    "usdjpy": ("USD/JPY", "JPY=X", "usdjpy", True, "ドル円 為替"),
+    "spx": ("S&P 500", "^GSPC", "^spx", False, "S&P 500 stocks"),
+}
+NEWS_MAX = 12
 ET = ZoneInfo("America/New_York")
 UA = {"User-Agent": "Mozilla/5.0 (price-fetch; github-actions)"}
 DATA = "data"
@@ -21,7 +31,7 @@ def get(url):
 
 
 def from_yahoo(sym):
-    j = json.loads(get(f"https://query1.finance.yahoo.com/v8/finance/chart/{sym}?range=1mo&interval=1d"))
+    j = json.loads(get(f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(sym)}?range=1mo&interval=1d"))
     res = j["chart"]["result"][0]
     tz = ZoneInfo(res["meta"].get("exchangeTimezoneName", "America/New_York"))
     closes = res["indicators"]["quote"][0]["close"]
@@ -30,7 +40,7 @@ def from_yahoo(sym):
         if c is not None:
             bars[datetime.fromtimestamp(t, tz).date().isoformat()] = round(c, 4)
     m = res["meta"]
-    latest = {"price": round(m["regularMarketPrice"], 4),
+    latest = {"value": round(m["regularMarketPrice"], 4),
               "time": datetime.fromtimestamp(m["regularMarketTime"], timezone.utc).isoformat(),
               "source": "yahoo"}
     return bars, latest
@@ -40,7 +50,7 @@ def from_stooq(sym):
     rows = list(csv.DictReader(get(f"https://stooq.com/q/d/l/?s={sym}&i=d").splitlines()))[-25:]
     bars = {r["Date"]: round(float(r["Close"]), 4) for r in rows if r.get("Close")}
     d = max(bars)
-    return bars, {"price": bars[d], "time": d, "source": "stooq"}
+    return bars, {"value": bars[d], "time": d, "source": "stooq"}
 
 
 def finished(bars):
@@ -51,43 +61,103 @@ def finished(bars):
     return {d: c for d, c in bars.items() if d < today or (d == today and done)}
 
 
+def rss_items(url):
+    root = ET_XML.fromstring(get(url))
+    out = []
+    for it in root.iter("item"):
+        title = (it.findtext("title") or "").strip()
+        pub = it.findtext("pubDate")
+        if not title or not pub:
+            continue
+        src = it.find("source")
+        try:
+            t = parsedate_to_datetime(pub).astimezone(timezone.utc).isoformat()
+        except Exception:
+            continue
+        out.append((title, t, (src.text.strip() if src is not None and src.text else None)))
+    return out
+
+
+def news_for(ysym, query):
+    try:
+        items = rss_items("https://feeds.finance.yahoo.com/rss/2.0/headline?"
+                          + urllib.parse.urlencode({"s": ysym, "region": "US", "lang": "en-US"}))
+        if items:
+            return [(t, tm, s or "yahoo") for t, tm, s in items]
+    except Exception as e:
+        print("warn: news yahoo", ysym, e, file=sys.stderr)
+    ja = any(ord(c) > 0x3000 for c in query)
+    params = {"q": query + " when:2d", "hl": "ja" if ja else "en-US", "gl": "JP" if ja else "US",
+              "ceid": "JP:ja" if ja else "US:en"}
+    items = rss_items("https://news.google.com/rss/search?" + urllib.parse.urlencode(params))
+    return [(t, tm, s or "google news") for t, tm, s in items]
+
+
 def write_if_changed(path, text):
-    old = open(path).read() if os.path.exists(path) else None
+    old = open(path, encoding="utf-8").read() if os.path.exists(path) else None
     if old == text:
         return False
-    open(path, "w").write(text)
+    open(path, "w", encoding="utf-8").write(text)
     return True
 
 
 def main():
     os.makedirs(DATA, exist_ok=True)
     changed, errors = [], []
-    for name, (ysym, ssym) in SYMBOLS.items():
+    old = {}
+    if os.path.exists(f"{DATA}/latest.json"):
+        try:
+            old = json.load(open(f"{DATA}/latest.json", encoding="utf-8"))
+        except Exception:
+            old = {}
+    old_prices = {p["name"]: p for p in old.get("prices", [])}
+    prices, news = [], {}
+    for key, (name, ysym, ssym, keep_csv, query) in SYMBOLS.items():
+        latest = None
         try:
             bars, latest = from_yahoo(ysym)
         except Exception as e:  # fall back to stooq
-            errors.append(f"{name} yahoo: {e}")
+            errors.append(f"{key} yahoo: {e}")
             try:
                 bars, latest = from_stooq(ssym)
             except Exception as e2:
-                errors.append(f"{name} stooq: {e2}")
-                continue
-        path = f"{DATA}/{name}.csv"
-        rows = {}
-        if os.path.exists(path):
-            rows = {r["date"]: r["close"] for r in csv.DictReader(open(path))}
-        for d, c in finished(bars).items():
-            rows[d] = f"{c}"
-        text = "date,close\n" + "".join(f"{d},{rows[d]}\n" for d in sorted(rows))
-        if write_if_changed(path, text):
-            changed.append(path)
-        lp = f"{DATA}/{name}_latest.json"
-        if write_if_changed(lp, json.dumps(latest, ensure_ascii=False) + "\n"):
-            changed.append(lp)
+                errors.append(f"{key} stooq: {e2}")
+        if latest:
+            prices.append({"name": name, **latest})
+            if keep_csv:
+                path = f"{DATA}/{key}.csv"
+                rows = {}
+                if os.path.exists(path):
+                    rows = {r["date"]: r["close"] for r in csv.DictReader(open(path))}
+                for d, c in finished(bars).items():
+                    rows[d] = f"{c}"
+                text = "date,close\n" + "".join(f"{d},{rows[d]}\n" for d in sorted(rows))
+                if write_if_changed(path, text):
+                    changed.append(path)
+        elif name in old_prices:  # keep the last known value
+            prices.append(old_prices[name])
+        try:
+            for title, t, src in news_for(ysym, query):
+                n = news.setdefault(title, {"title": title, "time": t, "source": src, "symbols": []})
+                if name not in n["symbols"]:
+                    n["symbols"].append(name)
+        except Exception as e:
+            errors.append(f"{key} news: {e}")
+    items = sorted(news.values(), key=lambda n: n["time"], reverse=True)[:NEWS_MAX]
+    if not items:
+        items = old.get("news", [])
+    out = {"prices": prices, "news": items}
+    if write_if_changed(f"{DATA}/latest.json", json.dumps(out, ensure_ascii=False, indent=1) + "\n"):
+        changed.append(f"{DATA}/latest.json")
+    for key in SYMBOLS:  # retired per-symbol files: latest.json replaces them
+        p = f"{DATA}/{key}_latest.json"
+        if os.path.exists(p):
+            os.remove(p)
+            changed.append(p)
     print("changed:", changed)
     for e in errors:
         print("warn:", e, file=sys.stderr)
-    if errors and not changed and len(errors) >= 2 * len(SYMBOLS):
+    if not prices:
         sys.exit(1)
 
 
