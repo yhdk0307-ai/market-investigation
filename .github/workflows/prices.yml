@@ -4,6 +4,8 @@ on:
   schedule:
     # US market hours (13:30-21:15 UTC covers both EDT and EST), every 15 min, Mon-Fri
     - cron: "7,22,37,52 13-21 * * 1-5"
+    # after the close (both EDT and EST), so the daily close is always written
+    - cron: "17 22 * * 1-5"
   workflow_dispatch:
   push:
     branches: [main]
