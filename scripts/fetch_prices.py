@@ -143,7 +143,13 @@ def main():
                     n["symbols"].append(name)
         except Exception as e:
             errors.append(f"{key} news: {e}")
-    items = sorted(news.values(), key=lambda n: n["time"], reverse=True)[:NEWS_MAX]
+    per = NEWS_MAX // len(SYMBOLS)  # balance: the newest few for each symbol
+    pick = {}
+    for name in [v[0] for v in SYMBOLS.values()]:
+        mine = sorted((n for n in news.values() if name in n["symbols"]), key=lambda n: n["time"], reverse=True)
+        for n in mine[:per]:
+            pick[n["title"]] = n
+    items = sorted(pick.values(), key=lambda n: n["time"], reverse=True)
     if not items:
         items = old.get("news", [])
     out = {"prices": prices, "news": items}
