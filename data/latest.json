@@ -9,7 +9,7 @@
   {
    "name": "USD/JPY",
    "value": 159.532,
-   "time": "2026-11-30T03:31:41+00:00",
+   "time": "2026-11-30T03:32:53+00:00",
    "source": "yahoo"
   },
   {
@@ -45,14 +45,6 @@
    ]
   },
   {
-   "title": "U.S. stock index futures rise as markets look to bigger rebound in tech",
-   "time": "2026-11-30T01:12:40+00:00",
-   "source": "yahoo",
-   "symbols": [
-    "S&P 500"
-   ]
-  },
-  {
    "title": "Tantalus Systems Holding And 2 Other Canadian AI Stocks To Watch",
    "time": "2026-11-30T00:13:04+00:00",
    "source": "yahoo",
@@ -61,59 +53,67 @@
    ]
   },
   {
-   "title": "After a big rebound, tech stocks face ‘another moment of truth’ as Jensen Huang heads to Capitol Hill while SpaceX and Tesla reportedly near merger",
-   "time": "2026-11-30T00:10:44+00:00",
+   "title": "BC-Nikkei 225 Futures",
+   "time": "2026-11-29T21:00:14+00:00",
    "source": "yahoo",
    "symbols": [
-    "S&P 500"
+    "USD/JPY"
    ]
   },
   {
-   "title": "5 Big-Time Stocks Down About 70% From Their Highs. Here Is the Most Interesting One.",
-   "time": "2026-11-29T23:55:24+00:00",
+   "title": "A Bear Market in AI Stocks Could Be Good News for International ETFs -- For This 1 Big Reason",
+   "time": "2026-11-29T16:50:02+00:00",
    "source": "yahoo",
    "symbols": [
-    "S&P 500"
+    "USD/JPY"
    ]
   },
   {
-   "title": "Stock Futures Edge Higher Ahead of Jobs Report, Huang’s Capitol Hill Trip",
-   "time": "2026-11-29T23:04:00+00:00",
+   "title": "Penta Ocean Construction (TSE:1893) Stock May Be 36% Below Fair Value",
+   "time": "2026-11-29T00:19:08+00:00",
    "source": "yahoo",
    "symbols": [
-    "S&P 500"
+    "USD/JPY"
    ]
   },
   {
-   "title": "SanDisk rebounds 16%. Is the worst over?",
-   "time": "2026-11-29T22:47:00+00:00",
+   "title": "Bank of Nagoya (TSE:8522) Stock Looks Stretched After Its 7x Run",
+   "time": "2026-11-28T18:11:36+00:00",
    "source": "yahoo",
    "symbols": [
-    "S&P 500"
+    "USD/JPY"
    ]
   },
   {
-   "title": "Ed Yardeni: S&P 500 Could Rise 8.5% by End of 2026 and Even More in 2027",
-   "time": "2026-11-29T22:09:19+00:00",
+   "title": "The Little-Known ETF That Aims to Give You $1 of Global Stocks and $1 of Treasuries for Every Dollar Invested",
+   "time": "2026-11-19T01:33:37+00:00",
    "source": "yahoo",
    "symbols": [
-    "S&P 500"
+    "VT"
    ]
   },
   {
-   "title": "\"Big Short\" Investor Steve Eisman Recommends These 4 Types of Investments to Navigate the S&P 500 Correction",
-   "time": "2026-11-29T22:05:02+00:00",
+   "title": "Buffett’s Berkshire flashes a signal last seen in 2001. S&P 500 fell in 4 of 6 past cases. Protect your 401(k)",
+   "time": "2026-10-31T17:00:00+00:00",
    "source": "yahoo",
    "symbols": [
-    "S&P 500"
+    "VT"
    ]
   },
   {
-   "title": "Jim Cramer reveals a $6,000 problem for a $600,000 retirement fund",
-   "time": "2026-11-29T21:23:00+00:00",
+   "title": "When the Pension Already Covers the Bills at 63, These 3 ETFs Give the Portfolio a Real Job",
+   "time": "2026-10-27T20:03:32+00:00",
    "source": "yahoo",
    "symbols": [
-    "S&P 500"
+    "VT"
+   ]
+  },
+  {
+   "title": "Forget VOO. “VT and Chill” Owns 9,000 Stocks and Skips the Lost Decade Problem",
+   "time": "2026-10-12T02:23:34+00:00",
+   "source": "yahoo",
+   "symbols": [
+    "VT"
    ]
   }
  ]
