@@ -2,83 +2,83 @@
  "prices": [
   {
    "name": "VT",
-   "value": 150.92,
-   "time": "2026-11-30T21:00:00+00:00",
+   "value": 152.25,
+   "time": "2026-12-01T21:00:00+00:00",
    "source": "yahoo"
   },
   {
    "name": "USD/JPY",
-   "value": 159.688,
-   "time": "2026-12-01T03:46:29+00:00",
+   "value": 160.776,
+   "time": "2026-12-01T22:44:34+00:00",
    "source": "yahoo"
   },
   {
    "name": "S&P 500",
-   "value": 7344.73,
-   "time": "2026-11-30T21:41:30+00:00",
+   "value": 7404.2,
+   "time": "2026-12-01T21:50:35+00:00",
    "source": "yahoo"
   }
  ],
  "news": [
   {
-   "title": "Dow, S&P 500, Nasdaq Futures Climb After November Rout, AI Stocks Face A Test As Huang Heads To Congress: BE, LULU, IBRX, RBRK Stocks In Focus",
-   "time": "2026-12-01T03:25:18+00:00",
+   "title": "Dow Jones Futures: Market Clears Key Level As Nvidia, Bloom Energy Lead AI Rebound",
+   "time": "2026-12-01T22:34:12+00:00",
    "source": "yahoo",
    "symbols": [
     "S&P 500"
    ]
   },
   {
-   "title": "Long-term bonds: A safer bet than the S&P 500 if inflation eases?",
-   "time": "2026-12-01T02:52:25+00:00",
+   "title": "Stock Market Today, Dec. 1: Marvell Technology Surges 6% Ahead of Earnings on AI Infrastructure Demand",
+   "time": "2026-12-01T22:15:59+00:00",
    "source": "yahoo",
    "symbols": [
     "S&P 500"
    ]
   },
   {
-   "title": "The Market Just Gave Up All of Its Gains From This Year. Is a Market Crash Around the Corner?",
-   "time": "2026-12-01T02:16:02+00:00",
+   "title": "Update: US Equity Indexes Rise as Communication Services, Technology Boost AI Trade; Treasury Yields Surge With Crude Oil",
+   "time": "2026-12-01T22:14:03+00:00",
    "source": "yahoo",
    "symbols": [
     "S&P 500"
    ]
   },
   {
-   "title": "The Stock Market Had Its Best Week Since April 2025. History Says What Comes Next.",
-   "time": "2026-12-01T01:47:02+00:00",
+   "title": "Stock Market Today, Dec. 1: Nio Sinks on Weaker Fourth-Quarter Revenue Outlook",
+   "time": "2026-12-01T22:09:54+00:00",
    "source": "yahoo",
    "symbols": [
     "S&P 500"
+   ]
+  },
+  {
+   "title": "AEON Financial Service (TSE:8570) Stock May Be 24% Undervalued On Equity Returns",
+   "time": "2026-12-01T20:12:44+00:00",
+   "source": "yahoo",
+   "symbols": [
+    "USD/JPY"
+   ]
+  },
+  {
+   "title": "BC-US-Foreign Exchange",
+   "time": "2026-12-01T15:00:30+00:00",
+   "source": "yahoo",
+   "symbols": [
+    "USD/JPY"
+   ]
+  },
+  {
+   "title": "Yen on the brink as Japan weighs December rate hike",
+   "time": "2026-12-01T14:22:25+00:00",
+   "source": "yahoo",
+   "symbols": [
+    "USD/JPY"
    ]
   },
   {
    "title": "BC-Nikkei 225 Futures",
    "time": "2026-11-30T23:30:15+00:00",
-   "source": "yahoo",
-   "symbols": [
-    "USD/JPY"
-   ]
-  },
-  {
-   "title": "3 Japanese Exporter Stocks Facing A Stronger Yen Including Fanuc Stock",
-   "time": "2026-11-30T12:10:52+00:00",
-   "source": "yahoo",
-   "symbols": [
-    "USD/JPY"
-   ]
-  },
-  {
-   "title": "A Bear Market in AI Stocks Could Be Good News for International ETFs -- For This 1 Big Reason",
-   "time": "2026-11-29T16:50:02+00:00",
-   "source": "yahoo",
-   "symbols": [
-    "USD/JPY"
-   ]
-  },
-  {
-   "title": "Penta Ocean Construction (TSE:1893) Stock May Be 36% Below Fair Value",
-   "time": "2026-11-29T00:19:08+00:00",
    "source": "yahoo",
    "symbols": [
     "USD/JPY"
