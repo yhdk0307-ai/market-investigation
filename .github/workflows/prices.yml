@@ -9,7 +9,8 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["scripts/**", ".github/workflows/prices.yml"]
+    # .github/kick: a manual nudge when the schedule is late (GitHub delays or drops scheduled runs)
+    paths: ["scripts/**", ".github/workflows/prices.yml", ".github/kick"]
 permissions:
   contents: write
 concurrency:
