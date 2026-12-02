@@ -2,54 +2,62 @@
  "prices": [
   {
    "name": "VT",
-   "value": 152.605,
-   "time": "2026-12-02T17:33:22+00:00",
+   "value": 152.45,
+   "time": "2026-12-02T21:00:00+00:00",
    "source": "yahoo"
   },
   {
    "name": "USD/JPY",
-   "value": 160.904,
-   "time": "2026-12-02T17:33:24+00:00",
+   "value": 160.76,
+   "time": "2026-12-02T22:45:37+00:00",
    "source": "yahoo"
   },
   {
    "name": "S&P 500",
-   "value": 7415.41,
-   "time": "2026-12-02T17:33:24+00:00",
+   "value": 7401.26,
+   "time": "2026-12-02T21:29:45+00:00",
    "source": "yahoo"
   }
  ],
  "news": [
   {
-   "title": "Top Midday Stories: Huang Acknowledges Nvidia Chip Diversions to China; 'Oracle of Omaha' Warren Buffett Dies at 96",
-   "time": "2026-12-02T17:19:49+00:00",
+   "title": "Stock Market Today, Dec. 2: Marvell Rises on Record Revenue and Raised Outlook",
+   "time": "2026-12-02T22:30:04+00:00",
    "source": "yahoo",
    "symbols": [
     "S&P 500"
    ]
   },
   {
-   "title": "Why Is NRG Energy Stock Going Up?",
-   "time": "2026-12-02T17:13:44+00:00",
+   "title": "If You'd Invested $1,000 in Clorox (CLX) Stock 3 Years Ago, Here's What You'd Have Today",
+   "time": "2026-12-02T22:29:02+00:00",
    "source": "yahoo",
    "symbols": [
     "S&P 500"
    ]
   },
   {
-   "title": "Why Did Vertiv Stock Jump?",
-   "time": "2026-12-02T17:08:11+00:00",
+   "title": "Stock Market Today, Dec. 2: Dow Jumps More Than 300 Points as Tech Stocks Slide. Is Wall Street Rotating Away From AI?",
+   "time": "2026-12-02T22:23:09+00:00",
    "source": "yahoo",
    "symbols": [
     "S&P 500"
    ]
   },
   {
-   "title": "Should You Think About UPS Stock Differently Now?",
-   "time": "2026-12-02T17:04:01+00:00",
+   "title": "The Stock Market Just Ended Its Worst November Since 2008. History Says What the Next 12 Months Have Held.",
+   "time": "2026-12-02T22:13:01+00:00",
    "source": "yahoo",
    "symbols": [
     "S&P 500"
+   ]
+  },
+  {
+   "title": "BC-US-Foreign Exchange",
+   "time": "2026-12-02T15:00:33+00:00",
+   "source": "yahoo",
+   "symbols": [
+    "USD/JPY"
    ]
   },
   {
@@ -61,7 +69,7 @@
    ]
   },
   {
-   "title": "Dollar clings near 21-month peak as yen breaches Tokyo’s red line",
+   "title": "Dollar pinned at near 21-month high, yen consolidates in intervention territory",
    "time": "2026-12-02T05:21:19+00:00",
    "source": "yahoo",
    "symbols": [
@@ -71,14 +79,6 @@
   {
    "title": "StoneX Stock And FX Trading Platforms Worth Watching As Currency Volatility Returns",
    "time": "2026-12-02T05:17:05+00:00",
-   "source": "yahoo",
-   "symbols": [
-    "USD/JPY"
-   ]
-  },
-  {
-   "title": "BC-Nikkei 225 Futures",
-   "time": "2026-12-01T23:30:13+00:00",
    "source": "yahoo",
    "symbols": [
     "USD/JPY"
