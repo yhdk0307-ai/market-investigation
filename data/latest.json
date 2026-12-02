@@ -2,54 +2,62 @@
  "prices": [
   {
    "name": "VT",
-   "value": 152.25,
-   "time": "2026-12-01T21:00:00+00:00",
+   "value": 152.605,
+   "time": "2026-12-02T17:33:22+00:00",
    "source": "yahoo"
   },
   {
    "name": "USD/JPY",
-   "value": 161.326,
-   "time": "2026-12-02T11:44:12+00:00",
+   "value": 160.904,
+   "time": "2026-12-02T17:33:24+00:00",
    "source": "yahoo"
   },
   {
    "name": "S&P 500",
-   "value": 7404.2,
-   "time": "2026-12-01T21:50:35+00:00",
+   "value": 7415.41,
+   "time": "2026-12-02T17:33:24+00:00",
    "source": "yahoo"
   }
  ],
  "news": [
   {
-   "title": "Warren Buffett Leaves a Six-Decade Lesson in Compounding",
-   "time": "2026-12-02T11:32:02+00:00",
+   "title": "Top Midday Stories: Huang Acknowledges Nvidia Chip Diversions to China; 'Oracle of Omaha' Warren Buffett Dies at 96",
+   "time": "2026-12-02T17:19:49+00:00",
    "source": "yahoo",
    "symbols": [
     "S&P 500"
    ]
   },
   {
-   "title": "Warren Buffett Expected Berkshire to Rise After His Death. History Shows What Usually Happens When a Legend Leaves.",
-   "time": "2026-12-02T11:27:33+00:00",
+   "title": "Why Is NRG Energy Stock Going Up?",
+   "time": "2026-12-02T17:13:44+00:00",
    "source": "yahoo",
    "symbols": [
     "S&P 500"
    ]
   },
   {
-   "title": "The S&P 500 Has Risen in December More Than 70% of the Time. What 2026 Could Have in Store.",
-   "time": "2026-12-02T11:26:48+00:00",
+   "title": "Why Did Vertiv Stock Jump?",
+   "time": "2026-12-02T17:08:11+00:00",
    "source": "yahoo",
    "symbols": [
     "S&P 500"
    ]
   },
   {
-   "title": "Here's How Many Shares of VOO You'd Need to Match the Average Social Security Check",
-   "time": "2026-12-02T11:23:02+00:00",
+   "title": "Should You Think About UPS Stock Differently Now?",
+   "time": "2026-12-02T17:04:01+00:00",
    "source": "yahoo",
    "symbols": [
     "S&P 500"
+   ]
+  },
+  {
+   "title": "Japan Utility Stocks To Watch If The Yen Finally Stabilizes",
+   "time": "2026-12-02T14:11:44+00:00",
+   "source": "yahoo",
+   "symbols": [
+    "USD/JPY"
    ]
   },
   {
@@ -71,14 +79,6 @@
   {
    "title": "BC-Nikkei 225 Futures",
    "time": "2026-12-01T23:30:13+00:00",
-   "source": "yahoo",
-   "symbols": [
-    "USD/JPY"
-   ]
-  },
-  {
-   "title": "AEON Financial Service (TSE:8570) Stock May Be 24% Undervalued On Equity Returns",
-   "time": "2026-12-01T20:12:44+00:00",
    "source": "yahoo",
    "symbols": [
     "USD/JPY"
