@@ -2,51 +2,51 @@
  "prices": [
   {
    "name": "VT",
-   "value": 152.195,
-   "time": "2026-12-03T15:47:52+00:00",
+   "value": 152.7,
+   "time": "2026-12-03T21:00:00+00:00",
    "source": "yahoo"
   },
   {
    "name": "USD/JPY",
-   "value": 160.642,
-   "time": "2026-12-03T15:48:25+00:00",
+   "value": 160.864,
+   "time": "2026-12-03T21:36:13+00:00",
    "source": "yahoo"
   },
   {
    "name": "S&P 500",
-   "value": 7373.86,
-   "time": "2026-12-03T15:48:26+00:00",
+   "value": 7405.98,
+   "time": "2026-12-03T21:20:01+00:00",
    "source": "yahoo"
   }
  ],
  "news": [
   {
-   "title": "The S&P 500 Just Had Its Worst November Since 2008. Here's What History Says Happens Next.",
-   "time": "2026-12-03T15:25:47+00:00",
+   "title": "How major US stock indexes fared Thursday 12/3/2026",
+   "time": "2026-12-03T21:20:14+00:00",
    "source": "yahoo",
    "symbols": [
     "S&P 500"
    ]
   },
   {
-   "title": "Warren Buffett’s Legacy: 3 Top Investing Lessons to Remember in 2027 and Beyond",
-   "time": "2026-12-03T15:25:02+00:00",
+   "title": "Nvidia's Huang Faced a Grilling in Congress. Stocks Were Mixed.",
+   "time": "2026-12-03T21:04:24+00:00",
    "source": "yahoo",
    "symbols": [
     "S&P 500"
    ]
   },
   {
-   "title": "Stock Market Today: Dow Falls As Bitcoin Dives, Cybersecurity Stocks Jump; Huang Faces Senate (Live Coverage)",
-   "time": "2026-12-03T15:24:37+00:00",
+   "title": "Update: US Equity Indexes Mixed Amid Huang's Senate Hearing; Bitcoin Sinks Amid Cryptography Warning",
+   "time": "2026-12-03T20:52:57+00:00",
    "source": "yahoo",
    "symbols": [
     "S&P 500"
    ]
   },
   {
-   "title": "Has Buying Oracle Stock's Dips Paid Off?",
-   "time": "2026-12-03T15:22:45+00:00",
+   "title": "Why Netskope Stock Is Rocketing Higher Today",
+   "time": "2026-12-03T20:39:15+00:00",
    "source": "yahoo",
    "symbols": [
     "S&P 500"
