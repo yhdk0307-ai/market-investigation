@@ -2,83 +2,83 @@
  "prices": [
   {
    "name": "VT",
-   "value": 152.45,
-   "time": "2026-12-02T21:00:00+00:00",
+   "value": 152.195,
+   "time": "2026-12-03T15:47:52+00:00",
    "source": "yahoo"
   },
   {
    "name": "USD/JPY",
-   "value": 160.76,
-   "time": "2026-12-02T22:45:37+00:00",
+   "value": 160.642,
+   "time": "2026-12-03T15:48:25+00:00",
    "source": "yahoo"
   },
   {
    "name": "S&P 500",
-   "value": 7401.26,
-   "time": "2026-12-02T21:29:45+00:00",
+   "value": 7373.86,
+   "time": "2026-12-03T15:48:26+00:00",
    "source": "yahoo"
   }
  ],
  "news": [
   {
-   "title": "Stock Market Today, Dec. 2: Marvell Rises on Record Revenue and Raised Outlook",
-   "time": "2026-12-02T22:30:04+00:00",
+   "title": "The S&P 500 Just Had Its Worst November Since 2008. Here's What History Says Happens Next.",
+   "time": "2026-12-03T15:25:47+00:00",
    "source": "yahoo",
    "symbols": [
     "S&P 500"
    ]
   },
   {
-   "title": "If You'd Invested $1,000 in Clorox (CLX) Stock 3 Years Ago, Here's What You'd Have Today",
-   "time": "2026-12-02T22:29:02+00:00",
+   "title": "Warren Buffett’s Legacy: 3 Top Investing Lessons to Remember in 2027 and Beyond",
+   "time": "2026-12-03T15:25:02+00:00",
    "source": "yahoo",
    "symbols": [
     "S&P 500"
    ]
   },
   {
-   "title": "Stock Market Today, Dec. 2: Dow Jumps More Than 300 Points as Tech Stocks Slide. Is Wall Street Rotating Away From AI?",
-   "time": "2026-12-02T22:23:09+00:00",
+   "title": "Stock Market Today: Dow Falls As Bitcoin Dives, Cybersecurity Stocks Jump; Huang Faces Senate (Live Coverage)",
+   "time": "2026-12-03T15:24:37+00:00",
    "source": "yahoo",
    "symbols": [
     "S&P 500"
    ]
   },
   {
-   "title": "The Stock Market Just Ended Its Worst November Since 2008. History Says What the Next 12 Months Have Held.",
-   "time": "2026-12-02T22:13:01+00:00",
+   "title": "Has Buying Oracle Stock's Dips Paid Off?",
+   "time": "2026-12-03T15:22:45+00:00",
    "source": "yahoo",
    "symbols": [
     "S&P 500"
    ]
   },
   {
-   "title": "BC-US-Foreign Exchange",
-   "time": "2026-12-02T15:00:33+00:00",
+   "title": "Bitcoin selloff drives haven demand into gold, silver, bonds and yen",
+   "time": "2026-12-03T12:47:15+00:00",
    "source": "yahoo",
    "symbols": [
     "USD/JPY"
    ]
   },
   {
-   "title": "Japan Utility Stocks To Watch If The Yen Finally Stabilizes",
-   "time": "2026-12-02T14:11:44+00:00",
+   "title": "Calbee (TSE:2229) Stock Could Be 11% Above Fair Value On Cash Flow",
+   "time": "2026-12-03T07:16:08+00:00",
    "source": "yahoo",
    "symbols": [
     "USD/JPY"
    ]
   },
   {
-   "title": "Dollar pinned at near 21-month high, yen consolidates in intervention territory",
-   "time": "2026-12-02T05:21:19+00:00",
+   "title": "Dollar sweeps to 21-month peak, as Tokyo sparks yen intervention alert",
+   "time": "2026-12-03T05:04:23+00:00",
    "source": "yahoo",
    "symbols": [
     "USD/JPY"
    ]
   },
   {
-   "title": "StoneX Stock And FX Trading Platforms Worth Watching As Currency Volatility Returns",
-   "time": "2026-12-02T05:17:05+00:00",
+   "title": "3 Japanese Growth Stocks To Watch In December 2026",
+   "time": "2026-12-03T03:17:42+00:00",
    "source": "yahoo",
    "symbols": [
     "USD/JPY"
