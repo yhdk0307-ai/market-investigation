@@ -8,77 +8,77 @@
   },
   {
    "name": "USD/JPY",
-   "value": 160.864,
-   "time": "2026-12-03T21:36:13+00:00",
+   "value": 161.055,
+   "time": "2026-12-04T08:47:40+00:00",
    "source": "yahoo"
   },
   {
    "name": "S&P 500",
    "value": 7405.98,
-   "time": "2026-12-03T21:20:01+00:00",
+   "time": "2026-12-03T21:00:00+00:00",
    "source": "yahoo"
   }
  ],
  "news": [
   {
-   "title": "How major US stock indexes fared Thursday 12/3/2026",
-   "time": "2026-12-03T21:20:14+00:00",
+   "title": "Nasdaq futures slide 2.6% on OpenAI funding questions; nonfarm payrolls awaited",
+   "time": "2026-12-04T06:47:07+00:00",
    "source": "yahoo",
    "symbols": [
     "S&P 500"
    ]
   },
   {
-   "title": "Nvidia's Huang Faced a Grilling in Congress. Stocks Were Mixed.",
-   "time": "2026-12-03T21:04:24+00:00",
+   "title": "Dollar at 20-mth high, set for strong week with payrolls, rate hike on the horizon",
+   "time": "2026-12-04T05:40:38+00:00",
+   "source": "yahoo",
+   "symbols": [
+    "USD/JPY"
+   ]
+  },
+  {
+   "title": "Asian shares fall after US stocks zigzag, while bitcoin tumbles to a 2-year low",
+   "time": "2026-12-04T05:36:00+00:00",
    "source": "yahoo",
    "symbols": [
     "S&P 500"
    ]
   },
   {
-   "title": "Update: US Equity Indexes Mixed Amid Huang's Senate Hearing; Bitcoin Sinks Amid Cryptography Warning",
-   "time": "2026-12-03T20:52:57+00:00",
+   "title": "This 1 Projection Could Be Why Micron Is the Best-Performing S&P 500 Stock of 2027",
+   "time": "2026-12-04T05:20:02+00:00",
    "source": "yahoo",
    "symbols": [
     "S&P 500"
    ]
   },
   {
-   "title": "Why Netskope Stock Is Rocketing Higher Today",
-   "time": "2026-12-03T20:39:15+00:00",
+   "title": "Asian stocks slide as OpenAI revenue shortfall rekindles AI spending fears",
+   "time": "2026-12-04T04:46:47+00:00",
    "source": "yahoo",
    "symbols": [
     "S&P 500"
+   ]
+  },
+  {
+   "title": "BC-Nikkei 225 Futures",
+   "time": "2026-12-03T23:30:13+00:00",
+   "source": "yahoo",
+   "symbols": [
+    "USD/JPY"
+   ]
+  },
+  {
+   "title": "BC-US-Foreign Exchange",
+   "time": "2026-12-03T15:00:32+00:00",
+   "source": "yahoo",
+   "symbols": [
+    "USD/JPY"
    ]
   },
   {
    "title": "Bitcoin selloff drives haven demand into gold, silver, bonds and yen",
    "time": "2026-12-03T12:47:15+00:00",
-   "source": "yahoo",
-   "symbols": [
-    "USD/JPY"
-   ]
-  },
-  {
-   "title": "Calbee (TSE:2229) Stock Could Be 11% Above Fair Value On Cash Flow",
-   "time": "2026-12-03T07:16:08+00:00",
-   "source": "yahoo",
-   "symbols": [
-    "USD/JPY"
-   ]
-  },
-  {
-   "title": "Dollar sweeps to 21-month peak, as Tokyo sparks yen intervention alert",
-   "time": "2026-12-03T05:04:23+00:00",
-   "source": "yahoo",
-   "symbols": [
-    "USD/JPY"
-   ]
-  },
-  {
-   "title": "3 Japanese Growth Stocks To Watch In December 2026",
-   "time": "2026-12-03T03:17:42+00:00",
    "source": "yahoo",
    "symbols": [
     "USD/JPY"
