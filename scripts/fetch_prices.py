@@ -25,6 +25,7 @@ SYMBOLS = {
     "mufg": ("三菱UFJ", "8306.T", "8306.jp", False, "三菱UFJフィナンシャル・グループ 株価"),
     "astroscale": ("アストロスケール", "186A.T", "186a.jp", False, "アストロスケール 株価"),
     "pltr": ("PLTR", "PLTR", "pltr.us", False, "Palantir stock"),
+    "sbg": ("ソフトバンクG", "9984.T", "9984.jp", False, "ソフトバンクグループ 株価"),
     "mhi": ("三菱重工", "7011.T", "7011.jp", False, "三菱重工業 株価"),
 }
 NEWS_MAX = 18
