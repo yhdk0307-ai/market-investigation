@@ -26,6 +26,8 @@ SYMBOLS = {
     "astroscale": ("アストロスケール", "186A.T", "186a.jp", False, "アストロスケール 株価"),
     "pltr": ("PLTR", "PLTR", "pltr.us", False, "Palantir stock"),
     "sbg": ("ソフトバンクG", "9984.T", "9984.jp", False, "ソフトバンクグループ 株価"),
+    "kioxia": ("キオクシア", "285A.T", "285a.jp", False, "キオクシアホールディングス 株価"),
+    "cbrs": ("Cerebras", "CBRS", "cbrs.us", False, "Cerebras stock CBRS"),
     "mhi": ("三菱重工", "7011.T", "7011.jp", False, "三菱重工業 株価"),
 }
 NEWS_MAX = 18
