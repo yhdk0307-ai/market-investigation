@@ -22,8 +22,10 @@ SYMBOLS = {
     "ant": ("ANT", "ANT", "anth.us", False, "Anthropic stock IPO"),
     "sanmarc": ("サンマルクHD", "3395.T", "3395.jp", False, "サンマルクホールディングス"),
     "nvda": ("NVDA", "NVDA", "nvda.us", False, "NVIDIA stock"),
-    "toyota": ("トヨタ", "7203.T", "7203.jp", False, "トヨタ自動車 株価"),
-    "sbg": ("ソフトバンクG", "9984.T", "9984.jp", False, "ソフトバンクグループ 株価"),
+    "mufg": ("三菱UFJ", "8306.T", "8306.jp", False, "三菱UFJフィナンシャル・グループ 株価"),
+    "astroscale": ("アストロスケール", "186A.T", "186a.jp", False, "アストロスケール 株価"),
+    "pltr": ("PLTR", "PLTR", "pltr.us", False, "Palantir stock"),
+    "mhi": ("三菱重工", "7011.T", "7011.jp", False, "三菱重工業 株価"),
 }
 NEWS_MAX = 18
 HIST = 22  # recent closes kept per symbol for the dashboard charts
