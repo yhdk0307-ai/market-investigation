@@ -17,8 +17,16 @@ SYMBOLS = {
     "vt": ("VT", "VT", "vt.us", True, "Vanguard Total World Stock ETF VT"),
     "usdjpy": ("USD/JPY", "JPY=X", "usdjpy", True, "ドル円 為替"),
     "spx": ("S&P 500", "^GSPC", "^spx", False, "S&P 500 stocks"),
+    "nikkei": ("日経平均", "^N225", "^nkx", False, "日経平均 株価"),
+    # watch list: public tickers only (no amounts). A yahoo symbol may list alternatives with "|".
+    "ant": ("ANT", "ANTH|ANT", "anth.us", False, "Anthropic stock IPO"),
+    "sanmarc": ("サンマルクHD", "3395.T", "3395.jp", False, "サンマルクホールディングス"),
+    "nvda": ("NVDA", "NVDA", "nvda.us", False, "NVIDIA stock"),
+    "toyota": ("トヨタ", "7203.T", "7203.jp", False, "トヨタ自動車 株価"),
+    "sbg": ("ソフトバンクG", "9984.T", "9984.jp", False, "ソフトバンクグループ 株価"),
 }
-NEWS_MAX = 12
+NEWS_MAX = 18
+HIST = 22  # recent closes kept per symbol for the dashboard charts
 ET = ZoneInfo("America/New_York")
 UA = {"User-Agent": "Mozilla/5.0 (price-fetch; github-actions)"}
 DATA = "data"
@@ -31,6 +39,16 @@ def get(url):
 
 
 def from_yahoo(sym):
+    last = None
+    for one in sym.split("|"):
+        try:
+            return from_yahoo1(one)
+        except Exception as e:
+            last = e
+    raise last
+
+
+def from_yahoo1(sym):
     j = json.loads(get(f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(sym)}?range=1mo&interval=1d"))
     res = j["chart"]["result"][0]
     tz = ZoneInfo(res["meta"].get("exchangeTimezoneName", "America/New_York"))
@@ -123,7 +141,8 @@ def main():
             except Exception as e2:
                 errors.append(f"{key} stooq: {e2}")
         if latest:
-            prices.append({"name": name, **latest})
+            hist = [[d, bars[d]] for d in sorted(bars)][-HIST:]
+            prices.append({"name": name, **latest, "hist": hist})
             if keep_csv:
                 path = f"{DATA}/{key}.csv"
                 rows = {}
@@ -137,7 +156,7 @@ def main():
         elif name in old_prices:  # keep the last known value
             prices.append(old_prices[name])
         try:
-            for title, t, src in news_for(ysym, query):
+            for title, t, src in news_for(ysym.split("|")[0], query):
                 n = news.setdefault(title, {"title": title, "time": t, "source": src, "symbols": []})
                 if name not in n["symbols"]:
                     n["symbols"].append(name)
