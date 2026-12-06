@@ -19,7 +19,7 @@ SYMBOLS = {
     "spx": ("S&P 500", "^GSPC", "^spx", False, "S&P 500 stocks"),
     "nikkei": ("日経平均", "^N225", "^nkx", False, "日経平均 株価"),
     # watch list: public tickers only (no amounts). A yahoo symbol may list alternatives with "|".
-    "ant": ("ANT", "ANTH|ANT", "anth.us", False, "Anthropic stock IPO"),
+    "ant": ("ANT", "ANT", "anth.us", False, "Anthropic stock IPO"),
     "sanmarc": ("サンマルクHD", "3395.T", "3395.jp", False, "サンマルクホールディングス"),
     "nvda": ("NVDA", "NVDA", "nvda.us", False, "NVIDIA stock"),
     "toyota": ("トヨタ", "7203.T", "7203.jp", False, "トヨタ自動車 株価"),
