@@ -21,32 +21,40 @@
  ],
  "news": [
   {
+   "title": "Bank of Japan informs government of plans to raise rates to 1.5% - Kyodo",
+   "time": "2026-12-06T09:35:02+00:00",
+   "source": "yahoo",
+   "symbols": [
+    "USD/JPY"
+   ]
+  },
+  {
+   "title": "Kevin O’Leary Says He ‘Got Slaughtered’ Before He Capped Every Stock at 5%. A 66-Year-Old With $1 Million in an S&P 500 Index Fund Is Over That Line 3 Times",
+   "time": "2026-12-06T04:23:00+00:00",
+   "source": "yahoo",
+   "symbols": [
+    "S&P 500"
+   ]
+  },
+  {
    "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
-   "time": "2026-12-05T02:58:01+00:00",
+   "time": "2026-12-06T03:47:20+00:00",
    "source": "yahoo",
    "symbols": [
     "S&P 500"
    ]
   },
   {
-   "title": "Warren Buffett Said ‘I Was Wrong’ About IBM and Sold Every Share. A 72-Year-Old Who Kept Her 1,000 Shares Just Watched Them Jump 9% in a Day, and She Has Collected $85,000 in Dividends",
-   "time": "2026-12-05T02:47:00+00:00",
+   "title": "Elon Musk has Tesla and SpaceX investors facing a big decision",
+   "time": "2026-12-06T03:17:00+00:00",
    "source": "yahoo",
    "symbols": [
     "S&P 500"
    ]
   },
   {
-   "title": "Is Guardant Health Stock Paying You Enough For The Swings?",
-   "time": "2026-12-05T02:20:41+00:00",
-   "source": "yahoo",
-   "symbols": [
-    "S&P 500"
-   ]
-  },
-  {
-   "title": "Cheniere Energy (LNG) Joins The S&P 500 Index",
-   "time": "2026-12-05T02:17:13+00:00",
+   "title": "The Best Index Funds to Buy With Your First $1,000 in 2027",
+   "time": "2026-12-06T02:57:02+00:00",
    "source": "yahoo",
    "symbols": [
     "S&P 500"
@@ -71,14 +79,6 @@
   {
    "title": "BC-US-Foreign Exchange",
    "time": "2026-12-04T15:00:28+00:00",
-   "source": "yahoo",
-   "symbols": [
-    "USD/JPY"
-   ]
-  },
-  {
-   "title": "Sterling today: Pound at 19-month low as risk-off lifts dollar, U.S. payrolls loom",
-   "time": "2026-12-04T10:08:09+00:00",
    "source": "yahoo",
    "symbols": [
     "USD/JPY"
