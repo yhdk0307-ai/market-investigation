@@ -90,8 +90,8 @@
   },
   {
    "name": "USD/JPY",
-   "value": 160.473,
-   "time": "2026-12-08T07:44:54+00:00",
+   "value": 160.555,
+   "time": "2026-12-08T10:47:58+00:00",
    "source": "yahoo",
    "hist": [
     [
@@ -180,7 +180,7 @@
     ],
     [
      "2026-12-08",
-     160.473
+     160.555
     ]
    ]
   },
@@ -1239,11 +1239,20 @@
  ],
  "news": [
   {
-   "title": "Taiwan weighs tighter export controls on advanced chips",
-   "time": "2026-12-08T07:36:18+00:00",
+   "title": "The Stock Market Is Doing Something Witnessed Only 2 Times in 155 Years -- and History Is Very Clear About What May Happen in 2027.",
+   "time": "2026-12-08T10:22:02+00:00",
    "source": "yahoo",
    "symbols": [
+    "S&P 500",
     "NVDA"
+   ]
+  },
+  {
+   "title": "Anthropic Stock Is Up 40% Since Its IPO. What Happens Next May Shock Investors.",
+   "time": "2026-12-08T10:08:01+00:00",
+   "source": "yahoo",
+   "symbols": [
+    "ANT"
    ]
   },
   {
@@ -1263,12 +1272,12 @@
    ]
   },
   {
-   "title": "Asian stocks advance after Nvidia and other AI stocks drag Wall St lower",
+   "title": "World stocks advance after Nvidia and other AI stocks drag Wall St lower",
    "time": "2026-12-08T05:10:09+00:00",
    "source": "yahoo",
    "symbols": [
+    "S&P 500",
     "日経平均",
-    "NVDA",
     "ソフトバンクG"
    ]
   },
@@ -1285,18 +1294,7 @@
    "time": "2026-12-08T04:35:51+00:00",
    "source": "yahoo",
    "symbols": [
-    "NVDA",
     "Cerebras"
-   ]
-  },
-  {
-   "title": "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
-   "time": "2026-12-08T04:16:20+00:00",
-   "source": "yahoo",
-   "symbols": [
-    "S&P 500",
-    "ANT",
-    "NVDA"
    ]
   },
   {
