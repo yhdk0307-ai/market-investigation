@@ -2,8 +2,8 @@
  "prices": [
   {
    "name": "VT",
-   "value": 149.58,
-   "time": "2026-12-07T21:00:00+00:00",
+   "value": 150.14,
+   "time": "2026-12-08T21:00:00+00:00",
    "source": "yahoo",
    "hist": [
     [
@@ -85,13 +85,17 @@
     [
      "2026-12-07",
      149.58
+    ],
+    [
+     "2026-12-08",
+     150.14
     ]
    ]
   },
   {
    "name": "USD/JPY",
-   "value": 160.555,
-   "time": "2026-12-08T10:47:58+00:00",
+   "value": 160.724,
+   "time": "2026-12-08T22:44:41+00:00",
    "source": "yahoo",
    "hist": [
     [
@@ -180,14 +184,14 @@
     ],
     [
      "2026-12-08",
-     160.555
+     160.724
     ]
    ]
   },
   {
    "name": "S&P 500",
-   "value": 7222.54,
-   "time": "2026-12-07T21:37:39+00:00",
+   "value": 7257.08,
+   "time": "2026-12-08T21:27:48+00:00",
    "source": "yahoo",
    "hist": [
     [
@@ -269,6 +273,10 @@
     [
      "2026-12-07",
      7222.54
+    ],
+    [
+     "2026-12-08",
+     7257.0801
     ]
    ]
   },
@@ -357,17 +365,13 @@
     [
      "2026-12-07",
      59623.3594
-    ],
-    [
-     "2026-12-08",
-     60012.3281
     ]
    ]
   },
   {
    "name": "ANT",
-   "value": 115.68,
-   "time": "2026-12-07T21:00:01+00:00",
+   "value": 116.8,
+   "time": "2026-12-08T21:00:01+00:00",
    "source": "yahoo",
    "hist": [
     [
@@ -417,6 +421,10 @@
     [
      "2026-12-07",
      115.68
+    ],
+    [
+     "2026-12-08",
+     116.8
     ]
    ]
   },
@@ -514,8 +522,8 @@
   },
   {
    "name": "NVDA",
-   "value": 130.87,
-   "time": "2026-12-07T21:00:00+00:00",
+   "value": 129.86,
+   "time": "2026-12-08T21:00:00+00:00",
    "source": "yahoo",
    "hist": [
     [
@@ -597,6 +605,10 @@
     [
      "2026-12-07",
      130.87
+    ],
+    [
+     "2026-12-08",
+     129.86
     ]
    ]
   },
@@ -786,8 +798,8 @@
   },
   {
    "name": "PLTR",
-   "value": 177.56,
-   "time": "2026-12-07T21:00:00+00:00",
+   "value": 184.42,
+   "time": "2026-12-08T21:00:00+00:00",
    "source": "yahoo",
    "hist": [
     [
@@ -869,6 +881,10 @@
     [
      "2026-12-07",
      177.56
+    ],
+    [
+     "2026-12-08",
+     184.42
     ]
    ]
   },
@@ -1058,8 +1074,8 @@
   },
   {
    "name": "Cerebras",
-   "value": 98.28,
-   "time": "2026-12-07T21:00:01+00:00",
+   "value": 96.19,
+   "time": "2026-12-08T21:00:00+00:00",
    "source": "yahoo",
    "hist": [
     [
@@ -1141,6 +1157,10 @@
     [
      "2026-12-07",
      98.28
+    ],
+    [
+     "2026-12-08",
+     96.19
     ]
    ]
   },
@@ -1239,67 +1259,60 @@
  ],
  "news": [
   {
-   "title": "The Stock Market Is Doing Something Witnessed Only 2 Times in 155 Years -- and History Is Very Clear About What May Happen in 2027.",
-   "time": "2026-12-08T10:22:02+00:00",
+   "title": "AI Data Centers Need Landlords. 2 ETFs Own Them, and One Yields 5.11%",
+   "time": "2026-12-08T22:33:42+00:00",
+   "source": "yahoo",
+   "symbols": [
+    "S&P 500"
+   ]
+  },
+  {
+   "title": "Dow Jones Futures: Stocks Bounce But Watch These Levels With Fed Rate Hike, Nvidia 10-Q Ahead",
+   "time": "2026-12-08T22:27:09+00:00",
    "source": "yahoo",
    "symbols": [
     "S&P 500",
-    "NVDA"
-   ]
-  },
-  {
-   "title": "Anthropic Stock Is Up 40% Since Its IPO. What Happens Next May Shock Investors.",
-   "time": "2026-12-08T10:08:01+00:00",
-   "source": "yahoo",
-   "symbols": [
-    "ANT"
-   ]
-  },
-  {
-   "title": "Mitsubishi Heavy unit to share Taiwan incinerator profit gains",
-   "time": "2026-12-08T07:06:11+00:00",
-   "source": "yahoo",
-   "symbols": [
-    "三菱重工"
-   ]
-  },
-  {
-   "title": "Palantir Technologies (PLTR) Eyes $1 Billion Ukraine Defense Funding Lead Role",
-   "time": "2026-12-08T06:09:08+00:00",
-   "source": "yahoo",
-   "symbols": [
+    "ANT",
+    "NVDA",
     "PLTR"
    ]
   },
   {
-   "title": "World stocks advance after Nvidia and other AI stocks drag Wall St lower",
-   "time": "2026-12-08T05:10:09+00:00",
-   "source": "yahoo",
-   "symbols": [
-    "S&P 500",
-    "日経平均",
-    "ソフトバンクG"
-   ]
-  },
-  {
-   "title": "画像・写真 | 【福袋2027】ランディーズドーナツ、ブランド初の福袋登場 “紅白”トッピングの新作も 1枚目 - オリコンニュース",
-   "time": "2026-12-08T05:01:00+00:00",
-   "source": "オリコンニュース",
+   "title": "三洋化成工業、インドに合弁で販売子会社設立 - 京都新聞デジタル",
+   "time": "2026-12-08T20:20:00+00:00",
+   "source": "京都新聞デジタル",
    "symbols": [
     "サンマルクHD"
    ]
   },
   {
-   "title": "Cathie Wood’s ARK Invest Buys AMD Shares Worth Over $7M: Advanced Micro Devices Expands Into Physical AI With Robotec Deal",
-   "time": "2026-12-08T04:35:51+00:00",
+   "title": "Cathie Wood Just Bought $7.9 Million of This Red-Hot Chip Stock",
+   "time": "2026-12-08T20:09:46+00:00",
    "source": "yahoo",
    "symbols": [
     "Cerebras"
    ]
   },
   {
-   "title": "Currency, Not the Stocks, Left EFA Holders $118,770 Behind Its Hedged Twin on $300,000 Over Five Years",
-   "time": "2026-12-07T23:33:42+00:00",
+   "title": "SoftBank Group Stocks Jump 7.52% as Tokyo's AI Trade Snaps Back",
+   "time": "2026-12-08T18:45:49+00:00",
+   "source": "yahoo",
+   "symbols": [
+    "日経平均",
+    "ソフトバンクG"
+   ]
+  },
+  {
+   "title": "Nuclear Power Plant Equipment Market Forecast to Grow from $42.9 Billion (2025) to $55.3 Billion by 2034, Profiling BWX Technologies, Mitsubishi Heavy Industries, Westinghouse & Other Key Players",
+   "time": "2026-12-08T18:19:00+00:00",
+   "source": "yahoo",
+   "symbols": [
+    "三菱重工"
+   ]
+  },
+  {
+   "title": "BC-US-Foreign Exchange",
+   "time": "2026-12-08T15:01:32+00:00",
    "source": "yahoo",
    "symbols": [
     "USD/JPY"
