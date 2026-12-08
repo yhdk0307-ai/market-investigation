@@ -90,8 +90,8 @@
   },
   {
    "name": "USD/JPY",
-   "value": 160.318,
-   "time": "2026-12-07T22:44:18+00:00",
+   "value": 160.375,
+   "time": "2026-12-08T02:54:19+00:00",
    "source": "yahoo",
    "hist": [
     [
@@ -176,7 +176,11 @@
     ],
     [
      "2026-12-07",
-     160.318
+     160.74
+    ],
+    [
+     "2026-12-08",
+     160.375
     ]
    ]
   },
@@ -270,8 +274,8 @@
   },
   {
    "name": "日経平均",
-   "value": 59623.36,
-   "time": "2026-12-07T06:45:03+00:00",
+   "value": 59357.21,
+   "time": "2026-12-08T02:35:03+00:00",
    "source": "yahoo",
    "hist": [
     [
@@ -349,6 +353,14 @@
     [
      "2026-12-04",
      59944.7305
+    ],
+    [
+     "2026-12-07",
+     59623.3594
+    ],
+    [
+     "2026-12-08",
+     59357.2109
     ]
    ]
   },
@@ -410,8 +422,8 @@
   },
   {
    "name": "サンマルクHD",
-   "value": 2587.0,
-   "time": "2026-12-07T06:30:00+00:00",
+   "value": 2547.0,
+   "time": "2026-12-08T02:30:00+00:00",
    "source": "yahoo",
    "hist": [
     [
@@ -493,6 +505,10 @@
     [
      "2026-12-07",
      2587.0
+    ],
+    [
+     "2026-12-08",
+     2547.0
     ]
    ]
   },
@@ -587,7 +603,7 @@
   {
    "name": "三菱UFJ",
    "value": 3228.0,
-   "time": "2026-12-07T06:30:00+00:00",
+   "time": "2026-12-08T02:30:00+00:00",
    "source": "yahoo",
    "hist": [
     [
@@ -669,13 +685,17 @@
     [
      "2026-12-07",
      3228.0
+    ],
+    [
+     "2026-12-08",
+     3228.0
     ]
    ]
   },
   {
    "name": "アストロスケール",
-   "value": 886.0,
-   "time": "2026-12-07T06:30:00+00:00",
+   "value": 881.0,
+   "time": "2026-12-08T02:30:00+00:00",
    "source": "yahoo",
    "hist": [
     [
@@ -757,6 +777,10 @@
     [
      "2026-12-07",
      886.0
+    ],
+    [
+     "2026-12-08",
+     881.0
     ]
    ]
   },
@@ -850,8 +874,8 @@
   },
   {
    "name": "ソフトバンクG",
-   "value": 3127.0,
-   "time": "2026-12-07T06:30:00+00:00",
+   "value": 3168.0,
+   "time": "2026-12-08T02:30:00+00:00",
    "source": "yahoo",
    "hist": [
     [
@@ -933,13 +957,17 @@
     [
      "2026-12-07",
      3127.0
+    ],
+    [
+     "2026-12-08",
+     3168.0
     ]
    ]
   },
   {
    "name": "キオクシア",
-   "value": 10140.0,
-   "time": "2026-12-07T06:30:00+00:00",
+   "value": 9665.0,
+   "time": "2026-12-08T02:30:00+00:00",
    "source": "yahoo",
    "hist": [
     [
@@ -1021,6 +1049,10 @@
     [
      "2026-12-07",
      10140.0
+    ],
+    [
+     "2026-12-08",
+     9665.0
     ]
    ]
   },
@@ -1114,8 +1146,8 @@
   },
   {
    "name": "三菱重工",
-   "value": 3020.0,
-   "time": "2026-12-07T06:30:00+00:00",
+   "value": 2993.0,
+   "time": "2026-12-08T02:30:00+00:00",
    "source": "yahoo",
    "hist": [
     [
@@ -1197,14 +1229,18 @@
     [
      "2026-12-07",
      3020.0
+    ],
+    [
+     "2026-12-08",
+     2993.0
     ]
    ]
   }
  ],
  "news": [
   {
-   "title": "Stock Market Today, Dec. 7: Nasdaq Tumbles as Nvidia's CEO Controversy and Anthropic's AI Slowdown Warning Rattle Wall Street",
-   "time": "2026-12-07T22:32:13+00:00",
+   "title": "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
+   "time": "2026-12-08T02:38:04+00:00",
    "source": "yahoo",
    "symbols": [
     "S&P 500",
@@ -1213,35 +1249,36 @@
    ]
   },
   {
-   "title": "Why Cisco isn't worried about AI infrastructure spending: CEO explains",
-   "time": "2026-12-07T22:18:42+00:00",
+   "title": "Currency, Not the Stocks, Left EFA Holders $118,770 Behind Its Hedged Twin on $300,000 Over Five Years",
+   "time": "2026-12-07T23:33:42+00:00",
+   "source": "yahoo",
+   "symbols": [
+    "USD/JPY"
+   ]
+  },
+  {
+   "title": "BC-Nikkei 225 Futures",
+   "time": "2026-12-07T23:30:13+00:00",
+   "source": "yahoo",
+   "symbols": [
+    "USD/JPY",
+    "日経平均"
+   ]
+  },
+  {
+   "title": "5 Best New Stocks to Buy for 2027",
+   "time": "2026-12-07T22:50:36+00:00",
    "source": "yahoo",
    "symbols": [
     "Cerebras"
    ]
   },
   {
-   "title": "CrowdStrike vs. Palantir: Which Stock Is the Better Buy for 2027?",
-   "time": "2026-12-07T21:30:02+00:00",
+   "title": "Ukraine’s MDP seeks $1bn funding round with Palantir as potential lead investor",
+   "time": "2026-12-07T22:36:22+00:00",
    "source": "yahoo",
    "symbols": [
     "PLTR"
-   ]
-  },
-  {
-   "title": "Japan Has a Lot of Value, This Fund Manager Says. Where He’s Investing.",
-   "time": "2026-12-07T21:26:00+00:00",
-   "source": "yahoo",
-   "symbols": [
-    "日経平均"
-   ]
-  },
-  {
-   "title": "Toyota Stock and Other Japanese Exporters in Focus as a Weak Yen Lifts Earnings",
-   "time": "2026-12-07T21:11:46+00:00",
-   "source": "yahoo",
-   "symbols": [
-    "USD/JPY"
    ]
   },
   {
