@@ -90,8 +90,8 @@
   },
   {
    "name": "USD/JPY",
-   "value": 160.375,
-   "time": "2026-12-08T02:54:19+00:00",
+   "value": 160.473,
+   "time": "2026-12-08T07:44:54+00:00",
    "source": "yahoo",
    "hist": [
     [
@@ -180,7 +180,7 @@
     ],
     [
      "2026-12-08",
-     160.375
+     160.473
     ]
    ]
   },
@@ -274,8 +274,8 @@
   },
   {
    "name": "日経平均",
-   "value": 59357.21,
-   "time": "2026-12-08T02:35:03+00:00",
+   "value": 60012.33,
+   "time": "2026-12-08T06:45:03+00:00",
    "source": "yahoo",
    "hist": [
     [
@@ -360,7 +360,7 @@
     ],
     [
      "2026-12-08",
-     59357.2109
+     60012.3281
     ]
    ]
   },
@@ -422,8 +422,8 @@
   },
   {
    "name": "サンマルクHD",
-   "value": 2547.0,
-   "time": "2026-12-08T02:30:00+00:00",
+   "value": 2545.0,
+   "time": "2026-12-08T06:30:00+00:00",
    "source": "yahoo",
    "hist": [
     [
@@ -508,7 +508,7 @@
     ],
     [
      "2026-12-08",
-     2547.0
+     2545.0
     ]
    ]
   },
@@ -602,8 +602,8 @@
   },
   {
    "name": "三菱UFJ",
-   "value": 3228.0,
-   "time": "2026-12-08T02:30:00+00:00",
+   "value": 3257.0,
+   "time": "2026-12-08T06:30:00+00:00",
    "source": "yahoo",
    "hist": [
     [
@@ -688,14 +688,14 @@
     ],
     [
      "2026-12-08",
-     3228.0
+     3257.0
     ]
    ]
   },
   {
    "name": "アストロスケール",
-   "value": 881.0,
-   "time": "2026-12-08T02:30:00+00:00",
+   "value": 886.0,
+   "time": "2026-12-08T06:30:00+00:00",
    "source": "yahoo",
    "hist": [
     [
@@ -780,7 +780,7 @@
     ],
     [
      "2026-12-08",
-     881.0
+     886.0
     ]
    ]
   },
@@ -874,8 +874,8 @@
   },
   {
    "name": "ソフトバンクG",
-   "value": 3168.0,
-   "time": "2026-12-08T02:30:00+00:00",
+   "value": 3362.0,
+   "time": "2026-12-08T06:30:00+00:00",
    "source": "yahoo",
    "hist": [
     [
@@ -960,14 +960,14 @@
     ],
     [
      "2026-12-08",
-     3168.0
+     3362.0
     ]
    ]
   },
   {
    "name": "キオクシア",
-   "value": 9665.0,
-   "time": "2026-12-08T02:30:00+00:00",
+   "value": 9942.0,
+   "time": "2026-12-08T06:30:00+00:00",
    "source": "yahoo",
    "hist": [
     [
@@ -1052,7 +1052,7 @@
     ],
     [
      "2026-12-08",
-     9665.0
+     9942.0
     ]
    ]
   },
@@ -1146,8 +1146,8 @@
   },
   {
    "name": "三菱重工",
-   "value": 2993.0,
-   "time": "2026-12-08T02:30:00+00:00",
+   "value": 3007.0,
+   "time": "2026-12-08T06:30:00+00:00",
    "source": "yahoo",
    "hist": [
     [
@@ -1232,15 +1232,66 @@
     ],
     [
      "2026-12-08",
-     2993.0
+     3007.0
     ]
    ]
   }
  ],
  "news": [
   {
+   "title": "Taiwan weighs tighter export controls on advanced chips",
+   "time": "2026-12-08T07:36:18+00:00",
+   "source": "yahoo",
+   "symbols": [
+    "NVDA"
+   ]
+  },
+  {
+   "title": "Mitsubishi Heavy unit to share Taiwan incinerator profit gains",
+   "time": "2026-12-08T07:06:11+00:00",
+   "source": "yahoo",
+   "symbols": [
+    "三菱重工"
+   ]
+  },
+  {
+   "title": "Palantir Technologies (PLTR) Eyes $1 Billion Ukraine Defense Funding Lead Role",
+   "time": "2026-12-08T06:09:08+00:00",
+   "source": "yahoo",
+   "symbols": [
+    "PLTR"
+   ]
+  },
+  {
+   "title": "Asian stocks advance after Nvidia and other AI stocks drag Wall St lower",
+   "time": "2026-12-08T05:10:09+00:00",
+   "source": "yahoo",
+   "symbols": [
+    "日経平均",
+    "NVDA",
+    "ソフトバンクG"
+   ]
+  },
+  {
+   "title": "画像・写真 | 【福袋2027】ランディーズドーナツ、ブランド初の福袋登場 “紅白”トッピングの新作も 1枚目 - オリコンニュース",
+   "time": "2026-12-08T05:01:00+00:00",
+   "source": "オリコンニュース",
+   "symbols": [
+    "サンマルクHD"
+   ]
+  },
+  {
+   "title": "Cathie Wood’s ARK Invest Buys AMD Shares Worth Over $7M: Advanced Micro Devices Expands Into Physical AI With Robotec Deal",
+   "time": "2026-12-08T04:35:51+00:00",
+   "source": "yahoo",
+   "symbols": [
+    "NVDA",
+    "Cerebras"
+   ]
+  },
+  {
    "title": "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
-   "time": "2026-12-08T02:38:04+00:00",
+   "time": "2026-12-08T04:16:20+00:00",
    "source": "yahoo",
    "symbols": [
     "S&P 500",
@@ -1254,39 +1305,6 @@
    "source": "yahoo",
    "symbols": [
     "USD/JPY"
-   ]
-  },
-  {
-   "title": "BC-Nikkei 225 Futures",
-   "time": "2026-12-07T23:30:13+00:00",
-   "source": "yahoo",
-   "symbols": [
-    "USD/JPY",
-    "日経平均"
-   ]
-  },
-  {
-   "title": "5 Best New Stocks to Buy for 2027",
-   "time": "2026-12-07T22:50:36+00:00",
-   "source": "yahoo",
-   "symbols": [
-    "Cerebras"
-   ]
-  },
-  {
-   "title": "Ukraine’s MDP seeks $1bn funding round with Palantir as potential lead investor",
-   "time": "2026-12-07T22:36:22+00:00",
-   "source": "yahoo",
-   "symbols": [
-    "PLTR"
-   ]
-  },
-  {
-   "title": "What Arm Holdings Short Seller Report Means For Shareholders",
-   "time": "2026-12-07T21:10:24+00:00",
-   "source": "yahoo",
-   "symbols": [
-    "ソフトバンクG"
    ]
   },
   {
@@ -1304,22 +1322,6 @@
    "source": "yahoo",
    "symbols": [
     "三菱UFJ"
-   ]
-  },
-  {
-   "title": "「大阿蘇牛乳」を味わって熊本復興支援 サンマルクカフェで抹茶ラテなど5種が期間限定登場 売上の一部を義援金に - 山陽新聞",
-   "time": "2026-12-07T04:52:23+00:00",
-   "source": "山陽新聞",
-   "symbols": [
-    "サンマルクHD"
-   ]
-  },
-  {
-   "title": "Mitsubishi Heavy Industries (TSE:7011) Stock May Be 17% Undervalued Despite Vietnam Turbine Deal",
-   "time": "2026-12-03T17:14:59+00:00",
-   "source": "yahoo",
-   "symbols": [
-    "三菱重工"
    ]
   },
   {
