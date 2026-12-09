@@ -2,14 +2,10 @@
  "prices": [
   {
    "name": "VT",
-   "value": 150.14,
-   "time": "2026-12-08T21:00:00+00:00",
+   "value": 150.5,
+   "time": "2026-12-09T21:00:00+00:00",
    "source": "yahoo",
    "hist": [
-    [
-     "2026-11-09",
-     155.68
-    ],
     [
      "2026-11-10",
      154.94
@@ -89,13 +85,17 @@
     [
      "2026-12-08",
      150.14
+    ],
+    [
+     "2026-12-09",
+     150.5
     ]
    ]
   },
   {
    "name": "USD/JPY",
-   "value": 161.23,
-   "time": "2026-12-09T11:02:32+00:00",
+   "value": 160.967,
+   "time": "2026-12-09T22:44:30+00:00",
    "source": "yahoo",
    "hist": [
     [
@@ -184,20 +184,16 @@
     ],
     [
      "2026-12-09",
-     161.23
+     160.967
     ]
    ]
   },
   {
    "name": "S&P 500",
-   "value": 7257.08,
-   "time": "2026-12-08T21:27:48+00:00",
+   "value": 7258.07,
+   "time": "2026-12-09T21:52:42+00:00",
    "source": "yahoo",
    "hist": [
-    [
-     "2026-11-09",
-     7549.9399
-    ],
     [
      "2026-11-10",
      7520.9302
@@ -277,6 +273,10 @@
     [
      "2026-12-08",
      7257.0801
+    ],
+    [
+     "2026-12-09",
+     7258.0698
     ]
    ]
   },
@@ -369,17 +369,13 @@
     [
      "2026-12-08",
      60012.3281
-    ],
-    [
-     "2026-12-09",
-     59354.9883
     ]
    ]
   },
   {
    "name": "ANT",
-   "value": 116.8,
-   "time": "2026-12-08T21:00:01+00:00",
+   "value": 118.47,
+   "time": "2026-12-09T21:00:01+00:00",
    "source": "yahoo",
    "hist": [
     [
@@ -433,6 +429,10 @@
     [
      "2026-12-08",
      116.8
+    ],
+    [
+     "2026-12-09",
+     118.47
     ]
    ]
   },
@@ -534,14 +534,10 @@
   },
   {
    "name": "NVDA",
-   "value": 129.86,
-   "time": "2026-12-08T21:00:00+00:00",
+   "value": 132.82,
+   "time": "2026-12-09T21:00:01+00:00",
    "source": "yahoo",
    "hist": [
-    [
-     "2026-11-09",
-     178.67
-    ],
     [
      "2026-11-10",
      168.89
@@ -621,6 +617,10 @@
     [
      "2026-12-08",
      129.86
+    ],
+    [
+     "2026-12-09",
+     132.82
     ]
    ]
   },
@@ -818,14 +818,10 @@
   },
   {
    "name": "PLTR",
-   "value": 184.42,
-   "time": "2026-12-08T21:00:00+00:00",
+   "value": 188.41,
+   "time": "2026-12-09T21:00:00+00:00",
    "source": "yahoo",
    "hist": [
-    [
-     "2026-11-09",
-     169.2
-    ],
     [
      "2026-11-10",
      168.82
@@ -905,6 +901,10 @@
     [
      "2026-12-08",
      184.42
+    ],
+    [
+     "2026-12-09",
+     188.41
     ]
    ]
   },
@@ -1102,14 +1102,10 @@
   },
   {
    "name": "Cerebras",
-   "value": 96.19,
-   "time": "2026-12-08T21:00:00+00:00",
+   "value": 106.02,
+   "time": "2026-12-09T21:00:01+00:00",
    "source": "yahoo",
    "hist": [
-    [
-     "2026-11-09",
-     96.7
-    ],
     [
      "2026-11-10",
      93.66
@@ -1189,6 +1185,10 @@
     [
      "2026-12-08",
      96.19
+    ],
+    [
+     "2026-12-09",
+     106.02
     ]
    ]
   },
@@ -1291,52 +1291,55 @@
  ],
  "news": [
   {
-   "title": "Big Tech AI spending on track to top $1 trillion, rivaling dot-com telecom boom: Chart of the Day",
-   "time": "2026-12-09T11:00:00+00:00",
+   "title": "Dow Jones Futures: Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
+   "time": "2026-12-09T22:37:56+00:00",
    "source": "yahoo",
    "symbols": [
-    "S&P 500"
+    "S&P 500",
+    "ANT",
+    "NVDA",
+    "PLTR"
    ]
   },
   {
-   "title": "Nvidia now has espionage-thriller levels of risk — which is exactly what Wall Street hates most",
-   "time": "2026-12-09T11:00:00+00:00",
+   "title": "East Japan Railway (TSE:9020) Stock Looks Undervalued Based On Its Earnings",
+   "time": "2026-12-09T21:14:35+00:00",
    "source": "yahoo",
    "symbols": [
-    "NVDA"
+    "USD/JPY"
    ]
   },
   {
-   "title": "Nvidia Outlook Damps Asian Stock Markets",
-   "time": "2026-12-09T10:35:24+00:00",
-   "source": "yahoo",
-   "symbols": [
-    "日経平均",
-    "NVDA"
-   ]
-  },
-  {
-   "title": "Exclusive: Anthropic, Lightspeed back startup to tackle AI usage",
-   "time": "2026-12-09T10:00:05+00:00",
-   "source": "yahoo",
-   "symbols": [
-    "ANT"
-   ]
-  },
-  {
-   "title": "David Tepper and 108 Other Big Funds Piled Into Chip Stocks. SiTime Is 56% Below Its High. Time to Buy?",
-   "time": "2026-12-09T09:43:10+00:00",
+   "title": "3 AI Stocks With Revenue Growth Over 20%",
+   "time": "2026-12-09T20:14:19+00:00",
    "source": "yahoo",
    "symbols": [
     "Cerebras"
    ]
   },
   {
-   "title": "The Inverse Cramer ETF Firm Just Filed a Fund That Rates CEOs’ Faces",
-   "time": "2026-12-09T09:32:03+00:00",
+   "title": "Kioxia Stocks Fall 5.68% as Memory Shares Slide Ahead of a 2.2 Trillion Yen Buyback",
+   "time": "2026-12-09T18:35:28+00:00",
    "source": "yahoo",
    "symbols": [
-    "PLTR"
+    "日経平均",
+    "キオクシア"
+   ]
+  },
+  {
+   "title": "Low Carbon Infrastructure and I Squared Capital Declare Final Investment Decision and Commit to Build Broadwing Energy, a Landmark Carbon Capture Power Plant in Illinois",
+   "time": "2026-12-09T14:30:00+00:00",
+   "source": "yahoo",
+   "symbols": [
+    "三菱重工"
+   ]
+  },
+  {
+   "title": "BoC, Fed Set to Raise Rates in Tandem, Risks Tilted Toward Further Canadian Dollar Weakness, MUFG Says",
+   "time": "2026-12-09T11:58:24+00:00",
+   "source": "yahoo",
+   "symbols": [
+    "三菱UFJ"
    ]
   },
   {
@@ -1348,38 +1351,12 @@
    ]
   },
   {
-   "title": "BoJ poised to raise rates as Japan’s economy shrinks",
-   "time": "2026-12-09T05:21:18+00:00",
-   "source": "yahoo",
-   "symbols": [
-    "USD/JPY",
-    "三菱UFJ"
-   ]
-  },
-  {
    "title": "SoftBank Group Stocks Jump 7.52% as Tokyo's AI Trade Snaps Back",
    "time": "2026-12-08T18:45:49+00:00",
    "source": "yahoo",
    "symbols": [
     "日経平均",
     "ソフトバンクG"
-   ]
-  },
-  {
-   "title": "Nuclear Power Plant Equipment Market Forecast to Grow from $42.9 Billion (2025) to $55.3 Billion by 2034, Profiling BWX Technologies, Mitsubishi Heavy Industries, Westinghouse & Other Key Players",
-   "time": "2026-12-08T18:19:00+00:00",
-   "source": "yahoo",
-   "symbols": [
-    "三菱重工"
-   ]
-  },
-  {
-   "title": "Kioxia Stocks Rise 4.07% on 2.2 Trillion Yen Buyback and U.S. Listing Plan",
-   "time": "2026-12-07T19:00:09+00:00",
-   "source": "yahoo",
-   "symbols": [
-    "日経平均",
-    "キオクシア"
    ]
   },
   {
