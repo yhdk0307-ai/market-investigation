@@ -94,8 +94,8 @@
   },
   {
    "name": "USD/JPY",
-   "value": 161.173,
-   "time": "2026-12-09T06:48:55+00:00",
+   "value": 161.23,
+   "time": "2026-12-09T11:02:32+00:00",
    "source": "yahoo",
    "hist": [
     [
@@ -184,7 +184,7 @@
     ],
     [
      "2026-12-09",
-     161.173
+     161.23
     ]
    ]
   },
@@ -283,7 +283,7 @@
   {
    "name": "日経平均",
    "value": 59354.99,
-   "time": "2026-12-09T06:30:01+00:00",
+   "time": "2026-12-09T06:45:03+00:00",
    "source": "yahoo",
    "hist": [
     [
@@ -1291,29 +1291,60 @@
  ],
  "news": [
   {
-   "title": "Chip Stocks Plunged in November. Is It Time to Buy Semiconductor Stocks for 2027?",
-   "time": "2026-12-09T06:27:16+00:00",
+   "title": "Big Tech AI spending on track to top $1 trillion, rivaling dot-com telecom boom: Chart of the Day",
+   "time": "2026-12-09T11:00:00+00:00",
+   "source": "yahoo",
+   "symbols": [
+    "S&P 500"
+   ]
+  },
+  {
+   "title": "Nvidia now has espionage-thriller levels of risk — which is exactly what Wall Street hates most",
+   "time": "2026-12-09T11:00:00+00:00",
    "source": "yahoo",
    "symbols": [
     "NVDA"
    ]
   },
   {
-   "title": "Cathie Wood’s ARK Invest Loads Up On This Nuclear Energy Stock Even As It Offloads NVDA, META, CRWD, NET, PLTR",
-   "time": "2026-12-09T05:58:55+00:00",
+   "title": "Nvidia Outlook Damps Asian Stock Markets",
+   "time": "2026-12-09T10:35:24+00:00",
    "source": "yahoo",
    "symbols": [
-    "NVDA",
+    "日経平均",
+    "NVDA"
+   ]
+  },
+  {
+   "title": "Exclusive: Anthropic, Lightspeed back startup to tackle AI usage",
+   "time": "2026-12-09T10:00:05+00:00",
+   "source": "yahoo",
+   "symbols": [
+    "ANT"
+   ]
+  },
+  {
+   "title": "David Tepper and 108 Other Big Funds Piled Into Chip Stocks. SiTime Is 56% Below Its High. Time to Buy?",
+   "time": "2026-12-09T09:43:10+00:00",
+   "source": "yahoo",
+   "symbols": [
+    "Cerebras"
+   ]
+  },
+  {
+   "title": "The Inverse Cramer ETF Firm Just Filed a Fund That Rates CEOs’ Faces",
+   "time": "2026-12-09T09:32:03+00:00",
+   "source": "yahoo",
+   "symbols": [
     "PLTR"
    ]
   },
   {
-   "title": "AI Token Use Skyrocketed This Year. Here's What It Means for Anthropic in 2027",
-   "time": "2026-12-09T05:27:45+00:00",
-   "source": "yahoo",
+   "title": "１００％占有でも合併容認 - 京都新聞デジタル",
+   "time": "2026-12-09T09:32:01+00:00",
+   "source": "京都新聞デジタル",
    "symbols": [
-    "ANT",
-    "NVDA"
+    "サンマルクHD"
    ]
   },
   {
@@ -1323,40 +1354,6 @@
    "symbols": [
     "USD/JPY",
     "三菱UFJ"
-   ]
-  },
-  {
-   "title": "The Stock Market Just Flashed a Warning for Only the 6th Time in 156 Years, and History Is Clear About Where the S&P 500 Is Headed Next",
-   "time": "2026-12-09T04:35:01+00:00",
-   "source": "yahoo",
-   "symbols": [
-    "S&P 500",
-    "NVDA"
-   ]
-  },
-  {
-   "title": "BC-Nikkei 225 Futures",
-   "time": "2026-12-08T23:30:13+00:00",
-   "source": "yahoo",
-   "symbols": [
-    "USD/JPY",
-    "日経平均"
-   ]
-  },
-  {
-   "title": "三洋化成工業、インドに合弁で販売子会社設立 - 京都新聞デジタル",
-   "time": "2026-12-08T20:20:00+00:00",
-   "source": "京都新聞デジタル",
-   "symbols": [
-    "サンマルクHD"
-   ]
-  },
-  {
-   "title": "Cathie Wood Just Bought $7.9 Million of This Red-Hot Chip Stock",
-   "time": "2026-12-08T20:09:46+00:00",
-   "source": "yahoo",
-   "symbols": [
-    "Cerebras"
    ]
   },
   {
