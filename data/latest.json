@@ -94,8 +94,8 @@
   },
   {
    "name": "USD/JPY",
-   "value": 160.724,
-   "time": "2026-12-08T22:44:41+00:00",
+   "value": 160.74,
+   "time": "2026-12-08T23:59:53+00:00",
    "source": "yahoo",
    "hist": [
     [
@@ -184,7 +184,7 @@
     ],
     [
      "2026-12-08",
-     160.724
+     160.74
     ]
    ]
   },
@@ -1259,22 +1259,23 @@
  ],
  "news": [
   {
-   "title": "AI Data Centers Need Landlords. 2 ETFs Own Them, and One Yields 5.11%",
-   "time": "2026-12-08T22:33:42+00:00",
-   "source": "yahoo",
-   "symbols": [
-    "S&P 500"
-   ]
-  },
-  {
    "title": "Dow Jones Futures: Stocks Bounce But Watch These Levels With Fed Rate Hike, Nvidia 10-Q Ahead",
-   "time": "2026-12-08T22:27:09+00:00",
+   "time": "2026-12-08T23:38:56+00:00",
    "source": "yahoo",
    "symbols": [
     "S&P 500",
     "ANT",
     "NVDA",
     "PLTR"
+   ]
+  },
+  {
+   "title": "BC-Nikkei 225 Futures",
+   "time": "2026-12-08T23:30:13+00:00",
+   "source": "yahoo",
+   "symbols": [
+    "USD/JPY",
+    "日経平均"
    ]
   },
   {
@@ -1308,14 +1309,6 @@
    "source": "yahoo",
    "symbols": [
     "三菱重工"
-   ]
-  },
-  {
-   "title": "BC-US-Foreign Exchange",
-   "time": "2026-12-08T15:01:32+00:00",
-   "source": "yahoo",
-   "symbols": [
-    "USD/JPY"
    ]
   },
   {
