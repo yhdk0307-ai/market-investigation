@@ -94,14 +94,10 @@
   },
   {
    "name": "USD/JPY",
-   "value": 160.74,
-   "time": "2026-12-08T23:59:53+00:00",
+   "value": 161.173,
+   "time": "2026-12-09T06:48:55+00:00",
    "source": "yahoo",
    "hist": [
-    [
-     "2026-11-09",
-     158.292
-    ],
     [
      "2026-11-10",
      157.983
@@ -184,7 +180,11 @@
     ],
     [
      "2026-12-08",
-     160.74
+     160.332
+    ],
+    [
+     "2026-12-09",
+     161.173
     ]
    ]
   },
@@ -282,8 +282,8 @@
   },
   {
    "name": "日経平均",
-   "value": 60012.33,
-   "time": "2026-12-08T06:45:03+00:00",
+   "value": 59354.99,
+   "time": "2026-12-09T06:30:01+00:00",
    "source": "yahoo",
    "hist": [
     [
@@ -365,6 +365,14 @@
     [
      "2026-12-07",
      59623.3594
+    ],
+    [
+     "2026-12-08",
+     60012.3281
+    ],
+    [
+     "2026-12-09",
+     59354.9883
     ]
    ]
   },
@@ -431,7 +439,7 @@
   {
    "name": "サンマルクHD",
    "value": 2545.0,
-   "time": "2026-12-08T06:30:00+00:00",
+   "time": "2026-12-09T06:30:00+00:00",
    "source": "yahoo",
    "hist": [
     [
@@ -516,6 +524,10 @@
     ],
     [
      "2026-12-08",
+     2545.0
+    ],
+    [
+     "2026-12-09",
      2545.0
     ]
    ]
@@ -614,8 +626,8 @@
   },
   {
    "name": "三菱UFJ",
-   "value": 3257.0,
-   "time": "2026-12-08T06:30:00+00:00",
+   "value": 3167.0,
+   "time": "2026-12-09T06:30:00+00:00",
    "source": "yahoo",
    "hist": [
     [
@@ -701,13 +713,17 @@
     [
      "2026-12-08",
      3257.0
+    ],
+    [
+     "2026-12-09",
+     3167.0
     ]
    ]
   },
   {
    "name": "アストロスケール",
-   "value": 886.0,
-   "time": "2026-12-08T06:30:00+00:00",
+   "value": 845.0,
+   "time": "2026-12-09T06:30:00+00:00",
    "source": "yahoo",
    "hist": [
     [
@@ -793,6 +809,10 @@
     [
      "2026-12-08",
      886.0
+    ],
+    [
+     "2026-12-09",
+     845.0
     ]
    ]
   },
@@ -890,8 +910,8 @@
   },
   {
    "name": "ソフトバンクG",
-   "value": 3362.0,
-   "time": "2026-12-08T06:30:00+00:00",
+   "value": 3300.0,
+   "time": "2026-12-09T06:30:00+00:00",
    "source": "yahoo",
    "hist": [
     [
@@ -977,13 +997,17 @@
     [
      "2026-12-08",
      3362.0
+    ],
+    [
+     "2026-12-09",
+     3300.0
     ]
    ]
   },
   {
    "name": "キオクシア",
-   "value": 9942.0,
-   "time": "2026-12-08T06:30:00+00:00",
+   "value": 9377.0,
+   "time": "2026-12-09T06:30:00+00:00",
    "source": "yahoo",
    "hist": [
     [
@@ -1069,6 +1093,10 @@
     [
      "2026-12-08",
      9942.0
+    ],
+    [
+     "2026-12-09",
+     9377.0
     ]
    ]
   },
@@ -1166,8 +1194,8 @@
   },
   {
    "name": "三菱重工",
-   "value": 3007.0,
-   "time": "2026-12-08T06:30:00+00:00",
+   "value": 3031.0,
+   "time": "2026-12-09T06:30:00+00:00",
    "source": "yahoo",
    "hist": [
     [
@@ -1253,20 +1281,57 @@
     [
      "2026-12-08",
      3007.0
+    ],
+    [
+     "2026-12-09",
+     3031.0
     ]
    ]
   }
  ],
  "news": [
   {
-   "title": "Dow Jones Futures: Stocks Bounce But Watch These Levels With Fed Rate Hike, Nvidia 10-Q Ahead",
-   "time": "2026-12-08T23:38:56+00:00",
+   "title": "Chip Stocks Plunged in November. Is It Time to Buy Semiconductor Stocks for 2027?",
+   "time": "2026-12-09T06:27:16+00:00",
+   "source": "yahoo",
+   "symbols": [
+    "NVDA"
+   ]
+  },
+  {
+   "title": "Cathie Wood’s ARK Invest Loads Up On This Nuclear Energy Stock Even As It Offloads NVDA, META, CRWD, NET, PLTR",
+   "time": "2026-12-09T05:58:55+00:00",
+   "source": "yahoo",
+   "symbols": [
+    "NVDA",
+    "PLTR"
+   ]
+  },
+  {
+   "title": "AI Token Use Skyrocketed This Year. Here's What It Means for Anthropic in 2027",
+   "time": "2026-12-09T05:27:45+00:00",
+   "source": "yahoo",
+   "symbols": [
+    "ANT",
+    "NVDA"
+   ]
+  },
+  {
+   "title": "BoJ poised to raise rates as Japan’s economy shrinks",
+   "time": "2026-12-09T05:21:18+00:00",
+   "source": "yahoo",
+   "symbols": [
+    "USD/JPY",
+    "三菱UFJ"
+   ]
+  },
+  {
+   "title": "The Stock Market Just Flashed a Warning for Only the 6th Time in 156 Years, and History Is Clear About Where the S&P 500 Is Headed Next",
+   "time": "2026-12-09T04:35:01+00:00",
    "source": "yahoo",
    "symbols": [
     "S&P 500",
-    "ANT",
-    "NVDA",
-    "PLTR"
+    "NVDA"
    ]
   },
   {
@@ -1318,14 +1383,6 @@
    "symbols": [
     "日経平均",
     "キオクシア"
-   ]
-  },
-  {
-   "title": "TCW Steel City Serves as Administrative Agent on Acquisition Financing for EPIC Piping LLC",
-   "time": "2026-12-07T14:05:00+00:00",
-   "source": "yahoo",
-   "symbols": [
-    "三菱UFJ"
    ]
   },
   {
