@@ -94,8 +94,8 @@
   },
   {
    "name": "USD/JPY",
-   "value": 161.07,
-   "time": "2026-12-10T10:29:42+00:00",
+   "value": 161.334,
+   "time": "2026-12-10T14:16:51+00:00",
    "source": "yahoo",
    "hist": [
     [
@@ -184,7 +184,7 @@
     ],
     [
      "2026-12-10",
-     161.07
+     161.334
     ]
    ]
   },
@@ -1295,62 +1295,77 @@
  ],
  "news": [
   {
-   "title": "Warren Buffett said rate forecasters ‘look very foolish very fast.’ The Fed’s forecasts were right twice in 11 tries, and it just penciled in 2 more hikes",
-   "time": "2026-12-10T10:12:00+00:00",
+   "title": "Jensen Huang's $1 salary & other details from Nvidia's delayed 10-Q filing",
+   "time": "2026-12-10T14:09:24+00:00",
+   "source": "yahoo",
+   "symbols": [
+    "NVDA"
+   ]
+  },
+  {
+   "title": "Elliott Took Big Stakes in These 5 Stocks. Here’s What $1,000 in Each Has Become.",
+   "time": "2026-12-10T14:08:31+00:00",
    "source": "yahoo",
    "symbols": [
     "S&P 500"
    ]
   },
   {
-   "title": "US Stock Futures Fall as Nvidia Warns of Potential Fines and Investors Await Inflation Data Following Fed Rate Hike: Dow Jones, S&P, Nasdaq, Wall Street",
-   "time": "2026-12-10T09:57:31+00:00",
-   "source": "yahoo",
-   "symbols": [
-    "S&P 500",
-    "NVDA"
-   ]
-  },
-  {
-   "title": "Aker shares slide after Nscale pauses $45bn Anthropic data centre project",
-   "time": "2026-12-10T09:05:53+00:00",
+   "title": "Apollo Named to Inc.'s Best in Business and Ranks in Top 100 of Deloitte Technology Fast 500",
+   "time": "2026-12-10T14:00:00+00:00",
    "source": "yahoo",
    "symbols": [
     "ANT"
    ]
   },
   {
-   "title": "Cathie Wood’s ARK Invest Doubles Down On XE, BEAM, CRSP, KTOS Stocks — Offloads AMD, NVDA, PLTR, SHOP",
-   "time": "2026-12-10T06:50:35+00:00",
-   "source": "yahoo",
-   "symbols": [
-    "NVDA",
-    "PLTR"
-   ]
-  },
-  {
-   "title": "「それが大人の贅沢」フライングタイガーの“カードシャッフル機”に「切実に欲しい」「シャッフル問題解決」 - オリコンニュース",
-   "time": "2026-12-10T06:10:00+00:00",
-   "source": "オリコンニュース",
+   "title": "【アナリスト予想】トリドールＨ、27年3月期経常予想。対前週0.9%上昇。(アイフィス株予報) - Yahoo!ファイナンス",
+   "time": "2026-12-10T13:46:23+00:00",
+   "source": "Yahoo!ファイナンス",
    "symbols": [
     "サンマルクHD"
    ]
   },
   {
-   "title": "Asia FX: Yen steadies near 161 as dollar firms after Fed hike",
+   "title": "Cerebras Systems Has Plummeted 43% Since Its May IPO: This Respected Wall Street Bank Predicts 125% Gains Despite Chatter",
+   "time": "2026-12-10T13:45:36+00:00",
+   "source": "yahoo",
+   "symbols": [
+    "NVDA",
+    "Cerebras"
+   ]
+  },
+  {
+   "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+   "time": "2026-12-10T13:00:00+00:00",
+   "source": "yahoo",
+   "symbols": [
+    "PLTR"
+   ]
+  },
+  {
+   "title": "LCI to build Broadwing Energy plant in Illinois",
+   "time": "2026-12-10T10:56:23+00:00",
+   "source": "yahoo",
+   "symbols": [
+    "三菱重工"
+   ]
+  },
+  {
+   "title": "US Fed, Nvidia Outcomes Lift Asian Stock Markets",
+   "time": "2026-12-10T10:44:20+00:00",
+   "source": "yahoo",
+   "symbols": [
+    "日経平均",
+    "ソフトバンクG"
+   ]
+  },
+  {
+   "title": "Dollar reclaims footing near 21-month high after hawkish Fed hike",
    "time": "2026-12-10T04:35:06+00:00",
    "source": "yahoo",
    "symbols": [
     "USD/JPY"
-   ]
-  },
-  {
-   "title": "US futures sink and global stocks are mixed after the Fed hikes rates",
-   "time": "2026-12-10T04:29:05+00:00",
-   "source": "yahoo",
-   "symbols": [
-    "ソフトバンクG",
-    "キオクシア"
    ]
   },
   {
@@ -1362,28 +1377,12 @@
    ]
   },
   {
-   "title": "BC-Nikkei 225 Futures",
-   "time": "2026-12-09T23:30:14+00:00",
+   "title": "Kioxia Stocks Fall 5.68% as Memory Shares Slide Ahead of a 2.2 Trillion Yen Buyback",
+   "time": "2026-12-09T18:35:28+00:00",
    "source": "yahoo",
    "symbols": [
-    "USD/JPY",
-    "日経平均"
-   ]
-  },
-  {
-   "title": "3 AI Stocks With Revenue Growth Over 20%",
-   "time": "2026-12-09T20:14:19+00:00",
-   "source": "yahoo",
-   "symbols": [
-    "Cerebras"
-   ]
-  },
-  {
-   "title": "Low Carbon Infrastructure and I Squared Capital Declare Final Investment Decision and Commit to Build Broadwing Energy, a Landmark Carbon Capture Power Plant in Illinois",
-   "time": "2026-12-09T14:30:00+00:00",
-   "source": "yahoo",
-   "symbols": [
-    "三菱重工"
+    "日経平均",
+    "キオクシア"
    ]
   },
   {
