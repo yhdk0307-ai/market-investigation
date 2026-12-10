@@ -94,8 +94,8 @@
   },
   {
    "name": "USD/JPY",
-   "value": 161.076,
-   "time": "2026-12-10T04:02:29+00:00",
+   "value": 161.07,
+   "time": "2026-12-10T10:29:42+00:00",
    "source": "yahoo",
    "hist": [
     [
@@ -184,7 +184,7 @@
     ],
     [
      "2026-12-10",
-     161.076
+     161.07
     ]
    ]
   },
@@ -282,8 +282,8 @@
   },
   {
    "name": "日経平均",
-   "value": 59908.13,
-   "time": "2026-12-10T03:47:25+00:00",
+   "value": 59814.04,
+   "time": "2026-12-10T06:45:03+00:00",
    "source": "yahoo",
    "hist": [
     [
@@ -372,7 +372,7 @@
     ],
     [
      "2026-12-10",
-     59908.1289
+     59814.0391
     ]
    ]
   },
@@ -442,8 +442,8 @@
   },
   {
    "name": "サンマルクHD",
-   "value": 2555.0,
-   "time": "2026-12-10T03:39:18+00:00",
+   "value": 2566.0,
+   "time": "2026-12-10T06:30:00+00:00",
    "source": "yahoo",
    "hist": [
     [
@@ -532,7 +532,7 @@
     ],
     [
      "2026-12-10",
-     2555.0
+     2566.0
     ]
    ]
   },
@@ -630,8 +630,8 @@
   },
   {
    "name": "三菱UFJ",
-   "value": 3186.0,
-   "time": "2026-12-10T03:47:29+00:00",
+   "value": 3184.0,
+   "time": "2026-12-10T06:30:00+00:00",
    "source": "yahoo",
    "hist": [
     [
@@ -720,14 +720,14 @@
     ],
     [
      "2026-12-10",
-     3186.0
+     3184.0
     ]
    ]
   },
   {
    "name": "アストロスケール",
-   "value": 867.0,
-   "time": "2026-12-10T03:47:28+00:00",
+   "value": 861.0,
+   "time": "2026-12-10T06:30:00+00:00",
    "source": "yahoo",
    "hist": [
     [
@@ -816,7 +816,7 @@
     ],
     [
      "2026-12-10",
-     867.0
+     861.0
     ]
    ]
   },
@@ -914,8 +914,8 @@
   },
   {
    "name": "ソフトバンクG",
-   "value": 3528.0,
-   "time": "2026-12-10T03:47:31+00:00",
+   "value": 3458.0,
+   "time": "2026-12-10T06:30:00+00:00",
    "source": "yahoo",
    "hist": [
     [
@@ -1004,14 +1004,14 @@
     ],
     [
      "2026-12-10",
-     3528.0
+     3458.0
     ]
    ]
   },
   {
    "name": "キオクシア",
-   "value": 9621.0,
-   "time": "2026-12-10T03:47:33+00:00",
+   "value": 9526.0,
+   "time": "2026-12-10T06:30:00+00:00",
    "source": "yahoo",
    "hist": [
     [
@@ -1100,7 +1100,7 @@
     ],
     [
      "2026-12-10",
-     9621.0
+     9526.0
     ]
    ]
   },
@@ -1198,8 +1198,8 @@
   },
   {
    "name": "三菱重工",
-   "value": 3075.0,
-   "time": "2026-12-10T03:47:28+00:00",
+   "value": 3071.0,
+   "time": "2026-12-10T06:30:00+00:00",
    "source": "yahoo",
    "hist": [
     [
@@ -1288,21 +1288,69 @@
     ],
     [
      "2026-12-10",
-     3075.0
+     3071.0
     ]
    ]
   }
  ],
  "news": [
   {
-   "title": "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
-   "time": "2026-12-10T03:44:05+00:00",
+   "title": "Warren Buffett said rate forecasters ‘look very foolish very fast.’ The Fed’s forecasts were right twice in 11 tries, and it just penciled in 2 more hikes",
+   "time": "2026-12-10T10:12:00+00:00",
+   "source": "yahoo",
+   "symbols": [
+    "S&P 500"
+   ]
+  },
+  {
+   "title": "US Stock Futures Fall as Nvidia Warns of Potential Fines and Investors Await Inflation Data Following Fed Rate Hike: Dow Jones, S&P, Nasdaq, Wall Street",
+   "time": "2026-12-10T09:57:31+00:00",
    "source": "yahoo",
    "symbols": [
     "S&P 500",
-    "ANT",
+    "NVDA"
+   ]
+  },
+  {
+   "title": "Aker shares slide after Nscale pauses $45bn Anthropic data centre project",
+   "time": "2026-12-10T09:05:53+00:00",
+   "source": "yahoo",
+   "symbols": [
+    "ANT"
+   ]
+  },
+  {
+   "title": "Cathie Wood’s ARK Invest Doubles Down On XE, BEAM, CRSP, KTOS Stocks — Offloads AMD, NVDA, PLTR, SHOP",
+   "time": "2026-12-10T06:50:35+00:00",
+   "source": "yahoo",
+   "symbols": [
     "NVDA",
     "PLTR"
+   ]
+  },
+  {
+   "title": "「それが大人の贅沢」フライングタイガーの“カードシャッフル機”に「切実に欲しい」「シャッフル問題解決」 - オリコンニュース",
+   "time": "2026-12-10T06:10:00+00:00",
+   "source": "オリコンニュース",
+   "symbols": [
+    "サンマルクHD"
+   ]
+  },
+  {
+   "title": "Asia FX: Yen steadies near 161 as dollar firms after Fed hike",
+   "time": "2026-12-10T04:35:06+00:00",
+   "source": "yahoo",
+   "symbols": [
+    "USD/JPY"
+   ]
+  },
+  {
+   "title": "US futures sink and global stocks are mixed after the Fed hikes rates",
+   "time": "2026-12-10T04:29:05+00:00",
+   "source": "yahoo",
+   "symbols": [
+    "ソフトバンクG",
+    "キオクシア"
    ]
   },
   {
@@ -1311,22 +1359,6 @@
    "source": "yahoo",
    "symbols": [
     "三菱UFJ"
-   ]
-  },
-  {
-   "title": "【アナリスト評価】トリドールＨ、レーティング中立に引下げ、目標株価5,100円に引上げ（日系大手証券）(アイフィス株予報) - Yahoo!ファイナンス",
-   "time": "2026-12-10T02:08:18+00:00",
-   "source": "Yahoo!ファイナンス",
-   "symbols": [
-    "サンマルクHD"
-   ]
-  },
-  {
-   "title": "Japan PPI rises more than expected in Nov to 4-mth high",
-   "time": "2026-12-10T00:30:23+00:00",
-   "source": "yahoo",
-   "symbols": [
-    "USD/JPY"
    ]
   },
   {
@@ -1347,29 +1379,11 @@
    ]
   },
   {
-   "title": "Kioxia Stocks Fall 5.68% as Memory Shares Slide Ahead of a 2.2 Trillion Yen Buyback",
-   "time": "2026-12-09T18:35:28+00:00",
-   "source": "yahoo",
-   "symbols": [
-    "日経平均",
-    "キオクシア"
-   ]
-  },
-  {
    "title": "Low Carbon Infrastructure and I Squared Capital Declare Final Investment Decision and Commit to Build Broadwing Energy, a Landmark Carbon Capture Power Plant in Illinois",
    "time": "2026-12-09T14:30:00+00:00",
    "source": "yahoo",
    "symbols": [
     "三菱重工"
-   ]
-  },
-  {
-   "title": "SoftBank Group Stocks Jump 7.52% as Tokyo's AI Trade Snaps Back",
-   "time": "2026-12-08T18:45:49+00:00",
-   "source": "yahoo",
-   "symbols": [
-    "日経平均",
-    "ソフトバンクG"
    ]
   },
   {
