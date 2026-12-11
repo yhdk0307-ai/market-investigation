@@ -2,14 +2,10 @@
  "prices": [
   {
    "name": "VT",
-   "value": 145.938,
-   "time": "2026-12-11T14:53:11+00:00",
+   "value": 146.11,
+   "time": "2026-12-11T21:00:00+00:00",
    "source": "yahoo",
    "hist": [
-    [
-     "2026-11-11",
-     156.71
-    ],
     [
      "2026-11-12",
      155.75
@@ -92,14 +88,14 @@
     ],
     [
      "2026-12-11",
-     145.9379
+     146.11
     ]
    ]
   },
   {
    "name": "USD/JPY",
-   "value": 161.231,
-   "time": "2026-12-11T14:53:39+00:00",
+   "value": 161.37,
+   "time": "2026-12-11T21:59:47+00:00",
    "source": "yahoo",
    "hist": [
     [
@@ -188,20 +184,16 @@
     ],
     [
      "2026-12-11",
-     161.231
+     161.37
     ]
    ]
   },
   {
    "name": "S&P 500",
-   "value": 7049.14,
-   "time": "2026-12-11T14:53:39+00:00",
+   "value": 7066.17,
+   "time": "2026-12-11T21:39:52+00:00",
    "source": "yahoo",
    "hist": [
-    [
-     "2026-11-11",
-     7619.3799
-    ],
     [
      "2026-11-12",
      7592.3999
@@ -284,7 +276,7 @@
     ],
     [
      "2026-12-11",
-     7049.1401
+     7066.1699
     ]
    ]
   },
@@ -377,17 +369,13 @@
     [
      "2026-12-10",
      59814.0391
-    ],
-    [
-     "2026-12-11",
-     57564.6094
     ]
    ]
   },
   {
    "name": "ANT",
-   "value": 118.16,
-   "time": "2026-12-11T14:53:38+00:00",
+   "value": 121.64,
+   "time": "2026-12-11T21:00:01+00:00",
    "source": "yahoo",
    "hist": [
     [
@@ -452,7 +440,7 @@
     ],
     [
      "2026-12-11",
-     118.16
+     121.64
     ]
    ]
   },
@@ -554,14 +542,10 @@
   },
   {
    "name": "NVDA",
-   "value": 125.495,
-   "time": "2026-12-11T14:53:39+00:00",
+   "value": 127.53,
+   "time": "2026-12-11T21:00:00+00:00",
    "source": "yahoo",
    "hist": [
-    [
-     "2026-11-11",
-     173.73
-    ],
     [
      "2026-11-12",
      166.19
@@ -644,7 +628,7 @@
     ],
     [
      "2026-12-11",
-     125.495
+     127.53
     ]
    ]
   },
@@ -842,14 +826,10 @@
   },
   {
    "name": "PLTR",
-   "value": 175.405,
-   "time": "2026-12-11T14:53:41+00:00",
+   "value": 179.83,
+   "time": "2026-12-11T21:00:01+00:00",
    "source": "yahoo",
    "hist": [
-    [
-     "2026-11-11",
-     172.4
-    ],
     [
      "2026-11-12",
      171.58
@@ -932,7 +912,7 @@
     ],
     [
      "2026-12-11",
-     175.405
+     179.83
     ]
    ]
   },
@@ -1130,14 +1110,10 @@
   },
   {
    "name": "Cerebras",
-   "value": 102.185,
-   "time": "2026-12-11T14:53:40+00:00",
+   "value": 105.31,
+   "time": "2026-12-11T21:00:01+00:00",
    "source": "yahoo",
    "hist": [
-    [
-     "2026-11-11",
-     101.08
-    ],
     [
      "2026-11-12",
      97.75
@@ -1220,7 +1196,7 @@
     ],
     [
      "2026-12-11",
-     102.185
+     105.31
     ]
    ]
   },
@@ -1323,37 +1299,52 @@
  ],
  "news": [
   {
-   "title": "Nvidia Warns of “Possible Material Fines” Over Taiwan Deliveries. Its Discount Isn’t Going Away",
-   "time": "2026-12-11T14:39:28+00:00",
+   "title": "Stock Market Today, Dec. 11: American Airlines Soars Nearly 10% as Oil Hits a Four-Month Low",
+   "time": "2026-12-11T22:36:53+00:00",
+   "source": "yahoo",
+   "symbols": [
+    "S&P 500"
+   ]
+  },
+  {
+   "title": "Could Nvidia Stock Fall Below $100 Before the End of 2026?",
+   "time": "2026-12-11T22:20:02+00:00",
    "source": "yahoo",
    "symbols": [
     "NVDA"
    ]
   },
   {
-   "title": "Cyberattacks hit Australia, weigh on Huntington Bank stock",
-   "time": "2026-12-11T14:38:19+00:00",
-   "source": "yahoo",
-   "symbols": [
-    "ANT"
-   ]
-  },
-  {
-   "title": "Billionaire Paul Marshall’s Marshall Wace Reported a $114 Billion 13F Portfolio, and Nvidia Is Its Largest Individual Stock",
-   "time": "2026-12-11T14:31:07+00:00",
-   "source": "yahoo",
-   "symbols": [
-    "S&P 500",
-    "NVDA"
-   ]
-  },
-  {
-   "title": "Anthropic Stock At $116: Is The Index Buying Priced In?",
-   "time": "2026-12-11T14:15:56+00:00",
+   "title": "Weekly Wrap: Bitcoin’s Struggles Continue As Stock Market Sinks",
+   "time": "2026-12-11T22:17:00+00:00",
    "source": "yahoo",
    "symbols": [
     "ANT",
+    "NVDA"
+   ]
+  },
+  {
+   "title": "Top 3 Japanese Growth Stocks To Watch In December 2026",
+   "time": "2026-12-11T21:13:06+00:00",
+   "source": "yahoo",
+   "symbols": [
+    "キオクシア"
+   ]
+  },
+  {
+   "title": "Palantir's Stock Is Flat in 2026. Is It a Buy for 2027?",
+   "time": "2026-12-11T19:55:01+00:00",
+   "source": "yahoo",
+   "symbols": [
     "PLTR"
+   ]
+  },
+  {
+   "title": "BC-US-Foreign Exchange",
+   "time": "2026-12-11T15:00:42+00:00",
+   "source": "yahoo",
+   "symbols": [
+    "USD/JPY"
    ]
   },
   {
@@ -1370,14 +1361,6 @@
    "source": "日本経済新聞",
    "symbols": [
     "サンマルクHD"
-   ]
-  },
-  {
-   "title": "Dollar pauses below 21-month high yet eyes 7th weekly win",
-   "time": "2026-12-11T04:21:25+00:00",
-   "source": "yahoo",
-   "symbols": [
-    "USD/JPY"
    ]
   },
   {
@@ -1411,15 +1394,6 @@
    "source": "yahoo",
    "symbols": [
     "三菱UFJ"
-   ]
-  },
-  {
-   "title": "Kioxia Stocks Fall 5.68% as Memory Shares Slide Ahead of a 2.2 Trillion Yen Buyback",
-   "time": "2026-12-09T18:35:28+00:00",
-   "source": "yahoo",
-   "symbols": [
-    "日経平均",
-    "キオクシア"
    ]
   },
   {
