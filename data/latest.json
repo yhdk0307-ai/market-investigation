@@ -94,14 +94,10 @@
   },
   {
    "name": "USD/JPY",
-   "value": 161.538,
-   "time": "2026-12-10T22:44:53+00:00",
+   "value": 161.488,
+   "time": "2026-12-11T06:31:50+00:00",
    "source": "yahoo",
    "hist": [
-    [
-     "2026-11-11",
-     158.705
-    ],
     [
      "2026-11-12",
      159.734
@@ -184,7 +180,11 @@
     ],
     [
      "2026-12-10",
-     161.538
+     161.094
+    ],
+    [
+     "2026-12-11",
+     161.488
     ]
    ]
   },
@@ -282,14 +282,10 @@
   },
   {
    "name": "日経平均",
-   "value": 59814.04,
-   "time": "2026-12-10T06:45:03+00:00",
+   "value": 57672.06,
+   "time": "2026-12-11T06:16:50+00:00",
    "source": "yahoo",
    "hist": [
-    [
-     "2026-11-10",
-     60459.5781
-    ],
     [
      "2026-11-11",
      61248.5898
@@ -369,6 +365,14 @@
     [
      "2026-12-09",
      59354.9883
+    ],
+    [
+     "2026-12-10",
+     59814.0391
+    ],
+    [
+     "2026-12-11",
+     57672.0586
     ]
    ]
   },
@@ -442,14 +446,10 @@
   },
   {
    "name": "サンマルクHD",
-   "value": 2566.0,
-   "time": "2026-12-10T06:30:00+00:00",
+   "value": 2538.0,
+   "time": "2026-12-11T06:15:01+00:00",
    "source": "yahoo",
    "hist": [
-    [
-     "2026-11-10",
-     2628.0
-    ],
     [
      "2026-11-11",
      2608.0
@@ -533,6 +533,10 @@
     [
      "2026-12-10",
      2566.0
+    ],
+    [
+     "2026-12-11",
+     2538.0
     ]
    ]
   },
@@ -630,14 +634,10 @@
   },
   {
    "name": "三菱UFJ",
-   "value": 3184.0,
-   "time": "2026-12-10T06:30:00+00:00",
+   "value": 3065.0,
+   "time": "2026-12-11T06:16:47+00:00",
    "source": "yahoo",
    "hist": [
-    [
-     "2026-11-10",
-     3435.0
-    ],
     [
      "2026-11-11",
      3502.0
@@ -721,19 +721,19 @@
     [
      "2026-12-10",
      3184.0
+    ],
+    [
+     "2026-12-11",
+     3065.0
     ]
    ]
   },
   {
    "name": "アストロスケール",
-   "value": 861.0,
-   "time": "2026-12-10T06:30:00+00:00",
+   "value": 853.0,
+   "time": "2026-12-11T06:16:50+00:00",
    "source": "yahoo",
    "hist": [
-    [
-     "2026-11-10",
-     1043.0
-    ],
     [
      "2026-11-11",
      1077.0
@@ -817,6 +817,10 @@
     [
      "2026-12-10",
      861.0
+    ],
+    [
+     "2026-12-11",
+     853.0
     ]
    ]
   },
@@ -914,14 +918,10 @@
   },
   {
    "name": "ソフトバンクG",
-   "value": 3458.0,
-   "time": "2026-12-10T06:30:00+00:00",
+   "value": 3313.0,
+   "time": "2026-12-11T06:16:50+00:00",
    "source": "yahoo",
    "hist": [
-    [
-     "2026-11-10",
-     3872.0
-    ],
     [
      "2026-11-11",
      3855.0
@@ -1005,19 +1005,19 @@
     [
      "2026-12-10",
      3458.0
+    ],
+    [
+     "2026-12-11",
+     3313.0
     ]
    ]
   },
   {
    "name": "キオクシア",
-   "value": 9526.0,
-   "time": "2026-12-10T06:30:00+00:00",
+   "value": 8812.0,
+   "time": "2026-12-11T06:16:53+00:00",
    "source": "yahoo",
    "hist": [
-    [
-     "2026-11-10",
-     9068.0
-    ],
     [
      "2026-11-11",
      9571.0
@@ -1101,6 +1101,10 @@
     [
      "2026-12-10",
      9526.0
+    ],
+    [
+     "2026-12-11",
+     8812.0
     ]
    ]
   },
@@ -1198,14 +1202,10 @@
   },
   {
    "name": "三菱重工",
-   "value": 3071.0,
-   "time": "2026-12-10T06:30:00+00:00",
+   "value": 3029.0,
+   "time": "2026-12-11T06:16:48+00:00",
    "source": "yahoo",
    "hist": [
-    [
-     "2026-11-10",
-     3151.0
-    ],
     [
      "2026-11-11",
      3138.0
@@ -1289,34 +1289,67 @@
     [
      "2026-12-10",
      3071.0
+    ],
+    [
+     "2026-12-11",
+     3029.0
     ]
    ]
   }
  ],
  "news": [
   {
-   "title": "Pfizer Has 10 Obesity Trials and a 2028 Patent Cliff. Bargain or Value Trap?",
-   "time": "2026-12-10T22:35:01+00:00",
+   "title": "Nvidia shares test post-Huang departure lows as AI fears mount",
+   "time": "2026-12-11T06:21:36+00:00",
    "source": "yahoo",
    "symbols": [
+    "ANT",
     "NVDA"
    ]
   },
   {
-   "title": "Update: US Equity Indexes Plunge as Sticky Core Inflation Backs Fed's Hawkish Pivot, Third-Biggest Datacenter Buildout Halted",
-   "time": "2026-12-10T22:27:00+00:00",
+   "title": "If the Stock Market Crashes Again, History Shows How Fast Investors Who Kept Buying Got Back to Even",
+   "time": "2026-12-11T06:01:02+00:00",
    "source": "yahoo",
    "symbols": [
     "S&P 500",
-    "ANT"
+    "NVDA"
    ]
   },
   {
-   "title": "Ondas Sential stock had a tough year, but its CEO touts its big revenue jump",
-   "time": "2026-12-10T22:22:23+00:00",
+   "title": "Asian currencies slide as dollar eyes seventh weekly gain; yen near four-month low",
+   "time": "2026-12-11T04:21:25+00:00",
    "source": "yahoo",
    "symbols": [
+    "USD/JPY"
+   ]
+  },
+  {
+   "title": "Dow Jones Futures Fall After Market Sell-Off; Nvidia Nears Lows As Recent Buys Buckle",
+   "time": "2026-12-11T04:04:11+00:00",
+   "source": "yahoo",
+   "symbols": [
+    "S&P 500",
+    "ANT",
+    "NVDA",
     "PLTR"
+   ]
+  },
+  {
+   "title": "消費税減税、外食割引クーポン発行…小規模農家には売上高の５・４％分を給付 (読売新聞オンライン) - Yahoo!ニュース",
+   "time": "2026-12-10T23:45:19+00:00",
+   "source": "Yahoo!ニュース",
+   "symbols": [
+    "サンマルクHD"
+   ]
+  },
+  {
+   "title": "BC-Nikkei 225 Futures",
+   "time": "2026-12-10T23:30:12+00:00",
+   "source": "yahoo",
+   "symbols": [
+    "USD/JPY",
+    "日経平均"
    ]
   },
   {
@@ -1334,22 +1367,6 @@
    "source": "yahoo",
    "symbols": [
     "Cerebras"
-   ]
-  },
-  {
-   "title": "BC-US-Foreign Exchange",
-   "time": "2026-12-10T15:00:37+00:00",
-   "source": "yahoo",
-   "symbols": [
-    "USD/JPY"
-   ]
-  },
-  {
-   "title": "【アナリスト予想】トリドールＨ、27年3月期経常予想。対前週0.9%上昇。(アイフィス株予報) - Yahoo!ファイナンス",
-   "time": "2026-12-10T13:46:23+00:00",
-   "source": "Yahoo!ファイナンス",
-   "symbols": [
-    "サンマルクHD"
    ]
   },
   {
