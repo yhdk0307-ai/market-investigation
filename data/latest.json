@@ -94,8 +94,8 @@
   },
   {
    "name": "USD/JPY",
-   "value": 161.488,
-   "time": "2026-12-11T06:31:50+00:00",
+   "value": 161.232,
+   "time": "2026-12-11T11:36:46+00:00",
    "source": "yahoo",
    "hist": [
     [
@@ -184,7 +184,7 @@
     ],
     [
      "2026-12-11",
-     161.488
+     161.232
     ]
    ]
   },
@@ -282,8 +282,8 @@
   },
   {
    "name": "日経平均",
-   "value": 57672.06,
-   "time": "2026-12-11T06:16:50+00:00",
+   "value": 57564.61,
+   "time": "2026-12-11T06:45:03+00:00",
    "source": "yahoo",
    "hist": [
     [
@@ -372,7 +372,7 @@
     ],
     [
      "2026-12-11",
-     57672.0586
+     57564.6094
     ]
    ]
   },
@@ -447,7 +447,7 @@
   {
    "name": "サンマルクHD",
    "value": 2538.0,
-   "time": "2026-12-11T06:15:01+00:00",
+   "time": "2026-12-11T06:30:00+00:00",
    "source": "yahoo",
    "hist": [
     [
@@ -634,8 +634,8 @@
   },
   {
    "name": "三菱UFJ",
-   "value": 3065.0,
-   "time": "2026-12-11T06:16:47+00:00",
+   "value": 3059.0,
+   "time": "2026-12-11T06:30:00+00:00",
    "source": "yahoo",
    "hist": [
     [
@@ -724,14 +724,14 @@
     ],
     [
      "2026-12-11",
-     3065.0
+     3059.0
     ]
    ]
   },
   {
    "name": "アストロスケール",
-   "value": 853.0,
-   "time": "2026-12-11T06:16:50+00:00",
+   "value": 856.0,
+   "time": "2026-12-11T06:30:00+00:00",
    "source": "yahoo",
    "hist": [
     [
@@ -820,7 +820,7 @@
     ],
     [
      "2026-12-11",
-     853.0
+     856.0
     ]
    ]
   },
@@ -918,8 +918,8 @@
   },
   {
    "name": "ソフトバンクG",
-   "value": 3313.0,
-   "time": "2026-12-11T06:16:50+00:00",
+   "value": 3318.0,
+   "time": "2026-12-11T06:30:00+00:00",
    "source": "yahoo",
    "hist": [
     [
@@ -1008,14 +1008,14 @@
     ],
     [
      "2026-12-11",
-     3313.0
+     3318.0
     ]
    ]
   },
   {
    "name": "キオクシア",
-   "value": 8812.0,
-   "time": "2026-12-11T06:16:53+00:00",
+   "value": 8750.0,
+   "time": "2026-12-11T06:30:00+00:00",
    "source": "yahoo",
    "hist": [
     [
@@ -1104,7 +1104,7 @@
     ],
     [
      "2026-12-11",
-     8812.0
+     8750.0
     ]
    ]
   },
@@ -1202,8 +1202,8 @@
   },
   {
    "name": "三菱重工",
-   "value": 3029.0,
-   "time": "2026-12-11T06:16:48+00:00",
+   "value": 3017.0,
+   "time": "2026-12-11T06:30:00+00:00",
    "source": "yahoo",
    "hist": [
     [
@@ -1292,41 +1292,15 @@
     ],
     [
      "2026-12-11",
-     3029.0
+     3017.0
     ]
    ]
   }
  ],
  "news": [
   {
-   "title": "Nvidia shares test post-Huang departure lows as AI fears mount",
-   "time": "2026-12-11T06:21:36+00:00",
-   "source": "yahoo",
-   "symbols": [
-    "ANT",
-    "NVDA"
-   ]
-  },
-  {
-   "title": "If the Stock Market Crashes Again, History Shows How Fast Investors Who Kept Buying Got Back to Even",
-   "time": "2026-12-11T06:01:02+00:00",
-   "source": "yahoo",
-   "symbols": [
-    "S&P 500",
-    "NVDA"
-   ]
-  },
-  {
-   "title": "Asian currencies slide as dollar eyes seventh weekly gain; yen near four-month low",
-   "time": "2026-12-11T04:21:25+00:00",
-   "source": "yahoo",
-   "symbols": [
-    "USD/JPY"
-   ]
-  },
-  {
-   "title": "Dow Jones Futures Fall After Market Sell-Off; Nvidia Nears Lows As Recent Buys Buckle",
-   "time": "2026-12-11T04:04:11+00:00",
+   "title": "Dow Jones Futures Rise, Oil Prices Dive After Market Sells Off, Nvidia Nears Lows",
+   "time": "2026-12-11T11:24:55+00:00",
    "source": "yahoo",
    "symbols": [
     "S&P 500",
@@ -1336,20 +1310,27 @@
    ]
   },
   {
-   "title": "消費税減税、外食割引クーポン発行…小規模農家には売上高の５・４％分を給付 (読売新聞オンライン) - Yahoo!ニュース",
-   "time": "2026-12-10T23:45:19+00:00",
-   "source": "Yahoo!ニュース",
+   "title": "Nvidia-Nscale Outlooks Blunt Asian Stock Markets",
+   "time": "2026-12-11T10:38:05+00:00",
+   "source": "yahoo",
+   "symbols": [
+    "日経平均"
+   ]
+  },
+  {
+   "title": "サンマルクカフェ社長に藤川祐樹氏 - 日本経済新聞",
+   "time": "2026-12-11T06:58:35+00:00",
+   "source": "日本経済新聞",
    "symbols": [
     "サンマルクHD"
    ]
   },
   {
-   "title": "BC-Nikkei 225 Futures",
-   "time": "2026-12-10T23:30:12+00:00",
+   "title": "Dollar pauses below 21-month high yet eyes 7th weekly win",
+   "time": "2026-12-11T04:21:25+00:00",
    "source": "yahoo",
    "symbols": [
-    "USD/JPY",
-    "日経平均"
+    "USD/JPY"
    ]
   },
   {
