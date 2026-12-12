@@ -184,7 +184,7 @@
     ],
     [
      "2026-12-11",
-     161.37
+     161.56
     ]
    ]
   },
@@ -369,6 +369,10 @@
     [
      "2026-12-10",
      59814.0391
+    ],
+    [
+     "2026-12-11",
+     57564.6094
     ]
    ]
   },
@@ -1299,28 +1303,53 @@
  ],
  "news": [
   {
-   "title": "Stock Market Today, Dec. 11: American Airlines Soars Nearly 10% as Oil Hits a Four-Month Low",
-   "time": "2026-12-11T22:36:53+00:00",
+   "title": "Dan Ives Stock Picks 2027: Tech Bull Picks AMZN, MSFT, GOOGL And AAPL As AI Winners For 2027 — Says Nvidia Fears Are Creating A 'Perfect Storm' For AI Stocks",
+   "time": "2026-12-12T05:57:57+00:00",
+   "source": "yahoo",
+   "symbols": [
+    "NVDA"
+   ]
+  },
+  {
+   "title": "Prediction: Anthropic Stock Will Be Worth This Much by the End of 2027",
+   "time": "2026-12-12T05:50:02+00:00",
+   "source": "yahoo",
+   "symbols": [
+    "ANT"
+   ]
+  },
+  {
+   "title": "Circle Internet Group (CRCL) Becomes First Design Partner In Digital Asset Compliance Project",
+   "time": "2026-12-12T05:17:16+00:00",
+   "source": "yahoo",
+   "symbols": [
+    "PLTR"
+   ]
+  },
+  {
+   "title": "MacKenzie Scott Vowed to Give ‘Until the Safe Is Empty’ as She Divorced Jeff Bezos. $26 Billion Later She Still Has $27 Billion. Here’s What Her Pace Would Have Done to a 67-Year-Old’s $1 Million",
+   "time": "2026-12-12T02:47:00+00:00",
    "source": "yahoo",
    "symbols": [
     "S&P 500"
    ]
   },
   {
-   "title": "Could Nvidia Stock Fall Below $100 Before the End of 2026?",
-   "time": "2026-12-11T22:20:02+00:00",
+   "title": "BC-Nikkei 225 Futures",
+   "time": "2026-12-11T23:30:13+00:00",
    "source": "yahoo",
    "symbols": [
-    "NVDA"
+    "USD/JPY",
+    "日経平均"
    ]
   },
   {
-   "title": "Weekly Wrap: Bitcoin’s Struggles Continue As Stock Market Sinks",
-   "time": "2026-12-11T22:17:00+00:00",
+   "title": "Anthropic is winning as cracks emerge in the AI boom",
+   "time": "2026-12-11T22:13:10+00:00",
    "source": "yahoo",
    "symbols": [
     "ANT",
-    "NVDA"
+    "ソフトバンクG"
    ]
   },
   {
@@ -1332,44 +1361,11 @@
    ]
   },
   {
-   "title": "Palantir's Stock Is Flat in 2026. Is It a Buy for 2027?",
-   "time": "2026-12-11T19:55:01+00:00",
-   "source": "yahoo",
-   "symbols": [
-    "PLTR"
-   ]
-  },
-  {
-   "title": "BC-US-Foreign Exchange",
-   "time": "2026-12-11T15:00:42+00:00",
-   "source": "yahoo",
-   "symbols": [
-    "USD/JPY"
-   ]
-  },
-  {
-   "title": "Nvidia-Nscale Outlooks Blunt Asian Stock Markets",
-   "time": "2026-12-11T10:38:05+00:00",
-   "source": "yahoo",
-   "symbols": [
-    "日経平均"
-   ]
-  },
-  {
    "title": "サンマルクカフェ社長に藤川祐樹氏 - 日本経済新聞",
    "time": "2026-12-11T06:58:35+00:00",
    "source": "日本経済新聞",
    "symbols": [
     "サンマルクHD"
-   ]
-  },
-  {
-   "title": "SoftBank Group Stocks Jump 4.79% in Tokyo as AI Risk Appetite Returns",
-   "time": "2026-12-10T19:50:24+00:00",
-   "source": "yahoo",
-   "symbols": [
-    "日経平均",
-    "ソフトバンクG"
    ]
   },
   {
