@@ -94,8 +94,8 @@
   },
   {
    "name": "USD/JPY",
-   "value": 161.877,
-   "time": "2026-12-14T09:45:58+00:00",
+   "value": 161.865,
+   "time": "2026-12-14T13:51:53+00:00",
    "source": "yahoo",
    "hist": [
     [
@@ -180,7 +180,7 @@
     ],
     [
      "2026-12-14",
-     161.877
+     161.865
     ]
    ]
   },
@@ -1243,17 +1243,8 @@
  ],
  "news": [
   {
-   "title": "Oracle to report; G20 summit to begin - what’s moving markets",
-   "time": "2026-12-14T09:37:16+00:00",
-   "source": "yahoo",
-   "symbols": [
-    "S&P 500",
-    "ANT"
-   ]
-  },
-  {
-   "title": "The S&P 500 Just Did Something for the First Time in 7 Months. History Says This Will Happen Before 2027",
-   "time": "2026-12-14T09:22:01+00:00",
+   "title": "If the Stock Market Crashes in 2027, History Says These Investors Will Be the Biggest Winners",
+   "time": "2026-12-14T13:41:02+00:00",
    "source": "yahoo",
    "symbols": [
     "S&P 500",
@@ -1261,11 +1252,54 @@
    ]
   },
   {
-   "title": "Dollar holds near 21-mth high ahead of c.bank-packed week",
-   "time": "2026-12-14T04:47:42+00:00",
+   "title": "A ‘Wave’ of Costly AI Data-Center Financing Needs Could Test the Market in 2027",
+   "time": "2026-12-14T13:16:00+00:00",
+   "source": "yahoo",
+   "symbols": [
+    "S&P 500",
+    "ANT",
+    "NVDA"
+   ]
+  },
+  {
+   "title": "3 Japanese Defensive Stocks With Up To 46% Net Profit Margin",
+   "time": "2026-12-14T13:08:11+00:00",
+   "source": "yahoo",
+   "symbols": [
+    "キオクシア"
+   ]
+  },
+  {
+   "title": "Euro falls against major currencies as debt troubles spread across the EU",
+   "time": "2026-12-14T12:25:53+00:00",
    "source": "yahoo",
    "symbols": [
     "USD/JPY"
+   ]
+  },
+  {
+   "title": "ServiceNow Doesn’t Need “the Ferrari of Models to Go to the 7-Eleven,” Says Its CFO. That’s a Problem for Anthropic",
+   "time": "2026-12-14T12:14:16+00:00",
+   "source": "yahoo",
+   "symbols": [
+    "ANT",
+    "Cerebras"
+   ]
+  },
+  {
+   "title": "Most Asian Markets Gain at Monday's Close Amid Tech Stocks Recovery, Pending Economic Data",
+   "time": "2026-12-14T11:40:01+00:00",
+   "source": "yahoo",
+   "symbols": [
+    "日経平均"
+   ]
+  },
+  {
+   "title": "Is Palantir Stock Really Safe As Tech Falls?",
+   "time": "2026-12-14T11:05:08+00:00",
+   "source": "yahoo",
+   "symbols": [
+    "PLTR"
    ]
   },
   {
@@ -1277,44 +1311,11 @@
    ]
   },
   {
-   "title": "Will Palantir Be Paying a Dividend in 5 Years?",
-   "time": "2026-12-14T00:12:02+00:00",
-   "source": "yahoo",
-   "symbols": [
-    "PLTR"
-   ]
-  },
-  {
-   "title": "BC-Nikkei 225 Futures",
-   "time": "2026-12-13T21:00:17+00:00",
-   "source": "yahoo",
-   "symbols": [
-    "USD/JPY",
-    "日経平均"
-   ]
-  },
-  {
-   "title": "Nvidia Went From $9.75 Billion in Profits Four Years Ago to About $120 Billion. Can Its Margins Hold?",
-   "time": "2026-12-12T22:51:20+00:00",
-   "source": "yahoo",
-   "symbols": [
-    "Cerebras"
-   ]
-  },
-  {
    "title": "“SoftBank Is Their Own Lehman,” per the RiskReversal Pod. Arm Holders Own the Fallout",
    "time": "2026-12-12T04:18:44+00:00",
    "source": "yahoo",
    "symbols": [
     "ソフトバンクG"
-   ]
-  },
-  {
-   "title": "Top 3 Japanese Growth Stocks To Watch In December 2026",
-   "time": "2026-12-11T21:13:06+00:00",
-   "source": "yahoo",
-   "symbols": [
-    "キオクシア"
    ]
   },
   {
