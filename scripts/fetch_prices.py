@@ -69,6 +69,37 @@ def from_yahoo1(sym):
     return bars, latest
 
 
+def long_yahoo(sym):
+    """5 years of weekly closes as 'YYYY-MM-DD:close;...' (one compact string per symbol)."""
+    last = None
+    for one in sym.split("|"):
+        try:
+            j = json.loads(get(f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(one)}?range=5y&interval=1wk"))
+            res = j["chart"]["result"][0]
+            tz = ZoneInfo(res["meta"].get("exchangeTimezoneName", "America/New_York"))
+            rows = []
+            for t, c in zip(res["timestamp"], res["indicators"]["quote"][0]["close"]):
+                if c is not None:
+                    rows.append(f"{datetime.fromtimestamp(t, tz).date().isoformat()}:{round(c, 2)}")
+            if len(rows) > 10:
+                return ";".join(rows)
+        except Exception as e:
+            last = e
+    raise last or RuntimeError("no long history")
+
+
+def long_is_fresh(prev):
+    """Reuse the stored long history until it is 6 days old (weekly refresh keeps the 15-minute runs cheap)."""
+    s = (prev or {}).get("long")
+    if not s:
+        return False
+    try:
+        newest = datetime.fromisoformat(s.rsplit(";", 1)[-1].split(":")[0]).date()
+        return (datetime.now(timezone.utc).date() - newest).days < 6
+    except Exception:
+        return False
+
+
 def from_stooq(sym):
     rows = list(csv.DictReader(get(f"https://stooq.com/q/d/l/?s={sym}&i=d").splitlines()))[-25:]
     bars = {r["Date"]: round(float(r["Close"]), 4) for r in rows if r.get("Close")}
@@ -147,7 +178,18 @@ def main():
                 errors.append(f"{key} stooq: {e2}")
         if latest:
             hist = [[d, bars[d]] for d in sorted(bars)][-HIST:]
-            prices.append({"name": name, **latest, "hist": hist})
+            entry = {"name": name, **latest, "hist": hist}
+            prev = old_prices.get(name)
+            if long_is_fresh(prev):
+                entry["long"] = prev["long"]
+            else:
+                try:
+                    entry["long"] = long_yahoo(ysym)
+                except Exception as e:
+                    errors.append(f"{key} long: {e}")
+                    if prev and prev.get("long"):
+                        entry["long"] = prev["long"]
+            prices.append(entry)
             if keep_csv:
                 path = f"{DATA}/{key}.csv"
                 rows = {}
