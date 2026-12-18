@@ -1328,30 +1328,41 @@
  ],
  "news": [
   {
-   "title": "Palantir Soars 6% in AI Rally as Karp Says Sovereign AI Copycats’ Products “Will Never Work”",
-   "time": "2026-12-17T22:04:45+00:00",
+   "title": "U.S. stock futures fall; Micron slides past upbeat earnings",
+   "time": "2026-12-18T01:12:52+00:00",
    "source": "yahoo",
    "symbols": [
+    "S&P 500",
     "ANT",
-    "PLTR"
-   ]
-  },
-  {
-   "title": "Perplexity CEO on new coding agent, enterprise expansions",
-   "time": "2026-12-17T22:04:32+00:00",
-   "source": "yahoo",
-   "symbols": [
     "NVDA"
    ]
   },
   {
-   "title": "Dow Jones Futures: Nasdaq, Nvidia Fly, Palantir Leads New Buys; Micron Falls Late Despite Strong Earnings",
-   "time": "2026-12-17T21:53:19+00:00",
+   "title": "Dow Jones Futures: Nasdaq, Nvidia Fly As Palantir Leads New Buys; Micron Falls Late On Earnings",
+   "time": "2026-12-18T01:01:53+00:00",
    "source": "yahoo",
    "symbols": [
     "S&P 500",
     "NVDA",
     "PLTR"
+   ]
+  },
+  {
+   "title": "Could Cerebras Systems (CBRS) Change Its AI Positioning With This New Partnership?",
+   "time": "2026-12-18T00:14:53+00:00",
+   "source": "yahoo",
+   "symbols": [
+    "NVDA",
+    "Cerebras"
+   ]
+  },
+  {
+   "title": "BC-Nikkei 225 Futures",
+   "time": "2026-12-17T23:30:13+00:00",
+   "source": "yahoo",
+   "symbols": [
+    "USD/JPY",
+    "日経平均"
    ]
   },
   {
@@ -1377,22 +1388,6 @@
    "source": "yahoo",
    "symbols": [
     "キオクシア"
-   ]
-  },
-  {
-   "title": "Global Economic and Foreign Exchange Outlook Covers U.S. GDP, Inflation, Fed Policy and Forecasts for the Dollar, Euro, Yen, Yuan and Other Major Currencies",
-   "time": "2026-12-17T16:44:00+00:00",
-   "source": "yahoo",
-   "symbols": [
-    "USD/JPY"
-   ]
-  },
-  {
-   "title": "Susquehanna Sees Cerebras Stock at $150 and Ciena at $350",
-   "time": "2026-12-17T16:12:44+00:00",
-   "source": "yahoo",
-   "symbols": [
-    "Cerebras"
    ]
   },
   {
