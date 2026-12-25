@@ -5,58 +5,66 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>市場の歴史 — 分野の動きとイベント</title>
 <style>
-:root{--ink:#1b1f23;--sub:#6a737d;--line:#e4e7eb;--bg:#fff;--soft:#f6f8fa;--up:#1a7f37;--down:#cf222e;--accent:#0b5d3b}
+/* tazuna のトンマナ: 白地・ほぼ黒の緑のヒーロー・罫線の行。影・角丸・派手な色なし */
+:root{--accent:#1f4d3a;--accent2:#4f7a66;--hero:#0e1a15;--hero-mute:#93aa9e;--hero-sub:#b5c7bd;
+  --t1:#1a1a1a;--t2:#555;--t3:#999;--line:#e5e5e5;--surface:#f7f7f7;--bg:#fff;--up:#1f4d3a;--down:#9c4a3a;
+  --sans:"Helvetica Neue",Helvetica,Arial,"Hiragino Sans","Noto Sans JP",sans-serif;--mono:"Cascadia Code",Consolas,"Courier New",monospace}
 *{box-sizing:border-box}
-body{margin:0;font:14px/1.6 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif;color:var(--ink);background:var(--bg)}
-header{background:var(--accent);color:#fff;padding:28px 20px 22px}
-header h1{margin:0;font-size:22px;letter-spacing:.02em}
-header p{margin:6px 0 0;opacity:.85;font-size:13px}
-main{max-width:1080px;margin:0 auto;padding:8px 16px 40px}
-section{border-top:1px solid var(--line);padding:22px 0 8px}
-h2{font-size:16px;margin:0 0 2px}
-.lead{color:var(--sub);font-size:12.5px;margin:0 0 10px}
+body{margin:0;font:13px/1.85 var(--sans);color:var(--t1);background:var(--bg)}
+header{background:var(--hero);color:#fff}
+header .in{max-width:1080px;margin:0 auto;padding:56px 22px 44px}
+header .eb{font-size:10.5px;font-weight:500;letter-spacing:.24em;color:var(--hero-mute);text-transform:uppercase}
+header h1{margin:14px 0 12px;font-size:36px;font-weight:300;letter-spacing:.01em;line-height:1.3}
+header p{margin:0;color:var(--hero-sub);font-size:13px;max-width:680px}
+main{max-width:1080px;margin:0 auto;padding:0 22px 40px}
+section{border-top:1px solid var(--line);padding:40px 0 16px}
+section:first-child{border-top:0}
+h2{font-size:24px;font-weight:300;letter-spacing:.02em;margin:0 0 6px}
+h2 .n{display:block;font-size:10.5px;font-weight:500;letter-spacing:.24em;color:var(--accent);margin-bottom:6px}
+h3{font-size:13px;font-weight:500;margin:6px 0 0;letter-spacing:.04em}
+.lead{color:var(--t2);font-size:12.5px;margin:0 0 12px;max-width:760px}
 .bar{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:6px 0 10px}
-.btn{border:1px solid var(--line);background:#fff;border-radius:14px;padding:3px 10px;font-size:12px;cursor:pointer;color:var(--ink)}
-.btn.on{background:var(--ink);color:#fff;border-color:var(--ink)}
-.chip{display:inline-flex;align-items:center;gap:5px}
-.chip i{width:9px;height:9px;border-radius:50%;display:inline-block}
+.btn{border:1px solid var(--line);background:#fff;border-radius:2px;padding:3px 10px;font:12px var(--sans);cursor:pointer;color:var(--t2)}
+.btn:hover{border-color:var(--accent2)}
+.btn.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+.chip{display:inline-flex;align-items:center;gap:6px}
+.chip i{width:8px;height:8px;display:inline-block}
 .sep{width:1px;height:18px;background:var(--line);margin:0 4px}
 svg{display:block;width:100%;height:auto;overflow:visible}
-svg text{font-size:11px;fill:var(--sub)}
-.tip{position:fixed;pointer-events:none;background:rgba(27,31,35,.94);color:#fff;font-size:12px;padding:7px 9px;border-radius:6px;max-width:300px;z-index:9;display:none;line-height:1.5}
-.tip b{color:#fff}
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-@media(max-width:760px){.grid2{grid-template-columns:1fr}}
-input[type=range]{width:100%}
-.now{font-weight:600;font-size:13px;min-width:70px}
-table{border-collapse:collapse;width:100%;font-size:12.5px}
-td,th{border-bottom:1px solid var(--line);padding:5px 6px;text-align:left;vertical-align:top}
-th{color:var(--sub);font-weight:500}
-h3{font-size:13.5px;margin:6px 0 0}
-.sum{font-size:13px;background:var(--soft);border-radius:8px;padding:8px 12px;margin:4px 0 12px;line-height:1.8}
-.sum b{display:inline-block;min-width:3.5em}
-.k{display:inline-block;font-size:11px;padding:0 6px;border-radius:8px;color:#fff}
-.k.crisis{background:var(--down)}.k.theme{background:var(--up)}.k.policy{background:#0969da}
-footer{color:var(--sub);font-size:12px;max-width:1080px;margin:0 auto;padding:0 16px 40px}
-a{color:#0969da}
+svg text{font-size:11px;fill:var(--t3);font-family:var(--sans)}
+.tip{position:fixed;pointer-events:none;background:var(--hero);color:#fff;font-size:12px;padding:8px 10px;max-width:300px;z-index:9;display:none;line-height:1.6}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+@media(max-width:760px){.grid2{grid-template-columns:1fr}header h1{font-size:28px}}
+input[type=range]{width:100%;accent-color:var(--accent)}
+.now{font:12px var(--mono);min-width:70px;color:var(--t1)}
+table{border-collapse:collapse;width:100%;font-size:12.5px;border-top:1px solid var(--line)}
+td,th{border-bottom:1px solid var(--line);padding:9px 6px;text-align:left;vertical-align:top}
+th{color:var(--t3);font-weight:500;font-size:10.5px;letter-spacing:.2em}
+.sum{font-size:12.5px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:8px 2px;margin:4px 0 16px;line-height:1.9}
+.sum b{display:inline-block;min-width:3.5em;font-weight:500}
+.k{display:inline-block;font-size:10.5px;letter-spacing:.1em;padding:0 6px;border:1px solid currentColor}
+.k.crisis{color:var(--down)}.k.theme{color:var(--up)}.k.policy{color:var(--t2)}
+footer{color:var(--t3);font-size:11.5px;max-width:1080px;margin:0 auto;padding:16px 22px 40px;border-top:1px solid var(--line)}
+a{color:var(--accent)}
 </style>
 </head>
 <body>
-<header>
+<header><div class="in">
+  <div class="eb">Market history</div>
   <h1>市場の歴史 — 分野の動きとイベント</h1>
   <p>どの分野が、どんな出来事のあとで、どう動いたか。米国の分野別 ETF の月足（配当込み）と経済指標。<span id="upd"></span></p>
-</header>
+</div></header>
 <main>
 
 <section>
-  <h2>① 分野 × 年のリターン</h2>
+  <h2><span class="n">01 · Heatmap</span>分野 × 年のリターン</h2>
   <p class="lead">色が濃いほど大きく動いた年。行は分野、列は年（最後の列は今年の途中まで）。マスに触れると数字が出ます。</p>
   <div id="heat"></div>
 </section>
 
 <section>
-  <h2>② イベントと分野の値動き</h2>
-  <p class="lead">帯は出来事（赤＝危機、緑＝投資テーマ、青い線＝政策）。「S&amp;P 比」は市場全体より強いと右上がり。縦軸は対数。</p>
+  <h2><span class="n">02 · Timeline</span>イベントと分野の値動き</h2>
+  <p class="lead">帯は出来事（赤茶＝危機、緑＝投資テーマ、灰の点線＝政策）。「S&amp;P 比」は市場全体より強いと右上がり。縦軸は対数。</p>
   <div class="bar" id="range"></div>
   <div class="bar" id="mode"></div>
   <div class="bar" id="picks"></div>
@@ -65,8 +73,8 @@ a{color:#0969da}
 </section>
 
 <section>
-  <h2>③ 分野の勢いの移り変わり</h2>
-  <p class="lead">▶ 再生で、1999 年から月ごとに動きます（スライダーで好きな月へ）。下の分野を押すと太く表示します（② と共通）。</p>
+  <h2><span class="n">03 · Rotation</span>分野の勢いの移り変わり</h2>
+  <p class="lead">▶ 再生で、1999 年から月ごとに動きます（スライダーで好きな月へ）。下の分野を押すと太く表示します（02 と共通）。</p>
   <div class="bar"><button class="btn" id="play">▶ 再生</button><span class="now" id="when"></span><input type="range" id="slider" style="flex:1"></div>
   <div class="bar" id="picks3"></div>
   <div class="sum" id="momSum"></div>
@@ -77,14 +85,14 @@ a{color:#0969da}
 </section>
 
 <section>
-  <h2>④ 出来事のあと、どの分野が強かったか</h2>
+  <h2><span class="n">04 · After the event</span>出来事のあと、どの分野が強かったか</h2>
   <p class="lead">出来事の前の月末から数えたリターン。似た出来事が起きたときの目安になります（将来を約束するものではありません）。</p>
   <div class="bar"><select id="ev" class="btn"></select><span class="sep"></span><span id="horizon"></span></div>
   <div id="after"></div>
 </section>
 
 <section>
-  <h2>⑤ 年表</h2>
+  <h2><span class="n">05 · Events</span>年表</h2>
   <div id="table"></div>
 </section>
 </main>
@@ -94,7 +102,7 @@ a{color:#0969da}
 <div class="tip" id="tip"></div>
 
 <script>
-const COLORS={spx:"#1b1f23",nikkei:"#8c959f",tech:"#0969da",semi:"#8250df",soft:"#54aeff",hyper:"#bf3989",consumer:"#fb8f44",fin:"#9a6700",indus:"#bc4c00",defense:"#6e7781",energy:"#cf222e",clean:"#2da44e",mat:"#a40e26",gold:"#d4a72c",health:"#1f883d",staples:"#4d2d00",util:"#0550ae",reit:"#953800"};
+const COLORS={spx:"#1a1a1a",nikkei:"#9a9a9a",tech:"#1f4d3a",semi:"#2f6b52",soft:"#5f9279",hyper:"#8fb5a2",consumer:"#34465a",fin:"#566a82",indus:"#7f90a5",defense:"#a7b3c2",energy:"#6e5326",clean:"#957a42",mat:"#b39a6a",gold:"#c8b48c",health:"#5e4652",staples:"#866a77",util:"#a68f9b",reit:"#c3aeb8"};
 const DEFAULT=["semi","hyper","energy","clean","fin"];
 const $=id=>document.getElementById(id), NS="http://www.w3.org/2000/svg";
 const tip=$("tip");
@@ -136,14 +144,14 @@ function drawHeat(){
   const svg=el("svg",{viewBox:`0 0 ${W} ${H}`},box);
   years.forEach((y,i)=>{if(cw>22||y%5===0)txt(svg,L+i*cw+cw/2,12,cw>22?String(y).slice(2):y,{"text-anchor":"middle"})});
   keys.forEach((k,r)=>{
-    txt(svg,L-6,24+r*ch+ch/2,name(k),{"text-anchor":"end","dominant-baseline":"middle",fill:"#1b1f23"});
+    txt(svg,L-6,24+r*ch+ch/2,name(k),{"text-anchor":"end","dominant-baseline":"middle",fill:"#1a1a1a"});
     years.forEach((y,i)=>{
       const end=y===y1?last:y+"-12",start=(y-1)+"-12";const p=S[k].p;
       if(!p[start]||!p[end])return;
       const v=p[end]/p[start]-1,a=Math.min(1,Math.abs(v)/0.5);
-      const c=v>=0?`rgba(26,127,55,${0.08+a*0.85})`:`rgba(207,34,46,${0.08+a*0.85})`;
-      const rc=el("rect",{x:L+i*cw+.5,y:18+r*ch+.5,width:cw-1,height:ch-1,fill:c,rx:2},svg);
-      if(cw>30)txt(svg,L+i*cw+cw/2,18+r*ch+ch/2+.5,(v*100).toFixed(0),{"text-anchor":"middle","dominant-baseline":"middle",fill:a>.5?"#fff":"#1b1f23","font-size":"9.5"});
+      const c=v>=0?`rgba(31,77,58,${0.06+a*0.88})`:`rgba(156,74,58,${0.06+a*0.82})`;
+      const rc=el("rect",{x:L+i*cw+.5,y:18+r*ch+.5,width:cw-1,height:ch-1,fill:c},svg);
+      if(cw>30)txt(svg,L+i*cw+cw/2,18+r*ch+ch/2+.5,(v*100).toFixed(0),{"text-anchor":"middle","dominant-baseline":"middle",fill:a>.5?"#fff":"#1a1a1a","font-size":"9.5"});
       const evs=EV.filter(e=>(e.s<=end)&&((e.e||e.s)>=y+"-01")).map(e=>e.name);
       rc.addEventListener("mousemove",ev=>showTip(ev,`<b>${esc(name(k))} ${y}${y===y1?"（途中）":""}</b><br>${pct(v)}${evs.length?"<br>— "+evs.map(esc).join("<br>— "):""}`));
       rc.addEventListener("mouseleave",hideTip);
@@ -172,16 +180,16 @@ function rangeMonths(){const last=MONTHS[MONTHS.length-1];const start=state.rang
 function timeAxis(svg,ms,x,top,bottom,labels){
   const first=ms[0],last=ms[ms.length-1],span=ms.length;
   const step=span>200?5:span>100?2:1;
-  for(const m of ms){if(m.endsWith("-01")&&(+m.slice(0,4))%step===0){el("line",{x1:x(m),x2:x(m),y1:top,y2:bottom,stroke:"#eef0f2"},svg);if(labels)txt(svg,x(m),bottom+14,m.slice(0,4),{"text-anchor":"middle"})}}
+  for(const m of ms){if(m.endsWith("-01")&&(+m.slice(0,4))%step===0){el("line",{x1:x(m),x2:x(m),y1:top,y2:bottom,stroke:"#f2f2f2"},svg);if(labels)txt(svg,x(m),bottom+14,m.slice(0,4),{"text-anchor":"middle"})}}
   if(span<=24&&labels)for(const m of ms)if(+m.slice(5)%3===1&&!m.endsWith("-01"))txt(svg,x(m),bottom+14,+m.slice(5)+"月",{"text-anchor":"middle"});
   for(const e of EV){
     if(!state.kinds.has(e.kind))continue;
     const s=e.s,t=e.e||e.s;if(t<first||s>last)continue;
     const xs=x(s<first?first:s),xe=x(t>last?last:t);
     let g;
-    if(e.kind==="policy"||!e.e){g=el("line",{x1:xs,x2:xs,y1:top,y2:bottom,stroke:e.kind==="crisis"?"#cf222e":e.kind==="theme"?"#1a7f37":"#0969da","stroke-width":1.5,"stroke-dasharray":e.kind==="policy"?"3 3":"",opacity:.7},svg);
+    if(e.kind==="policy"||!e.e){g=el("line",{x1:xs,x2:xs,y1:top,y2:bottom,stroke:e.kind==="crisis"?"#9c4a3a":e.kind==="theme"?"#1f4d3a":"#999","stroke-width":1.5,"stroke-dasharray":e.kind==="policy"?"3 3":"",opacity:.7},svg);
       const hit=el("rect",{x:xs-5,y:top,width:10,height:bottom-top,fill:"transparent"},svg);g=hit}
-    else g=el("rect",{x:xs,y:top,width:Math.max(2,xe-xs),height:bottom-top,fill:e.kind==="crisis"?"rgba(207,34,46,.09)":"rgba(26,127,55,.09)"},svg);
+    else g=el("rect",{x:xs,y:top,width:Math.max(2,xe-xs),height:bottom-top,fill:e.kind==="crisis"?"rgba(156,74,58,.07)":"rgba(31,77,58,.06)"},svg);
     g.addEventListener("mousemove",ev=>showTip(ev,evHtml(e)));g.addEventListener("mouseleave",hideTip);
   }
 }
@@ -204,7 +212,7 @@ function drawLine(){
   if(!lines.length){lo=50;hi=200}
   lo=Math.min(lo,95);hi=Math.max(hi,105);
   const y=v=>T+(Math.log(hi)-Math.log(v))/(Math.log(hi)-Math.log(lo))*(H-T-B);
-  for(const t of [10,20,25,50,100,200,400,800,1600,3200])if(t>=lo&&t<=hi){el("line",{x1:L,x2:W-R,y1:y(t),y2:y(t),stroke:t===100?"#c9ced4":"#f0f2f4"},svg);txt(svg,L-6,y(t)+4,t,{"text-anchor":"end"})}
+  for(const t of [10,20,25,50,100,200,400,800,1600,3200])if(t>=lo&&t<=hi){el("line",{x1:L,x2:W-R,y1:y(t),y2:y(t),stroke:t===100?"#ddd":"#f2f2f2"},svg);txt(svg,L-6,y(t)+4,t,{"text-anchor":"end"})}
   timeAxis(svg,ms,x,T,H-B,true);
   const ends=[];
   for(const l of lines){
@@ -213,7 +221,7 @@ function drawLine(){
   }
   ends.sort((a,b)=>a.y-b.y);for(let i=1;i<ends.length;i++)if(ends[i].y-ends[i-1].y<13)ends[i].y=ends[i-1].y+13;
   for(const e of ends)txt(svg,W-R+6,e.y+4,name(e.k)+" "+e.v.toFixed(0),{fill:COLORS[e.k]});
-  const cur=el("line",{y1:T,y2:H-B,stroke:"#1b1f23","stroke-width":.6,opacity:0},svg);
+  const cur=el("line",{y1:T,y2:H-B,stroke:"#1a1a1a","stroke-width":.6,opacity:0},svg);
   const hit=el("rect",{x:L,y:T,width:W-L-R,height:H-T-B,fill:"transparent"},svg);
   hit.addEventListener("mousemove",ev=>{
     const r=svg.getBoundingClientRect(),px=(ev.clientX-r.left)*W/r.width;
@@ -238,11 +246,11 @@ function drawMacro(){
     if(pts.length<2)return;
     let lo=Math.min(...pts.map(q=>q[1])),hi=Math.max(...pts.map(q=>q[1]));if(hi-lo<1e-9)hi=lo+1;
     const y=v=>top+4+(hi-v)/(hi-lo)*(h-8);
-    el("rect",{x:L,y:top,width:W-L-R,height:h,fill:"#fafbfc"},svg);
+    el("rect",{x:L,y:top,width:W-L-R,height:h,fill:"#fafafa"},svg);
     timeAxis(svg,ms,x,top,top+h,i===keys.length-1);
-    el("path",{d:pts.map(([m,v],j)=>(j?"L":"M")+x(m).toFixed(1)+","+y(v).toFixed(1)).join(""),fill:"none",stroke:"#57606a","stroke-width":1.4},svg);
+    el("path",{d:pts.map(([m,v],j)=>(j?"L":"M")+x(m).toFixed(1)+","+y(v).toFixed(1)).join(""),fill:"none",stroke:"#555","stroke-width":1.4},svg);
     const lv=pts[pts.length-1][1];
-    txt(svg,W-R+6,top+16,MAC[k].name,{fill:"#1b1f23"});txt(svg,W-R+6,top+32,lv.toFixed(MAC[k].unit==="%"?2:0)+MAC[k].unit);
+    txt(svg,W-R+6,top+16,MAC[k].name,{fill:"#1a1a1a"});txt(svg,W-R+6,top+32,lv.toFixed(MAC[k].unit==="%"?2:0)+MAC[k].unit);
     txt(svg,L-6,y(hi)+8,hi.toFixed(hi<20?1:0),{"text-anchor":"end"});txt(svg,L-6,y(lo),lo.toFixed(lo<20?1:0),{"text-anchor":"end"});
   });
 }
@@ -263,7 +271,7 @@ function rrgPoint(k,m){
   const ratio=n=>{const a=avg(n,3),l=avg(n,12);return a&&l?100*a/l:null};
   const r0=ratio(0),r2=ratio(2);return r0&&r2?{x:r0,y:100+(r0-r2)*1.5}:null;
 }
-const QUAD={lead:["先行","市場より強く、さらに強まっている","#1a7f37"],weak:["失速","まだ強いが、勢いが落ちてきた","#9a6700"],lag:["遅行","市場より弱く、さらに弱まっている","#cf222e"],imp:["回復","まだ弱いが、勢いが戻ってきた","#0969da"]};
+const QUAD={lead:["先行","市場より強く、さらに強まっている","#1f4d3a"],weak:["失速","まだ強いが、勢いが落ちてきた","#8a7442"],lag:["遅行","市場より弱く、さらに弱まっている","#9c4a3a"],imp:["回復","まだ弱いが、勢いが戻ってきた","#4f7a66"]};
 const quadOf=p=>p.x>=100?(p.y>=100?"lead":"weak"):(p.y>=100?"imp":"lag");
 function hot(k){return !state.picks.size||state.picks.has(k)}
 function drawPicks3(){
@@ -290,19 +298,19 @@ function drawMoment(){
   const data=bubbleData(m);
   const F=fixedRanges(),X=F.X,Y=F.Y;
   const x=v=>L+(Math.max(X[0],Math.min(X[1],v))-X[0])/(X[1]-X[0])*(W-L-R),y=v=>T+(Y[1]-Math.max(Y[0],Math.min(Y[1],v)))/(Y[1]-Y[0])*(H-T-B);
-  const Q1=[[x(0),T,W-R-x(0),y(0)-T,"長く強く、今も強い","#1a7f37","end","start"],[x(0),y(0),W-R-x(0),H-B-y(0),"この1年だけ強い（新しい流れ）","#0969da","end","end"],[L,T,x(0)-L,y(0)-T,"長くは強いが、この1年は失速","#9a6700","start","start"],[L,y(0),x(0)-L,H-B-y(0),"長く弱く、今も弱い","#cf222e","start","end"]];
-  for(const [qx,qy,qw,qh,l,c,ha,va] of Q1){el("rect",{x:qx,y:qy,width:Math.max(0,qw),height:Math.max(0,qh),fill:c,"fill-opacity":.05},svg);txt(svg,ha==="end"?qx+qw-6:qx+6,va==="start"?qy+14:qy+qh-6,l,{fill:c,"font-weight":"600","text-anchor":ha})}
-  for(const t of [-1,-.5,0,.5,1,1.5,2].filter(t=>t>=X[0]&&t<=X[1]))el("line",{x1:x(t),x2:x(t),y1:T,y2:H-B,stroke:t===0?"#8c959f":"#f0f2f4"},svg),txt(svg,x(t),H-B+14,pct(t),{"text-anchor":"middle"});
-  for(const t of [-.5,-.25,0,.25,.5,.75].filter(t=>t>=Y[0]&&t<=Y[1]))el("line",{x1:L,x2:W-R,y1:y(t),y2:y(t),stroke:t===0?"#8c959f":"#f0f2f4"},svg),txt(svg,L-4,y(t)+4,pct(t),{"text-anchor":"end"});
+  const Q1=[[x(0),T,W-R-x(0),y(0)-T,"長く強く、今も強い","#1f4d3a","end","start"],[x(0),y(0),W-R-x(0),H-B-y(0),"この1年だけ強い（新しい流れ）","#4f7a66","end","end"],[L,T,x(0)-L,y(0)-T,"長くは強いが、この1年は失速","#8a7442","start","start"],[L,y(0),x(0)-L,H-B-y(0),"長く弱く、今も弱い","#9c4a3a","start","end"]];
+  for(const [qx,qy,qw,qh,l,c,ha,va] of Q1){el("rect",{x:qx,y:qy,width:Math.max(0,qw),height:Math.max(0,qh),fill:c,"fill-opacity":.035},svg);txt(svg,ha==="end"?qx+qw-6:qx+6,va==="start"?qy+14:qy+qh-6,l,{fill:c,"font-weight":"600","text-anchor":ha})}
+  for(const t of [-1,-.5,0,.5,1,1.5,2].filter(t=>t>=X[0]&&t<=X[1]))el("line",{x1:x(t),x2:x(t),y1:T,y2:H-B,stroke:t===0?"#bbb":"#f2f2f2"},svg),txt(svg,x(t),H-B+14,pct(t),{"text-anchor":"middle"});
+  for(const t of [-.5,-.25,0,.25,.5,.75].filter(t=>t>=Y[0]&&t<=Y[1]))el("line",{x1:L,x2:W-R,y1:y(t),y2:y(t),stroke:t===0?"#bbb":"#f2f2f2"},svg),txt(svg,L-4,y(t)+4,pct(t),{"text-anchor":"end"});
   txt(svg,(L+W-R)/2,H-4,"← この1年で下がった　｜　この1年で上がった →",{"text-anchor":"middle"});
   const maxdv=F.maxdv,rad=dv=>4+22*Math.sqrt(dv/maxdv);
   // size legend
-  $("sizeKey").innerHTML="円の大きさ: "+[[1,"多い"],[.2,"中くらい"],[.02,"少ない"]].map(([f,l])=>{const r=rad(f*maxdv);return `<svg width="${2*r+2}" height="${2*r+2}" style="display:inline;width:auto;vertical-align:middle;margin:0 3px 0 8px"><circle cx="${r+1}" cy="${r+1}" r="${r}" fill="none" stroke="#8c959f"/></svg>${l}`}).join("");
+  $("sizeKey").innerHTML="円の大きさ: "+[[1,"多い"],[.2,"中くらい"],[.02,"少ない"]].map(([f,l])=>{const r=rad(f*maxdv);return `<svg width="${2*r+2}" height="${2*r+2}" style="display:inline;width:auto;vertical-align:middle;margin:0 3px 0 8px"><circle cx="${r+1}" cy="${r+1}" r="${r}" fill="none" stroke="#bbb"/></svg>${l}`}).join("");
   data.sort((a,b)=>(hot(a.k)-hot(b.k))||(b.dv-a.dv));
   for(const d of data){
     const r=rad(d.dv),on=hot(d.k),strong=state.picks.has(d.k);
     const c=el("circle",{cx:x(d.x),cy:y(d.y),r,fill:COLORS[d.k],"fill-opacity":on?.6:.12,stroke:COLORS[d.k],"stroke-opacity":on?1:.3,"stroke-width":strong?2.5:1},svg);
-    if(on)txt(svg,x(d.x),y(d.y)-r-3,name(d.k),{"text-anchor":"middle",fill:"#1b1f23","font-size":strong?"11.5":"10","font-weight":strong?"700":"400"});
+    if(on)txt(svg,x(d.x),y(d.y)-r-3,name(d.k),{"text-anchor":"middle",fill:"#1a1a1a","font-size":strong?"11.5":"10","font-weight":strong?"700":"400"});
     c.addEventListener("mousemove",ev=>showTip(ev,`<b>${esc(name(d.k))}</b> ${m}<br>この1年 ${pct(d.x)} ／ 3年の年率 ${pct(d.y)}<br>1年の売買代金 ${(d.dv/1000).toFixed(0)}億ドル相当`));c.addEventListener("mouseleave",hideTip);
   }
   // right: rotation map
@@ -314,10 +322,10 @@ function drawMoment(){
   const x2=v=>L+(Math.max(XR[0],Math.min(XR[1],v))-XR[0])/(XR[1]-XR[0])*(W-L-R),y2=v=>T+(YR[1]-Math.max(YR[0],Math.min(YR[1],v)))/(YR[1]-YR[0])*(H-T-B);
   const cx=x2(100),cy=y2(100);
   const Q2=[["imp",L,T,cx-L,cy-T,"start","start"],["lead",cx,T,W-R-cx,cy-T,"end","start"],["lag",L,cy,cx-L,H-B-cy,"start","end"],["weak",cx,cy,W-R-cx,H-B-cy,"end","end"]];
-  for(const [q,qx,qy,qw,qh,ha,va] of Q2){const [l,d,c]=QUAD[q];el("rect",{x:qx,y:qy,width:qw,height:qh,fill:c,"fill-opacity":.05},svg2);
+  for(const [q,qx,qy,qw,qh,ha,va] of Q2){const [l,d,c]=QUAD[q];el("rect",{x:qx,y:qy,width:qw,height:qh,fill:c,"fill-opacity":.035},svg2);
     const tx=ha==="end"?qx+qw-6:qx+6,ty=va==="start"?qy+15:qy+qh-20;
     txt(svg2,tx,ty,l,{fill:c,"font-weight":"700","font-size":"13","text-anchor":ha});txt(svg2,tx,ty+14,d,{fill:c,"text-anchor":ha,"font-size":"10.5"})}
-  el("line",{x1:cx,x2:cx,y1:T,y2:H-B,stroke:"#8c959f"},svg2);el("line",{x1:L,x2:W-R,y1:cy,y2:cy,stroke:"#8c959f"},svg2);
+  el("line",{x1:cx,x2:cx,y1:T,y2:H-B,stroke:"#bbb"},svg2);el("line",{x1:L,x2:W-R,y1:cy,y2:cy,stroke:"#bbb"},svg2);
   const mk=(id,c,sz)=>{const mm=el("marker",{id,viewBox:"0 0 10 10",refX:7,refY:5,markerWidth:sz,markerHeight:sz,markerUnits:"userSpaceOnUse",orient:"auto"},defs);el("path",{d:"M0,0L10,5L0,10z",fill:c},mm)};
   txt(svg2,(L+W-R)/2,H-4,"← 市場より弱い　｜　市場より強い →",{"text-anchor":"middle"});
   txt(svg2,L-4,T+10,"強まる↑",{"text-anchor":"end","font-size":"10"});txt(svg2,L-4,H-B,"弱まる↓",{"text-anchor":"end","font-size":"10"});
@@ -329,13 +337,13 @@ function drawMoment(){
       el("path",{d:tr.map((q,i)=>(i?"L":"M")+x2(q.x).toFixed(1)+","+y2(q.y).toFixed(1)).join(""),fill:"none",stroke:c,"stroke-width":strong?2.6:1.2,opacity:on?.85:.15,"marker-end":on?`url(#a-${k})`:""},svg2)}
     let dv=0;for(let i=0;i<12;i++)dv+=S[k].v[addM(m,-i)]||0;
     if(k!=="nikkei"&&dv)el("circle",{cx:x2(p.x),cy:y2(p.y),r:rad(dv),fill:c,"fill-opacity":on?.25:.05,stroke:c,"stroke-opacity":on?.6:.1},svg2);
-    if(on)txt(svg2,x2(p.x)+8,y2(p.y)+4,name(k),{fill:"#1b1f23","font-size":strong?"11.5":"10","font-weight":strong?"700":"400"});
+    if(on)txt(svg2,x2(p.x)+8,y2(p.y)+4,name(k),{fill:"#1a1a1a","font-size":strong?"11.5":"10","font-weight":strong?"700":"400"});
     const dot=el("circle",{cx:x2(p.x),cy:y2(p.y),r:9,fill:"transparent"},svg2);
     dot.addEventListener("mousemove",ev=>showTip(ev,`<b>${esc(name(k))}</b> ${m}<br>${QUAD[quadOf(p)][0]}: ${QUAD[quadOf(p)][1]}`));dot.addEventListener("mouseleave",hideTip);
   }
   // one-line summary
   const g={lead:[],weak:[],lag:[],imp:[]};for(const k in pts)g[quadOf(pts[k][pts[k].length-1])].push(name(k));
-  $("momSum").innerHTML=`<div style="color:#6a737d">${m} の時点</div>`+["imp","lead","weak","lag"].map(q=>`<div><b style="color:${QUAD[q][2]}">${QUAD[q][0]}</b> ${esc(g[q].join("・")||"なし")}<span style="color:#6a737d">　— ${QUAD[q][1]}</span></div>`).join("");
+  $("momSum").innerHTML=`<div style="color:#999">${m} の時点</div>`+["imp","lead","weak","lag"].map(q=>`<div><b style="color:${QUAD[q][2]}">${QUAD[q][0]}</b> ${esc(g[q].join("・")||"なし")}<span style="color:#999">　— ${QUAD[q][1]}</span></div>`).join("");
 }
 let timer=null;
 function play(){
@@ -352,13 +360,13 @@ function drawAfter(){
   const rows=KEYS.map(k=>{const p=S[k].p;return p[s]&&p[end]?{k,v:p[end]/p[s]-1}:null}).filter(Boolean).sort((a,b)=>b.v-a.v);
   const W=width("after"),L=118,R=60,ch=19,H=rows.length*ch+26,svg=el("svg",{viewBox:`0 0 ${W} ${H}`},box);
   const mx=Math.max(.1,...rows.map(r=>Math.abs(r.v)));const x0=L+(W-L-R)/2,sc=(W-L-R)/2/mx;
-  el("line",{x1:x0,x2:x0,y1:0,y2:H-20,stroke:"#c9ced4"},svg);
+  el("line",{x1:x0,x2:x0,y1:0,y2:H-20,stroke:"#ddd"},svg);
   txt(svg,W-R,H-4,`${s} → ${end}${t>last?"（途中まで）":""}`,{"text-anchor":"end"});
   rows.forEach((r,i)=>{const yy=i*ch+2,w=r.v*sc;
-    txt(svg,L-6,yy+ch/2+3,name(r.k),{"text-anchor":"end",fill:r.k==="spx"?"#1b1f23":"#57606a","font-weight":r.k==="spx"?"700":"400"});
-    el("rect",{x:w>=0?x0:x0+w,y:yy+3,width:Math.abs(w),height:ch-6,fill:r.v>=0?"#1a7f37":"#cf222e",opacity:r.k==="spx"?1:.7,rx:2},svg);
+    txt(svg,L-6,yy+ch/2+3,name(r.k),{"text-anchor":"end",fill:r.k==="spx"?"#1a1a1a":"#555","font-weight":r.k==="spx"?"700":"400"});
+    el("rect",{x:w>=0?x0:x0+w,y:yy+3,width:Math.abs(w),height:ch-6,fill:r.v>=0?"#1f4d3a":"#9c4a3a",opacity:r.k==="spx"?1:.55},svg);
     const inside=w<0&&x0+w-34<L;
-    txt(svg,inside?x0+w+4:w>=0?x0+w+4:x0+w-4,yy+ch/2+3,pct(r.v),{"text-anchor":w>=0||inside?"start":"end",fill:inside?"#fff":"#1b1f23"});
+    txt(svg,inside?x0+w+4:w>=0?x0+w+4:x0+w-4,yy+ch/2+3,pct(r.v),{"text-anchor":w>=0||inside?"start":"end",fill:inside?"#fff":"#1a1a1a"});
   });
   const p=document.createElement("p");p.className="lead";p.style.marginTop="6px";p.innerHTML=evHtml(e).replace(/<b>|<\/b>/g,"");box.appendChild(p);
 }
@@ -366,7 +374,7 @@ function drawAfter(){
 // ⑤ table
 function drawTable(){
   const K={crisis:"危機",theme:"テーマ",policy:"政策"};
-  $("table").innerHTML="<table><tr><th>時期</th><th></th><th>出来事</th><th>主に上がった</th><th>主に下がった</th></tr>"+[...EV].reverse().map(e=>`<tr><td>${e.s}${e.e?"〜"+e.e:""}</td><td><span class="k ${e.kind}">${K[e.kind]}</span></td><td>${esc(e.name)}<br><span style="color:#6a737d">${esc(e.note||"")}</span></td><td>${(e.up||[]).map(n=>esc(name(n))).join("・")}</td><td>${(e.down||[]).map(n=>esc(name(n))).join("・")}</td></tr>`).join("")+"</table>";
+  $("table").innerHTML="<table><tr><th>時期</th><th></th><th>出来事</th><th>主に上がった</th><th>主に下がった</th></tr>"+[...EV].reverse().map(e=>`<tr><td>${e.s}${e.e?"〜"+e.e:""}</td><td><span class="k ${e.kind}">${K[e.kind]}</span></td><td>${esc(e.name)}<br><span style="color:#999">${esc(e.note||"")}</span></td><td>${(e.up||[]).map(n=>esc(name(n))).join("・")}</td><td>${(e.down||[]).map(n=>esc(name(n))).join("・")}</td></tr>`).join("")+"</table>";
 }
 </script>
 </body>
