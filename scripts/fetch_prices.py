@@ -4,9 +4,11 @@ Outputs (public data only, no personal data):
   data/<name>.csv   date,close   finished trading days (history, for symbols with csv=True)
   data/latest.json  one file for readers:
     {"prices":[{"name","value","time","source"}], "news":[{"title","time","source","symbols"}]}
-To add a value or a news topic, add an entry to SYMBOLS. Do not add files.
+  docs/sectors.json monthly history of sector ETFs and macro indicators for the market-history page
+    (docs/index.html; events are hand-written in docs/events.json). Refreshed once a day.
+To add a value or a news topic, add an entry to SYMBOLS; to add a sector, add it to SECTORS. Do not add files.
 """
-import csv, json, os, sys, urllib.parse, urllib.request
+import csv, json, os, sys, time, urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET_XML
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
@@ -98,6 +100,140 @@ def long_is_fresh(prev):
         return (datetime.now(timezone.utc).date() - newest).days < 6
     except Exception:
         return False
+
+
+# market history (docs/sectors.json): key: (display name, group, yahoo symbol or "+"-joined basket)
+SECTORS = {
+    "spx": ("S&P 500", "基準", "^GSPC"),
+    "nikkei": ("日経平均", "基準", "^N225"),
+    "tech": ("テクノロジー", "成長", "XLK"),
+    "semi": ("半導体", "成長", "SOXX"),
+    "soft": ("ソフトウェア", "成長", "IGV"),
+    "hyper": ("ハイパースケーラー", "成長", "MSFT+AMZN+GOOGL+META"),
+    "consumer": ("一般消費財", "景気", "XLY"),
+    "fin": ("金融", "景気", "XLF"),
+    "indus": ("資本財", "景気", "XLI"),
+    "defense": ("防衛・航空", "景気", "ITA"),
+    "energy": ("エネルギー", "資源", "XLE"),
+    "clean": ("クリーンエネルギー", "資源", "ICLN"),
+    "mat": ("素材", "資源", "XLB"),
+    "gold": ("金", "資源", "GLD"),
+    "health": ("ヘルスケア", "守り", "XLV"),
+    "staples": ("生活必需品", "守り", "XLP"),
+    "util": ("公益", "守り", "XLU"),
+    "reit": ("不動産", "守り", "IYR"),
+}
+# FRED monthly series (no key): key: (display name, unit, series id)
+MACRO = {
+    "us10y": ("米10年金利", "%", "GS10"),
+    "ffr": ("米政策金利", "%", "FEDFUNDS"),
+    "cpi": ("米CPI（前年比）", "%", "CPIAUCSL"),
+    "oil": ("原油 WTI", "$", "MCOILWTICO"),
+    "usdjpy": ("ドル円", "円", "EXJPUS"),
+}
+HISTORY = "docs/sectors.json"
+
+
+def monthly_yahoo(sym):
+    """{YYYY-MM: (adjusted close, dollar volume in $M)} for the whole history."""
+    url = f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(sym)}?period1=909878400&period2={int(time.time())}&interval=1mo"
+    for wait in (2, 8, 20, None):  # Yahoo answers 429 to bursts: pause and retry
+        time.sleep(1)
+        try:
+            j = json.loads(get(url))
+            break
+        except urllib.error.HTTPError as e:
+            if e.code != 429 or wait is None:
+                raise
+            time.sleep(wait)
+    res = j["chart"]["result"][0]
+    q = res["indicators"]["quote"][0]
+    adj = (res["indicators"].get("adjclose") or [{}])[0].get("adjclose") or q["close"]
+    tz = ZoneInfo(res["meta"].get("exchangeTimezoneName", "America/New_York"))
+    out = {}
+    for t, c, a, v in zip(res["timestamp"], q["close"], adj, q.get("volume") or [None] * len(adj)):
+        if a is None:
+            continue
+        m = datetime.fromtimestamp(t, tz).strftime("%Y-%m")
+        out[m] = (a, (c or 0) * (v or 0) / 1e6)
+    return out
+
+
+def basket(syms):
+    """Equal-weight basket rebalanced monthly, from the month all members exist (index starts at 100)."""
+    parts = [monthly_yahoo(s) for s in syms]
+    months = sorted(set.intersection(*[set(p) for p in parts]))
+    out, level = {}, 100.0
+    for i, m in enumerate(months):
+        if i:
+            prev = months[i - 1]
+            level *= sum(p[m][0] / p[prev][0] for p in parts) / len(parts)
+        out[m] = (level, sum(p[m][1] for p in parts))
+    return out
+
+
+def fred(series):
+    rows = list(csv.reader(get(f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={series}").splitlines()))[1:]
+    return {r[0][:7]: float(r[1]) for r in rows if len(r) > 1 and r[1] not in (".", "")}
+
+
+def pack(d, digits):
+    return ";".join(f"{m}:{round(v, digits)}" for m, v in sorted(d.items()))
+
+
+def history(errors):
+    """Rewrite docs/sectors.json at most once a day; keep the last good series when a source fails."""
+    old = {}
+    if os.path.exists(HISTORY):
+        try:
+            old = json.load(open(HISTORY, encoding="utf-8"))
+            fresh = (datetime.now(timezone.utc) - datetime.fromisoformat(old["updated"])).total_seconds() < 20 * 3600
+            if fresh and {x["key"] for x in old.get("series", [])} >= set(SECTORS):
+                return False
+        except Exception:
+            old = {}
+    olds = {x["key"]: x for x in old.get("series", []) + old.get("macro", [])}
+    series, macro = [], []
+    got, todo = {}, list(SECTORS)
+    for attempt in range(2):  # a second pass after a pause for the ones Yahoo rate-limited
+        failed = []
+        for key in todo:
+            name, group, sym = SECTORS[key]
+            try:
+                d = basket(sym.split("+")) if "+" in sym else monthly_yahoo(sym)
+                got[key] = {"key": key, "name": name, "group": group, "ticker": sym.replace("+", "・"),
+                            "p": pack({m: v[0] for m, v in d.items()}, 4),
+                            "v": pack({m: v[1] for m, v in d.items() if v[1] > 0}, 0)}
+            except Exception as e:
+                failed.append(key)
+                if attempt:
+                    errors.append(f"history {key}: {e}")
+        todo = failed
+        if not todo:
+            break
+        time.sleep(30)
+    for key in SECTORS:
+        if key in got:
+            series.append(got[key])
+        elif key in olds:
+            series.append(olds[key])
+    for key, (name, unit, sid) in MACRO.items():
+        try:
+            d = fred(sid)
+            if key == "cpi":  # index -> year-over-year %
+                d = {m: (v / d[f"{int(m[:4]) - 1}{m[4:]}"] - 1) * 100 for m, v in d.items() if f"{int(m[:4]) - 1}{m[4:]}" in d}
+            macro.append({"key": key, "name": name, "unit": unit, "ticker": sid, "p": pack(d, 2)})
+        except Exception as e:
+            errors.append(f"history {key}: {e}")
+            if key in olds:
+                macro.append(olds[key])
+    if not series:
+        return False
+    os.makedirs(os.path.dirname(HISTORY), exist_ok=True)
+    out = {"updated": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+           "note": "monthly adjusted closes (Yahoo Finance) and FRED series; public data only",
+           "series": series, "macro": macro}
+    return write_if_changed(HISTORY, json.dumps(out, ensure_ascii=False, separators=(",", ":")) + "\n")
 
 
 def from_stooq(sym):
@@ -226,6 +362,11 @@ def main():
         if os.path.exists(p):
             os.remove(p)
             changed.append(p)
+    try:
+        if history(errors):
+            changed.append(HISTORY)
+    except Exception as e:
+        errors.append(f"history: {e}")
     print("changed:", changed)
     for e in errors:
         print("warn:", e, file=sys.stderr)
