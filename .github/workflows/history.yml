@@ -1,0 +1,34 @@
+name: history
+# 分野 ETF の月足と経済指標（docs/sectors.json）を毎日 1 回取り直し、docs/ を GitHub Pages に出す。AI もキーも使わない
+on:
+  schedule: [{ cron: "47 22 * * *" }]
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["docs/**", "scripts/fetch_prices.py", ".github/workflows/history.yml"]
+permissions: { contents: write }
+concurrency: { group: "history-${{ github.ref }}", cancel-in-progress: false }
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/fetch_prices.py --history
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/sectors.json
+          git diff --cached --quiet || { git commit -m "history $(date -u +%F)"; git pull --rebase; git push; }
+      - if: github.ref == 'refs/heads/main'
+        uses: actions/upload-pages-artifact@v3
+        with: { path: docs }
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    needs: collect
+    runs-on: ubuntu-latest
+    permissions: { pages: write, id-token: write }
+    environment: { name: github-pages, url: "${{ steps.d.outputs.page_url }}" }
+    steps:
+      - id: d
+        uses: actions/deploy-pages@v4

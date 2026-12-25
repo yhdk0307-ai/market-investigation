@@ -5,7 +5,7 @@ Outputs (public data only, no personal data):
   data/latest.json  one file for readers:
     {"prices":[{"name","value","time","source"}], "news":[{"title","time","source","symbols"}]}
   docs/sectors.json monthly history of sector ETFs and macro indicators for the market-history page
-    (docs/index.html; events are hand-written in docs/events.json). Refreshed once a day.
+    (docs/index.html; events are hand-written in docs/events.json). Refreshed once a day with --history.
 To add a value or a news topic, add an entry to SYMBOLS; to add a sector, add it to SECTORS. Do not add files.
 """
 import csv, json, os, sys, time, urllib.error, urllib.parse, urllib.request
@@ -362,11 +362,6 @@ def main():
         if os.path.exists(p):
             os.remove(p)
             changed.append(p)
-    try:
-        if history(errors):
-            changed.append(HISTORY)
-    except Exception as e:
-        errors.append(f"history: {e}")
     print("changed:", changed)
     for e in errors:
         print("warn:", e, file=sys.stderr)
@@ -374,5 +369,13 @@ def main():
         sys.exit(1)
 
 
+def main_history():
+    """--history: only docs/sectors.json (run once a day by .github/workflows/history.yml, which also deploys docs/ to Pages)."""
+    errors = []
+    print("changed:", [HISTORY] if history(errors) else [])
+    for e in errors:
+        print("warn:", e, file=sys.stderr)
+
+
 if __name__ == "__main__":
-    main()
+    main_history() if "--history" in sys.argv else main()
