@@ -32,6 +32,9 @@ input[type=range]{width:100%}
 table{border-collapse:collapse;width:100%;font-size:12.5px}
 td,th{border-bottom:1px solid var(--line);padding:5px 6px;text-align:left;vertical-align:top}
 th{color:var(--sub);font-weight:500}
+h3{font-size:13.5px;margin:6px 0 0}
+.sum{font-size:13px;background:var(--soft);border-radius:8px;padding:8px 12px;margin:4px 0 12px;line-height:1.8}
+.sum b{display:inline-block;min-width:3.5em}
 .k{display:inline-block;font-size:11px;padding:0 6px;border-radius:8px;color:#fff}
 .k.crisis{background:var(--down)}.k.theme{background:var(--up)}.k.policy{background:#0969da}
 footer{color:var(--sub);font-size:12px;max-width:1080px;margin:0 auto;padding:0 16px 40px}
@@ -63,9 +66,14 @@ a{color:#0969da}
 
 <section>
   <h2>③ 分野の勢いの移り変わり</h2>
-  <p class="lead">左: 横軸＝1年のリターン、縦軸＝3年の年率リターン、円の大きさ＝1年の売買代金（関心の大きさ）。右: 回転マップ。分野は多くの場合「回復 → 先行 → 失速 → 遅行」と時計回りに回ります。尾は過去6か月の道のり。</p>
+  <p class="lead">▶ 再生で、分野の位置が月ごとに動きます。下の分野を押すと太く表示します（② と共通）。</p>
   <div class="bar"><button class="btn" id="play">▶ 再生</button><span class="now" id="when"></span><input type="range" id="slider" style="flex:1"></div>
-  <div class="grid2"><div id="bubble"></div><div id="rrg"></div></div>
+  <div class="bar" id="picks3"></div>
+  <div class="sum" id="momSum"></div>
+  <div class="grid2">
+    <div><h3>長い目と短い目の成績</h3><p class="lead">右へ行くほどこの 1 年で上がった、上へ行くほど 3 年で上がった。円が大きいほど売買が多い（注目されている）。</p><div id="bubble"></div></div>
+    <div><h3>回転マップ（市場全体と比べた強さ）</h3><p class="lead">右へ行くほど市場より強い、上へ行くほど強まっている。矢印は過去 6 か月の動き（○ が 6 か月前、矢印の先が今）。分野はふつう <b>回復 → 先行 → 失速 → 遅行</b> と時計回りに回るので、「回復」にいる分野が次の主役の候補です。</p><div id="rrg"></div></div>
+  </div>
 </section>
 
 <section>
@@ -255,43 +263,64 @@ function rrgPoint(k,m){
   const ratio=n=>{const a=avg(n,3),l=avg(n,12);return a&&l?100*a/l:null};
   const r0=ratio(0),r1=ratio(1);return r0&&r1?{x:r0,y:100+(r0-r1)*3}:null;
 }
+const QUAD={lead:["先行","市場より強く、さらに強まっている","#1a7f37"],weak:["失速","まだ強いが、勢いが落ちてきた","#9a6700"],lag:["遅行","市場より弱く、さらに弱まっている","#cf222e"],imp:["回復","まだ弱いが、勢いが戻ってきた","#0969da"]};
+const quadOf=p=>p.x>=100?(p.y>=100?"lead":"weak"):(p.y>=100?"imp":"lag");
+function hot(k){return !state.picks.size||state.picks.has(k)}
+function drawPicks3(){
+  const box=$("picks3");box.innerHTML="";
+  for(const k of KEYS){if(k==="spx")continue;const b=document.createElement("button");b.className="btn chip"+(state.picks.has(k)?" on":"");b.innerHTML=`<i style="background:${COLORS[k]}"></i>${esc(name(k))}`;b.onclick=()=>{state.picks.has(k)?state.picks.delete(k):state.picks.add(k);buildControls();drawLine();drawMoment()};box.appendChild(b)}
+}
 function drawMoment(){
-  const m=MONTHS[state.t];$("when").textContent=m;$("slider").value=state.t;
-  // bubble
+  const m=MONTHS[state.t];$("when").textContent=m;$("slider").value=state.t;drawPicks3();
+  // left: 1-year vs 3-year
   let box=$("bubble");box.innerHTML="";
-  const W=width("bubble"),H=Math.round(W*.8),L=40,R=10,T=10,B=30,svg=el("svg",{viewBox:`0 0 ${W} ${H}`},box);
+  const W=width("bubble"),H=Math.round(W*.85),L=40,R=10,T=10,B=34,svg=el("svg",{viewBox:`0 0 ${W} ${H}`},box);
   const data=bubbleData(m);
   const X=[Math.min(-.2,...data.map(d=>d.x))-.08,Math.max(.4,...data.map(d=>d.x))+.12],Y=[Math.min(-.1,...data.map(d=>d.y))-.05,Math.max(.25,...data.map(d=>d.y))+.06];
   const x=v=>L+(Math.max(X[0],Math.min(X[1],v))-X[0])/(X[1]-X[0])*(W-L-R),y=v=>T+(Y[1]-Math.max(Y[0],Math.min(Y[1],v)))/(Y[1]-Y[0])*(H-T-B);
-  for(const t of [-1,-.5,0,.5,1,1.5,2].filter(t=>t>=X[0]&&t<=X[1]))el("line",{x1:x(t),x2:x(t),y1:T,y2:H-B,stroke:t===0?"#c9ced4":"#f0f2f4"},svg),txt(svg,x(t),H-B+14,pct(t),{"text-anchor":"middle"});
-  for(const t of [-.5,-.25,0,.25,.5,.75].filter(t=>t>=Y[0]&&t<=Y[1]))el("line",{x1:L,x2:W-R,y1:y(t),y2:y(t),stroke:t===0?"#c9ced4":"#f0f2f4"},svg),txt(svg,L-4,y(t)+4,pct(t),{"text-anchor":"end"});
-  txt(svg,W-R,H-4,"1年のリターン →",{"text-anchor":"end"});txt(svg,L+4,T+10,"↑ 3年の年率");
+  const Q1=[[x(0),T,W-R-x(0),y(0)-T,"長く強く、今も強い","#1a7f37","end","start"],[x(0),y(0),W-R-x(0),H-B-y(0),"この1年だけ強い（新しい流れ）","#0969da","end","end"],[L,T,x(0)-L,y(0)-T,"長くは強いが、この1年は失速","#9a6700","start","start"],[L,y(0),x(0)-L,H-B-y(0),"長く弱く、今も弱い","#cf222e","start","end"]];
+  for(const [qx,qy,qw,qh,l,c,ha,va] of Q1){el("rect",{x:qx,y:qy,width:Math.max(0,qw),height:Math.max(0,qh),fill:c,"fill-opacity":.05},svg);txt(svg,ha==="end"?qx+qw-6:qx+6,va==="start"?qy+14:qy+qh-6,l,{fill:c,"font-weight":"600","text-anchor":ha})}
+  for(const t of [-1,-.5,0,.5,1,1.5,2].filter(t=>t>=X[0]&&t<=X[1]))el("line",{x1:x(t),x2:x(t),y1:T,y2:H-B,stroke:t===0?"#8c959f":"#f0f2f4"},svg),txt(svg,x(t),H-B+14,pct(t),{"text-anchor":"middle"});
+  for(const t of [-.5,-.25,0,.25,.5,.75].filter(t=>t>=Y[0]&&t<=Y[1]))el("line",{x1:L,x2:W-R,y1:y(t),y2:y(t),stroke:t===0?"#8c959f":"#f0f2f4"},svg),txt(svg,L-4,y(t)+4,pct(t),{"text-anchor":"end"});
+  txt(svg,(L+W-R)/2,H-4,"← この1年で下がった　｜　この1年で上がった →",{"text-anchor":"middle"});
   const maxdv=Math.max(1,...KEYS.map(k=>{let s=0;for(let i=0;i<12;i++)s+=S[k].v[addM(MONTHS[MONTHS.length-1],-i)]||0;return s}));
-  data.sort((a,b)=>b.dv-a.dv);
+  data.sort((a,b)=>(hot(a.k)-hot(b.k))||(b.dv-a.dv));
   for(const d of data){
-    const r=4+22*Math.sqrt(d.dv/maxdv);
-    const c=el("circle",{cx:x(d.x),cy:y(d.y),r,fill:COLORS[d.k],"fill-opacity":.55,stroke:COLORS[d.k]},svg);
-    txt(svg,x(d.x),y(d.y)-r-3,name(d.k),{"text-anchor":"middle",fill:"#1b1f23","font-size":"10"});
-    c.addEventListener("mousemove",ev=>showTip(ev,`<b>${esc(name(d.k))}</b> ${m}<br>1年 ${pct(d.x)} ／ 3年年率 ${pct(d.y)}<br>売買代金 1年 ${(d.dv/1000).toFixed(0)}億ドル相当`));c.addEventListener("mouseleave",hideTip);
+    const r=4+20*Math.sqrt(d.dv/maxdv),on=hot(d.k),strong=state.picks.has(d.k);
+    const c=el("circle",{cx:x(d.x),cy:y(d.y),r,fill:COLORS[d.k],"fill-opacity":on?.6:.12,stroke:COLORS[d.k],"stroke-opacity":on?1:.3,"stroke-width":strong?2.5:1},svg);
+    if(on)txt(svg,x(d.x),y(d.y)-r-3,name(d.k),{"text-anchor":"middle",fill:"#1b1f23","font-size":strong?"11.5":"10","font-weight":strong?"700":"400"});
+    c.addEventListener("mousemove",ev=>showTip(ev,`<b>${esc(name(d.k))}</b> ${m}<br>この1年 ${pct(d.x)} ／ 3年の年率 ${pct(d.y)}<br>1年の売買代金 ${(d.dv/1000).toFixed(0)}億ドル相当`));c.addEventListener("mouseleave",hideTip);
   }
-  // rotation map
+  // right: rotation map
   box=$("rrg");box.innerHTML="";
-  const svg2=el("svg",{viewBox:`0 0 ${W} ${H}`},box);
+  const svg2=el("svg",{viewBox:`0 0 ${W} ${H}`},box),defs=el("defs",{},svg2);
   const pts={};for(const k of KEYS){if(k==="spx")continue;const tr=[];for(let i=5;i>=0;i--){const p=rrgPoint(k,addM(m,-i));if(p)tr.push(p)}if(tr.length)pts[k]=tr}
   let dev=3;for(const k in pts){const p=pts[k][pts[k].length-1];dev=Math.max(dev,Math.abs(p.x-100),Math.abs(p.y-100))}dev=Math.min(dev*1.25,40);
   const XR=[100-dev,100+dev],YR=[100-dev,100+dev];
   const x2=v=>L+(Math.max(XR[0],Math.min(XR[1],v))-XR[0])/(XR[1]-XR[0])*(W-L-R),y2=v=>T+(YR[1]-Math.max(YR[0],Math.min(YR[1],v)))/(YR[1]-YR[0])*(H-T-B);
-  const q=[["回復",XR[0],YR[1],"#0969da"],["先行",100,YR[1],"#1a7f37"],["遅行",XR[0],100,"#cf222e"],["失速",100,100,"#9a6700"]];
-  for(const [l,a,b,c] of q){el("rect",{x:x2(a),y:y2(b),width:x2(a===100?XR[1]:100)-x2(a),height:y2(b===100?YR[0]:100)-y2(b),fill:c,"fill-opacity":.05},svg2);txt(svg2,x2(a)+6,y2(b)+14,l,{fill:c,"font-weight":"600"})}
-  el("line",{x1:x2(100),x2:x2(100),y1:T,y2:H-B,stroke:"#c9ced4"},svg2);el("line",{x1:L,x2:W-R,y1:y2(100),y2:y2(100),stroke:"#c9ced4"},svg2);
-  txt(svg2,W-R,H-4,"S&P 比の強さ（3か月平均 ÷ 12か月平均）→",{"text-anchor":"end"});txt(svg2,L+4,H-B-4,"↑ 強さの勢い（前の月からの変化）");
-  for(const k in pts){const tr=pts[k],c=COLORS[k];
-    el("path",{d:tr.map((p,i)=>(i?"L":"M")+x2(p.x).toFixed(1)+","+y2(p.y).toFixed(1)).join(""),fill:"none",stroke:c,"stroke-width":1.2,opacity:.6},svg2);
-    const p=tr[tr.length-1];const dot=el("circle",{cx:x2(p.x),cy:y2(p.y),r:5,fill:c},svg2);
-    txt(svg2,x2(p.x)+7,y2(p.y)+4,name(k),{fill:"#1b1f23","font-size":"10"});
-    const quad=p.x>=100?(p.y>=100?"先行":"失速"):(p.y>=100?"回復":"遅行");
-    dot.addEventListener("mousemove",ev=>showTip(ev,`<b>${esc(name(k))}</b> ${m}<br>${quad}（強さ ${p.x.toFixed(1)} ／ 勢い ${p.y.toFixed(1)}）`));dot.addEventListener("mouseleave",hideTip);
+  const cx=x2(100),cy=y2(100);
+  const Q2=[["imp",L,T,cx-L,cy-T,"start","start"],["lead",cx,T,W-R-cx,cy-T,"end","start"],["lag",L,cy,cx-L,H-B-cy,"start","end"],["weak",cx,cy,W-R-cx,H-B-cy,"end","end"]];
+  for(const [q,qx,qy,qw,qh,ha,va] of Q2){const [l,d,c]=QUAD[q];el("rect",{x:qx,y:qy,width:qw,height:qh,fill:c,"fill-opacity":.05},svg2);
+    const tx=ha==="end"?qx+qw-6:qx+6,ty=va==="start"?qy+15:qy+qh-20;
+    txt(svg2,tx,ty,l,{fill:c,"font-weight":"700","font-size":"13","text-anchor":ha});txt(svg2,tx,ty+14,d,{fill:c,"text-anchor":ha,"font-size":"10.5"})}
+  el("line",{x1:cx,x2:cx,y1:T,y2:H-B,stroke:"#8c959f"},svg2);el("line",{x1:L,x2:W-R,y1:cy,y2:cy,stroke:"#8c959f"},svg2);
+  const mk=(id,c,sz)=>{const mm=el("marker",{id,viewBox:"0 0 10 10",refX:7,refY:5,markerWidth:sz,markerHeight:sz,markerUnits:"userSpaceOnUse",orient:"auto"},defs);el("path",{d:"M0,0L10,5L0,10z",fill:c},mm)};
+  txt(svg2,(L+W-R)/2,H-4,"← 市場より弱い　｜　市場より強い →",{"text-anchor":"middle"});
+  txt(svg2,L-4,T+10,"強まる↑",{"text-anchor":"end","font-size":"10"});txt(svg2,L-4,H-B,"弱まる↓",{"text-anchor":"end","font-size":"10"});
+  const order=Object.keys(pts).sort((a,b)=>hot(a)-hot(b));
+  for(const k of order){const tr=pts[k],c=COLORS[k],on=hot(k),strong=state.picks.has(k);
+    mk("a-"+k,c,strong?14:10);
+    const p=tr[tr.length-1];
+    if(tr.length>1){el("circle",{cx:x2(tr[0].x),cy:y2(tr[0].y),r:2.5,fill:"#fff",stroke:c,opacity:on?.8:.15},svg2);
+      el("path",{d:tr.map((q,i)=>(i?"L":"M")+x2(q.x).toFixed(1)+","+y2(q.y).toFixed(1)).join(""),fill:"none",stroke:c,"stroke-width":strong?2.6:1.2,opacity:on?.85:.15,"marker-end":on?`url(#a-${k})`:""},svg2)}
+    else el("circle",{cx:x2(p.x),cy:y2(p.y),r:4,fill:c,opacity:on?1:.25},svg2);
+    if(on)txt(svg2,x2(p.x)+8,y2(p.y)+4,name(k),{fill:"#1b1f23","font-size":strong?"11.5":"10","font-weight":strong?"700":"400"});
+    const dot=el("circle",{cx:x2(p.x),cy:y2(p.y),r:9,fill:"transparent"},svg2);
+    dot.addEventListener("mousemove",ev=>showTip(ev,`<b>${esc(name(k))}</b> ${m}<br>${QUAD[quadOf(p)][0]}: ${QUAD[quadOf(p)][1]}`));dot.addEventListener("mouseleave",hideTip);
   }
+  // one-line summary
+  const g={lead:[],weak:[],lag:[],imp:[]};for(const k in pts)g[quadOf(pts[k][pts[k].length-1])].push(name(k));
+  $("momSum").innerHTML=`<div style="color:#6a737d">${m} の時点</div>`+["imp","lead","weak","lag"].map(q=>`<div><b style="color:${QUAD[q][2]}">${QUAD[q][0]}</b> ${esc(g[q].join("・")||"なし")}<span style="color:#6a737d">　— ${QUAD[q][1]}</span></div>`).join("");
 }
 let timer=null;
 function play(){
