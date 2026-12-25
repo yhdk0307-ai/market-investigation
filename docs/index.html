@@ -12,10 +12,10 @@
 *{box-sizing:border-box}
 body{margin:0;font:13px/1.85 var(--sans);color:var(--t1);background:var(--bg)}
 header{background:var(--hero);color:#fff}
-header .in{max-width:1080px;margin:0 auto;padding:56px 22px 44px}
+header .in{max-width:1080px;margin:0 auto;padding:22px 22px 18px}
 header .eb{font-size:10.5px;font-weight:500;letter-spacing:.24em;color:var(--hero-mute);text-transform:uppercase}
-header h1{margin:14px 0 12px;font-size:36px;font-weight:300;letter-spacing:.01em;line-height:1.3}
-header p{margin:0;color:var(--hero-sub);font-size:13px;max-width:680px}
+header h1{margin:6px 0 4px;font-size:26px;font-weight:300;letter-spacing:.01em;line-height:1.3}
+header p{margin:0;color:var(--hero-sub);font-size:12px;max-width:760px}
 main{max-width:1080px;margin:0 auto;padding:0 22px 40px}
 section{border-top:1px solid var(--line);padding:40px 0 16px}
 section:first-child{border-top:0}
@@ -34,7 +34,7 @@ svg{display:block;width:100%;height:auto;overflow:visible}
 svg text{font-size:11px;fill:var(--t3);font-family:var(--sans)}
 .tip{position:fixed;pointer-events:none;background:var(--hero);color:#fff;font-size:12px;padding:8px 10px;max-width:300px;z-index:9;display:none;line-height:1.6}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:28px}
-@media(max-width:760px){.grid2{grid-template-columns:1fr}header h1{font-size:28px}}
+@media(max-width:760px){.grid2{grid-template-columns:1fr}header h1{font-size:22px}}
 input[type=range]{width:100%;accent-color:var(--accent)}
 .now{font:12px var(--mono);min-width:70px;color:var(--t1)}
 table{border-collapse:collapse;width:100%;font-size:12.5px;border-top:1px solid var(--line)}
@@ -151,7 +151,7 @@ function drawHeat(){
       const v=p[end]/p[start]-1,a=Math.min(1,Math.abs(v)/0.5);
       const c=v>=0?`rgba(31,77,58,${0.06+a*0.88})`:`rgba(156,74,58,${0.06+a*0.82})`;
       const rc=el("rect",{x:L+i*cw+.5,y:18+r*ch+.5,width:cw-1,height:ch-1,fill:c},svg);
-      if(cw>30)txt(svg,L+i*cw+cw/2,18+r*ch+ch/2+.5,(v*100).toFixed(0),{"text-anchor":"middle","dominant-baseline":"middle",fill:a>.5?"#fff":"#1a1a1a","font-size":"9.5"});
+      if(cw>30)txt(svg,L+i*cw+cw/2,18+r*ch+ch/2+.5,(v*100).toFixed(0),{"text-anchor":"middle","dominant-baseline":"middle",fill:a>.4?"#fff":"#1a1a1a","font-size":"9.5"});
       const evs=EV.filter(e=>(e.s<=end)&&((e.e||e.s)>=y+"-01")).map(e=>e.name);
       rc.addEventListener("mousemove",ev=>showTip(ev,`<b>${esc(name(k))} ${y}${y===y1?"（途中）":""}</b><br>${pct(v)}${evs.length?"<br>— "+evs.map(esc).join("<br>— "):""}`));
       rc.addEventListener("mouseleave",hideTip);
