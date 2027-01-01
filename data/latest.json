@@ -100,7 +100,7 @@
   {
    "name": "USD/JPY",
    "value": 162.55,
-   "time": "2027-01-01T06:32:44+00:00",
+   "time": "2027-01-01T15:14:43+00:00",
    "source": "yahoo",
    "hist": [
     [
@@ -1360,8 +1360,8 @@
  ],
  "news": [
   {
-   "title": "Our five-step guide to smart investing in 2027",
-   "time": "2027-01-01T06:00:00+00:00",
+   "title": "Opinion: Nvidia and Micron Are “Grossly Under Appreciated” While Carrying Half of 2027 Profit Growth, per Daniel Newman",
+   "time": "2027-01-01T14:42:33+00:00",
    "source": "yahoo",
    "symbols": [
     "S&P 500",
@@ -1369,12 +1369,36 @@
    ]
   },
   {
-   "title": "Broadcom, Marvell or Google? Michael Burry Picks a Winner on Nvidia’s Fall",
-   "time": "2027-01-01T02:30:05+00:00",
+   "title": "Bill Ackman Says Dario Amodei “Needs to Come Clean.” Banks Could Think Twice About Anthropic’s Tracking Tool",
+   "time": "2027-01-01T14:10:09+00:00",
    "source": "yahoo",
    "symbols": [
-    "ANT",
-    "NVDA"
+    "ANT"
+   ]
+  },
+  {
+   "title": "AI Compute Demand Outpaces Supply “by About 50% Annually.” That’s Great News for Nvidia",
+   "time": "2027-01-01T14:06:35+00:00",
+   "source": "yahoo",
+   "symbols": [
+    "NVDA",
+    "Cerebras"
+   ]
+  },
+  {
+   "title": "The Nasdaq-100 Just Dumped CoreWeave And Smart Money Quietly Rotated Into Profitable AI Software Instead",
+   "time": "2027-01-01T13:37:02+00:00",
+   "source": "yahoo",
+   "symbols": [
+    "PLTR"
+   ]
+  },
+  {
+   "title": "Forex Forecast 2027: DXY Eyes 110.15 as EUR/USD Breaks Trendline, USD/JPY Tests 164.12",
+   "time": "2027-01-01T09:01:52+00:00",
+   "source": "yahoo",
+   "symbols": [
+    "USD/JPY"
    ]
   },
   {
@@ -1395,27 +1419,11 @@
    ]
   },
   {
-   "title": "Palantir Stock at a Record High: Strong Business, Steep Price",
-   "time": "2026-12-31T20:47:39+00:00",
-   "source": "yahoo",
-   "symbols": [
-    "PLTR"
-   ]
-  },
-  {
    "title": "画像 | パン食べ放題なのに｢店員が来てくれない｣と炎上…サンマルクが運営｢鎌倉パスタ｣炎上から久々に訪れて見た\"驚きの光景\" - 東洋経済オンライン",
    "time": "2026-12-31T20:04:00+00:00",
    "source": "東洋経済オンライン",
    "symbols": [
     "サンマルクHD"
-   ]
-  },
-  {
-   "title": "My Top 3 Under-the-Radar AI Stocks for 2027",
-   "time": "2026-12-31T16:21:02+00:00",
-   "source": "yahoo",
-   "symbols": [
-    "Cerebras"
    ]
   },
   {
