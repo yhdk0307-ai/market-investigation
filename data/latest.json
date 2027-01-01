@@ -100,7 +100,7 @@
   {
    "name": "USD/JPY",
    "value": 162.55,
-   "time": "2027-01-01T15:14:43+00:00",
+   "time": "2027-01-01T20:45:31+00:00",
    "source": "yahoo",
    "hist": [
     [
@@ -1360,20 +1360,35 @@
  ],
  "news": [
   {
-   "title": "Opinion: Nvidia and Micron Are “Grossly Under Appreciated” While Carrying Half of 2027 Profit Growth, per Daniel Newman",
-   "time": "2027-01-01T14:42:33+00:00",
+   "title": "History Says This ETF Could Make You a Millionaire. Here's How.",
+   "time": "2027-01-01T20:20:02+00:00",
    "source": "yahoo",
    "symbols": [
-    "S&P 500",
+    "S&P 500"
+   ]
+  },
+  {
+   "title": "Anthropic (ANT) Stock May Trade At A Discount After Privacy Breach",
+   "time": "2027-01-01T20:07:29+00:00",
+   "source": "yahoo",
+   "symbols": [
+    "ANT"
+   ]
+  },
+  {
+   "title": "2 Quantum Computing Stocks That Could Help Make You a Fortune",
+   "time": "2027-01-01T19:50:02+00:00",
+   "source": "yahoo",
+   "symbols": [
     "NVDA"
    ]
   },
   {
-   "title": "Bill Ackman Says Dario Amodei “Needs to Come Clean.” Banks Could Think Twice About Anthropic’s Tracking Tool",
-   "time": "2027-01-01T14:10:09+00:00",
+   "title": "Axon Made About $1 Billion Before Stock Pay in 2024-2025 and “Pretty Much Nothing” After. Holders Pay in Dilution",
+   "time": "2027-01-01T16:21:41+00:00",
    "source": "yahoo",
    "symbols": [
-    "ANT"
+    "PLTR"
    ]
   },
   {
@@ -1381,16 +1396,7 @@
    "time": "2027-01-01T14:06:35+00:00",
    "source": "yahoo",
    "symbols": [
-    "NVDA",
     "Cerebras"
-   ]
-  },
-  {
-   "title": "The Nasdaq-100 Just Dumped CoreWeave And Smart Money Quietly Rotated Into Profitable AI Software Instead",
-   "time": "2027-01-01T13:37:02+00:00",
-   "source": "yahoo",
-   "symbols": [
-    "PLTR"
    ]
   },
   {
@@ -1399,6 +1405,14 @@
    "source": "yahoo",
    "symbols": [
     "USD/JPY"
+   ]
+  },
+  {
+   "title": "画像 | パン食べ放題なのに｢店員が来てくれない｣と炎上…サンマルクが運営｢鎌倉パスタ｣炎上から久々に訪れて見た\"驚きの光景\" - 東洋経済オンライン",
+   "time": "2027-01-01T00:30:00+00:00",
+   "source": "東洋経済オンライン",
+   "symbols": [
+    "サンマルクHD"
    ]
   },
   {
@@ -1416,14 +1430,6 @@
    "symbols": [
     "USD/JPY",
     "日経平均"
-   ]
-  },
-  {
-   "title": "画像 | パン食べ放題なのに｢店員が来てくれない｣と炎上…サンマルクが運営｢鎌倉パスタ｣炎上から久々に訪れて見た\"驚きの光景\" - 東洋経済オンライン",
-   "time": "2026-12-31T20:04:00+00:00",
-   "source": "東洋経済オンライン",
-   "symbols": [
-    "サンマルクHD"
    ]
   },
   {
